@@ -1,0 +1,19 @@
+# HULAAN pinned reproducibility environment
+# Generated from the actual execution environment (Windows x64).
+# Versions are exact; do not relax to ">=" for reproducibility.
+pandas==3.0.6
+numpy==2.5.3
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+shap==0.52.0
+lime==0.2.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+fairlearn==0.14.0
+statsmodels==0.15.0
+scikit-posthocs==0.17.0
+scipy==1.18.1
+openpyxl==3.1.5
+PyYAML==6.0.3
+joblib==1.6.0

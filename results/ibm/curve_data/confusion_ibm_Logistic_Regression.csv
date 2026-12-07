@@ -1,0 +1,2 @@
+true_negative,false_positive,false_negative,true_positive,dataset,model
+146,39,9,27,ibm,Logistic Regression

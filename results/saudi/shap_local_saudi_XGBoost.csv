@@ -1,0 +1,1791 @@
+dataset,model,test_row,rank,feature_index,feature_name,shap_value
+saudi,XGBoost,0,1,24,Years_Experience_ From 5 to 10 years,3.0947611331939697
+saudi,XGBoost,0,2,29,Years_experience_lastorganization_From 5 to 10 years,1.855621576309204
+saudi,XGBoost,0,3,22,Years_Experience_Less than 5 years,0.9865590929985046
+saudi,XGBoost,0,4,21,Years_Experience_From 5 to 10 years,0.9746593832969666
+saudi,XGBoost,0,5,26,Years_experience_lastorganization_ Less than 5 years,-0.89399653673172
+saudi,XGBoost,0,6,212,Job_Opportunities_ No,0.5235137939453125
+saudi,XGBoost,0,7,184,Emotional_Commitment_ High,-0.2700386941432953
+saudi,XGBoost,0,8,166,Rewards&Wages_Satisfaction_ No,-0.25055861473083496
+saudi,XGBoost,0,9,35,Sector_Education sector,0.23766043782234192
+saudi,XGBoost,0,10,178,Business_Travel_ Travel rarely,0.2363394945859909
+saudi,XGBoost,1,1,24,Years_Experience_ From 5 to 10 years,2.5919594764709473
+saudi,XGBoost,1,2,26,Years_experience_lastorganization_ Less than 5 years,1.9259917736053467
+saudi,XGBoost,1,3,22,Years_Experience_Less than 5 years,1.1996713876724243
+saudi,XGBoost,1,4,21,Years_Experience_From 5 to 10 years,0.7718592286109924
+saudi,XGBoost,1,5,35,Sector_Education sector,-0.588493824005127
+saudi,XGBoost,1,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4414817690849304
+saudi,XGBoost,1,7,212,Job_Opportunities_ No,0.4075017273426056
+saudi,XGBoost,1,8,166,Rewards&Wages_Satisfaction_ No,0.27671074867248535
+saudi,XGBoost,1,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,1,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20404137670993805
+saudi,XGBoost,2,1,24,Years_Experience_ From 5 to 10 years,2.990200996398926
+saudi,XGBoost,2,2,29,Years_experience_lastorganization_From 5 to 10 years,1.7501826286315918
+saudi,XGBoost,2,3,22,Years_Experience_Less than 5 years,1.050719976425171
+saudi,XGBoost,2,4,21,Years_Experience_From 5 to 10 years,0.9997382760047913
+saudi,XGBoost,2,5,26,Years_experience_lastorganization_ Less than 5 years,-0.8529271483421326
+saudi,XGBoost,2,6,212,Job_Opportunities_ No,0.46591511368751526
+saudi,XGBoost,2,7,166,Rewards&Wages_Satisfaction_ No,0.2781255543231964
+saudi,XGBoost,2,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,2,9,35,Sector_Education sector,0.22300805151462555
+saudi,XGBoost,2,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21802975237369537
+saudi,XGBoost,3,1,21,Years_Experience_From 5 to 10 years,-3.4355998039245605
+saudi,XGBoost,3,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1539078950881958
+saudi,XGBoost,3,3,29,Years_experience_lastorganization_From 5 to 10 years,1.022518277168274
+saudi,XGBoost,3,4,24,Years_Experience_ From 5 to 10 years,-0.8958595991134644
+saudi,XGBoost,3,5,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,3,6,22,Years_Experience_Less than 5 years,0.5464058518409729
+saudi,XGBoost,3,7,212,Job_Opportunities_ No,-0.48477867245674133
+saudi,XGBoost,3,8,35,Sector_Education sector,-0.4295862019062042
+saudi,XGBoost,3,9,166,Rewards&Wages_Satisfaction_ No,-0.3916211426258087
+saudi,XGBoost,3,10,202,Job_Stability_ No,-0.261076956987381
+saudi,XGBoost,4,1,16,Years_Experience_From 11 to 15 years,-1.632677674293518
+saudi,XGBoost,4,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2522395849227905
+saudi,XGBoost,4,3,24,Years_Experience_ From 5 to 10 years,-0.899117648601532
+saudi,XGBoost,4,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.7033475041389465
+saudi,XGBoost,4,5,22,Years_Experience_Less than 5 years,0.6941386461257935
+saudi,XGBoost,4,6,21,Years_Experience_From 5 to 10 years,0.6015228629112244
+saudi,XGBoost,4,7,212,Job_Opportunities_ No,-0.5687726736068726
+saudi,XGBoost,4,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,4,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.5291968584060669
+saudi,XGBoost,4,10,166,Rewards&Wages_Satisfaction_ No,-0.36587879061698914
+saudi,XGBoost,5,1,24,Years_Experience_ From 5 to 10 years,3.12446665763855
+saudi,XGBoost,5,2,29,Years_experience_lastorganization_From 5 to 10 years,1.7892529964447021
+saudi,XGBoost,5,3,22,Years_Experience_Less than 5 years,0.948630154132843
+saudi,XGBoost,5,4,21,Years_Experience_From 5 to 10 years,0.922565221786499
+saudi,XGBoost,5,5,26,Years_experience_lastorganization_ Less than 5 years,-0.9013070464134216
+saudi,XGBoost,5,6,35,Sector_Education sector,-0.6609846949577332
+saudi,XGBoost,5,7,212,Job_Opportunities_ No,0.4787919223308563
+saudi,XGBoost,5,8,166,Rewards&Wages_Satisfaction_ No,-0.24972331523895264
+saudi,XGBoost,5,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,5,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.22306907176971436
+saudi,XGBoost,6,1,22,Years_Experience_Less than 5 years,-4.922736167907715
+saudi,XGBoost,6,2,26,Years_experience_lastorganization_ Less than 5 years,1.4032270908355713
+saudi,XGBoost,6,3,24,Years_Experience_ From 5 to 10 years,-0.7849428653717041
+saudi,XGBoost,6,4,15,Years_Experience_ Less than 5 years,-0.5484604239463806
+saudi,XGBoost,6,5,21,Years_Experience_From 5 to 10 years,0.43227308988571167
+saudi,XGBoost,6,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.37182921171188354
+saudi,XGBoost,6,7,53,Department_Accounting,0.3528667986392975
+saudi,XGBoost,6,8,35,Sector_Education sector,-0.3013131022453308
+saudi,XGBoost,6,9,212,Job_Opportunities_ No,-0.2672697603702545
+saudi,XGBoost,6,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21501559019088745
+saudi,XGBoost,7,1,22,Years_Experience_Less than 5 years,-5.044051170349121
+saudi,XGBoost,7,2,26,Years_experience_lastorganization_ Less than 5 years,1.3355659246444702
+saudi,XGBoost,7,3,24,Years_Experience_ From 5 to 10 years,-0.7958934903144836
+saudi,XGBoost,7,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,7,5,21,Years_Experience_From 5 to 10 years,0.4381677210330963
+saudi,XGBoost,7,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41839441657066345
+saudi,XGBoost,7,7,212,Job_Opportunities_ No,-0.3149922788143158
+saudi,XGBoost,7,8,202,Job_Stability_ No,0.2930036187171936
+saudi,XGBoost,7,9,184,Emotional_Commitment_ High,-0.2211044877767563
+saudi,XGBoost,7,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2066105753183365
+saudi,XGBoost,8,1,26,Years_experience_lastorganization_ Less than 5 years,2.3046462535858154
+saudi,XGBoost,8,2,15,Years_Experience_ Less than 5 years,2.171015501022339
+saudi,XGBoost,8,3,22,Years_Experience_Less than 5 years,1.2064605951309204
+saudi,XGBoost,8,4,21,Years_Experience_From 5 to 10 years,0.7917654514312744
+saudi,XGBoost,8,5,212,Job_Opportunities_ No,0.4253685772418976
+saudi,XGBoost,8,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41547292470932007
+saudi,XGBoost,8,7,24,Years_Experience_ From 5 to 10 years,-0.401050865650177
+saudi,XGBoost,8,8,53,Department_Accounting,0.35303637385368347
+saudi,XGBoost,8,9,166,Rewards&Wages_Satisfaction_ No,-0.3367619514465332
+saudi,XGBoost,8,10,202,Job_Stability_ No,0.2552972435951233
+saudi,XGBoost,9,1,24,Years_Experience_ From 5 to 10 years,2.699124813079834
+saudi,XGBoost,9,2,26,Years_experience_lastorganization_ Less than 5 years,1.9733095169067383
+saudi,XGBoost,9,3,22,Years_Experience_Less than 5 years,1.2153215408325195
+saudi,XGBoost,9,4,21,Years_Experience_From 5 to 10 years,0.7769950032234192
+saudi,XGBoost,9,5,212,Job_Opportunities_ No,-0.4268994927406311
+saudi,XGBoost,9,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41913777589797974
+saudi,XGBoost,9,7,202,Job_Stability_ No,0.3106254041194916
+saudi,XGBoost,9,8,166,Rewards&Wages_Satisfaction_ No,0.27624988555908203
+saudi,XGBoost,9,9,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,9,10,35,Sector_Education sector,0.22031937539577484
+saudi,XGBoost,10,1,22,Years_Experience_Less than 5 years,-4.804828643798828
+saudi,XGBoost,10,2,26,Years_experience_lastorganization_ Less than 5 years,1.4723420143127441
+saudi,XGBoost,10,3,24,Years_Experience_ From 5 to 10 years,-0.8031441569328308
+saudi,XGBoost,10,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,10,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4574790596961975
+saudi,XGBoost,10,6,21,Years_Experience_From 5 to 10 years,0.4377864599227905
+saudi,XGBoost,10,7,212,Job_Opportunities_ No,-0.37899473309516907
+saudi,XGBoost,10,8,184,Emotional_Commitment_ High,-0.27960339188575745
+saudi,XGBoost,10,9,202,Job_Stability_ No,-0.22239767014980316
+saudi,XGBoost,10,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19284355640411377
+saudi,XGBoost,11,1,22,Years_Experience_Less than 5 years,-5.300999641418457
+saudi,XGBoost,11,2,26,Years_experience_lastorganization_ Less than 5 years,1.4341617822647095
+saudi,XGBoost,11,3,24,Years_Experience_ From 5 to 10 years,-0.7930946350097656
+saudi,XGBoost,11,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,11,5,21,Years_Experience_From 5 to 10 years,0.46394410729408264
+saudi,XGBoost,11,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.45611244440078735
+saudi,XGBoost,11,7,212,Job_Opportunities_ No,0.33099210262298584
+saudi,XGBoost,11,8,166,Rewards&Wages_Satisfaction_ No,-0.26964423060417175
+saudi,XGBoost,11,9,202,Job_Stability_ No,-0.20225709676742554
+saudi,XGBoost,11,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19537125527858734
+saudi,XGBoost,12,1,24,Years_Experience_ From 5 to 10 years,2.632997989654541
+saudi,XGBoost,12,2,26,Years_experience_lastorganization_ Less than 5 years,2.095881223678589
+saudi,XGBoost,12,3,22,Years_Experience_Less than 5 years,1.1710866689682007
+saudi,XGBoost,12,4,21,Years_Experience_From 5 to 10 years,0.7299346327781677
+saudi,XGBoost,12,5,35,Sector_Education sector,-0.5577472448348999
+saudi,XGBoost,12,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4659613072872162
+saudi,XGBoost,12,7,212,Job_Opportunities_ No,0.36657261848449707
+saudi,XGBoost,12,8,188,Job_Engagement_ Easy,-0.27026572823524475
+saudi,XGBoost,12,9,184,Emotional_Commitment_ High,-0.22952593863010406
+saudi,XGBoost,12,10,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,13,1,21,Years_Experience_From 5 to 10 years,-3.4317469596862793
+saudi,XGBoost,13,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1277081966400146
+saudi,XGBoost,13,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0858761072158813
+saudi,XGBoost,13,4,24,Years_Experience_ From 5 to 10 years,-0.8877851963043213
+saudi,XGBoost,13,5,22,Years_Experience_Less than 5 years,0.5937634110450745
+saudi,XGBoost,13,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,13,7,35,Sector_Education sector,-0.4669246971607208
+saudi,XGBoost,13,8,212,Job_Opportunities_ No,-0.40970778465270996
+saudi,XGBoost,13,9,202,Job_Stability_ No,0.31689828634262085
+saudi,XGBoost,13,10,166,Rewards&Wages_Satisfaction_ No,0.2968581020832062
+saudi,XGBoost,14,1,24,Years_Experience_ From 5 to 10 years,2.712533950805664
+saudi,XGBoost,14,2,26,Years_experience_lastorganization_ Less than 5 years,2.1956090927124023
+saudi,XGBoost,14,3,22,Years_Experience_Less than 5 years,1.2066230773925781
+saudi,XGBoost,14,4,21,Years_Experience_From 5 to 10 years,0.7908723950386047
+saudi,XGBoost,14,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4771875739097595
+saudi,XGBoost,14,6,212,Job_Opportunities_ No,0.3901238739490509
+saudi,XGBoost,14,7,202,Job_Stability_ No,0.273684561252594
+saudi,XGBoost,14,8,35,Sector_Education sector,0.22962336242198944
+saudi,XGBoost,14,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,14,10,184,Emotional_Commitment_ High,-0.21121734380722046
+saudi,XGBoost,15,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,15,2,26,Years_experience_lastorganization_ Less than 5 years,2.1198220252990723
+saudi,XGBoost,15,3,22,Years_Experience_Less than 5 years,1.1866997480392456
+saudi,XGBoost,15,4,21,Years_Experience_From 5 to 10 years,0.7874493598937988
+saudi,XGBoost,15,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4055119752883911
+saudi,XGBoost,15,6,212,Job_Opportunities_ No,-0.3981708884239197
+saudi,XGBoost,15,7,24,Years_Experience_ From 5 to 10 years,-0.39191725850105286
+saudi,XGBoost,15,8,187,Job_Engagement_ Difficult,0.37312936782836914
+saudi,XGBoost,15,9,166,Rewards&Wages_Satisfaction_ No,0.34642162919044495
+saudi,XGBoost,15,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21354874968528748
+saudi,XGBoost,16,1,22,Years_Experience_Less than 5 years,-5.472886085510254
+saudi,XGBoost,16,2,26,Years_experience_lastorganization_ Less than 5 years,1.4377001523971558
+saudi,XGBoost,16,3,24,Years_Experience_ From 5 to 10 years,-0.7832421660423279
+saudi,XGBoost,16,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,16,5,21,Years_Experience_From 5 to 10 years,0.4791104793548584
+saudi,XGBoost,16,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3979252576828003
+saudi,XGBoost,16,7,212,Job_Opportunities_ No,0.30516916513442993
+saudi,XGBoost,16,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20338290929794312
+saudi,XGBoost,16,9,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,16,10,166,Rewards&Wages_Satisfaction_ No,0.13621334731578827
+saudi,XGBoost,17,1,21,Years_Experience_From 5 to 10 years,-3.8209640979766846
+saudi,XGBoost,17,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0470364093780518
+saudi,XGBoost,17,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9055123925209045
+saudi,XGBoost,17,4,24,Years_Experience_ From 5 to 10 years,-0.8717125654220581
+saudi,XGBoost,17,5,22,Years_Experience_Less than 5 years,0.6373777389526367
+saudi,XGBoost,17,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,17,7,187,Job_Engagement_ Difficult,0.3680332899093628
+saudi,XGBoost,17,8,166,Rewards&Wages_Satisfaction_ No,0.31132757663726807
+saudi,XGBoost,17,9,202,Job_Stability_ No,0.25846898555755615
+saudi,XGBoost,17,10,212,Job_Opportunities_ No,-0.23187008500099182
+saudi,XGBoost,18,1,21,Years_Experience_From 5 to 10 years,-3.662358522415161
+saudi,XGBoost,18,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1305639743804932
+saudi,XGBoost,18,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0901505947113037
+saudi,XGBoost,18,4,24,Years_Experience_ From 5 to 10 years,-0.8862200379371643
+saudi,XGBoost,18,5,22,Years_Experience_Less than 5 years,0.5686426162719727
+saudi,XGBoost,18,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,18,7,212,Job_Opportunities_ No,0.4390374720096588
+saudi,XGBoost,18,8,35,Sector_Education sector,-0.40067344903945923
+saudi,XGBoost,18,9,166,Rewards&Wages_Satisfaction_ No,-0.3370346426963806
+saudi,XGBoost,18,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20734049379825592
+saudi,XGBoost,19,1,22,Years_Experience_Less than 5 years,-4.931962013244629
+saudi,XGBoost,19,2,26,Years_experience_lastorganization_ Less than 5 years,1.5514358282089233
+saudi,XGBoost,19,3,24,Years_Experience_ From 5 to 10 years,-0.8036469221115112
+saudi,XGBoost,19,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,19,5,21,Years_Experience_From 5 to 10 years,0.43824052810668945
+saudi,XGBoost,19,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.42271849513053894
+saudi,XGBoost,19,7,202,Job_Stability_ No,0.32710978388786316
+saudi,XGBoost,19,8,212,Job_Opportunities_ No,-0.2917958199977875
+saudi,XGBoost,19,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20004725456237793
+saudi,XGBoost,19,10,168,Get_ Deserved_Promotion_ No,-0.18857498466968536
+saudi,XGBoost,20,1,26,Years_experience_lastorganization_ Less than 5 years,2.237973928451538
+saudi,XGBoost,20,2,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,20,3,22,Years_Experience_Less than 5 years,1.1855995655059814
+saudi,XGBoost,20,4,21,Years_Experience_From 5 to 10 years,0.7789957523345947
+saudi,XGBoost,20,5,35,Sector_Education sector,-0.6022406816482544
+saudi,XGBoost,20,6,24,Years_Experience_ From 5 to 10 years,-0.4397675096988678
+saudi,XGBoost,20,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.4314122200012207
+saudi,XGBoost,20,8,212,Job_Opportunities_ No,0.33826348185539246
+saudi,XGBoost,20,9,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,20,10,166,Rewards&Wages_Satisfaction_ No,0.23238405585289001
+saudi,XGBoost,21,1,22,Years_Experience_Less than 5 years,-5.471214294433594
+saudi,XGBoost,21,2,26,Years_experience_lastorganization_ Less than 5 years,1.3247268199920654
+saudi,XGBoost,21,3,24,Years_Experience_ From 5 to 10 years,-0.7819451689720154
+saudi,XGBoost,21,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,21,5,21,Years_Experience_From 5 to 10 years,0.4693678319454193
+saudi,XGBoost,21,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41817590594291687
+saudi,XGBoost,21,7,212,Job_Opportunities_ No,0.2771260738372803
+saudi,XGBoost,21,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19940480589866638
+saudi,XGBoost,21,9,184,Emotional_Commitment_ High,-0.1950094848871231
+saudi,XGBoost,21,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,22,1,24,Years_Experience_ From 5 to 10 years,2.6426901817321777
+saudi,XGBoost,22,2,26,Years_experience_lastorganization_ Less than 5 years,2.0359718799591064
+saudi,XGBoost,22,3,22,Years_Experience_Less than 5 years,1.1807795763015747
+saudi,XGBoost,22,4,21,Years_Experience_From 5 to 10 years,0.7950434684753418
+saudi,XGBoost,22,5,212,Job_Opportunities_ No,0.48272469639778137
+saudi,XGBoost,22,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4463697671890259
+saudi,XGBoost,22,7,166,Rewards&Wages_Satisfaction_ No,-0.2673882842063904
+saudi,XGBoost,22,8,184,Emotional_Commitment_ High,0.23317763209342957
+saudi,XGBoost,22,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,22,10,35,Sector_Education sector,0.21669907867908478
+saudi,XGBoost,23,1,24,Years_Experience_ From 5 to 10 years,3.035933017730713
+saudi,XGBoost,23,2,29,Years_experience_lastorganization_From 5 to 10 years,1.6407082080841064
+saudi,XGBoost,23,3,22,Years_Experience_Less than 5 years,1.031112790107727
+saudi,XGBoost,23,4,21,Years_Experience_From 5 to 10 years,1.000645399093628
+saudi,XGBoost,23,5,26,Years_experience_lastorganization_ Less than 5 years,-0.8859909176826477
+saudi,XGBoost,23,6,212,Job_Opportunities_ No,0.4620785117149353
+saudi,XGBoost,23,7,166,Rewards&Wages_Satisfaction_ No,-0.26516544818878174
+saudi,XGBoost,23,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,23,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.22682544589042664
+saudi,XGBoost,23,10,35,Sector_Education sector,0.21487414836883545
+saudi,XGBoost,24,1,16,Years_Experience_From 11 to 15 years,-1.6603885889053345
+saudi,XGBoost,24,2,26,Years_experience_lastorganization_ Less than 5 years,-1.138583779335022
+saudi,XGBoost,24,3,24,Years_Experience_ From 5 to 10 years,-0.8810628056526184
+saudi,XGBoost,24,4,22,Years_Experience_Less than 5 years,0.7535979747772217
+saudi,XGBoost,24,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.6032626628875732
+saudi,XGBoost,24,6,21,Years_Experience_From 5 to 10 years,0.5838879346847534
+saudi,XGBoost,24,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.5604788064956665
+saudi,XGBoost,24,8,212,Job_Opportunities_ No,0.5552621483802795
+saudi,XGBoost,24,9,15,Years_Experience_ Less than 5 years,-0.5430975556373596
+saudi,XGBoost,24,10,53,Department_Accounting,0.4215400516986847
+saudi,XGBoost,25,1,22,Years_Experience_Less than 5 years,-5.247514724731445
+saudi,XGBoost,25,2,26,Years_experience_lastorganization_ Less than 5 years,1.2503749132156372
+saudi,XGBoost,25,3,24,Years_Experience_ From 5 to 10 years,-0.787341296672821
+saudi,XGBoost,25,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,25,5,21,Years_Experience_From 5 to 10 years,0.4717470705509186
+saudi,XGBoost,25,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.38194945454597473
+saudi,XGBoost,25,7,187,Job_Engagement_ Difficult,0.2759861946105957
+saudi,XGBoost,25,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21705365180969238
+saudi,XGBoost,25,9,212,Job_Opportunities_ No,-0.20885735750198364
+saudi,XGBoost,25,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,26,1,22,Years_Experience_Less than 5 years,-4.707603454589844
+saudi,XGBoost,26,2,26,Years_experience_lastorganization_ Less than 5 years,1.534057855606079
+saudi,XGBoost,26,3,24,Years_Experience_ From 5 to 10 years,-0.796920657157898
+saudi,XGBoost,26,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,26,5,21,Years_Experience_From 5 to 10 years,0.4413524866104126
+saudi,XGBoost,26,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3955557644367218
+saudi,XGBoost,26,7,35,Sector_Education sector,-0.2959068715572357
+saudi,XGBoost,26,8,212,Job_Opportunities_ No,-0.254794180393219
+saudi,XGBoost,26,9,202,Job_Stability_ No,0.21807628870010376
+saudi,XGBoost,26,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21554651856422424
+saudi,XGBoost,27,1,21,Years_Experience_From 5 to 10 years,-3.5578534603118896
+saudi,XGBoost,27,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1170042753219604
+saudi,XGBoost,27,3,29,Years_experience_lastorganization_From 5 to 10 years,1.016565203666687
+saudi,XGBoost,27,4,24,Years_Experience_ From 5 to 10 years,-0.8942151665687561
+saudi,XGBoost,27,5,22,Years_Experience_Less than 5 years,0.5983784198760986
+saudi,XGBoost,27,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,27,7,212,Job_Opportunities_ No,-0.3812771737575531
+saudi,XGBoost,27,8,202,Job_Stability_ No,0.3568946421146393
+saudi,XGBoost,27,9,166,Rewards&Wages_Satisfaction_ No,-0.2549523711204529
+saudi,XGBoost,27,10,178,Business_Travel_ Travel rarely,0.24444004893302917
+saudi,XGBoost,28,1,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,28,2,26,Years_experience_lastorganization_ Less than 5 years,2.1692190170288086
+saudi,XGBoost,28,3,22,Years_Experience_Less than 5 years,1.1859313249588013
+saudi,XGBoost,28,4,21,Years_Experience_From 5 to 10 years,0.80633944272995
+saudi,XGBoost,28,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.46261507272720337
+saudi,XGBoost,28,6,212,Job_Opportunities_ No,0.4203959107398987
+saudi,XGBoost,28,7,24,Years_Experience_ From 5 to 10 years,-0.4015241265296936
+saudi,XGBoost,28,8,166,Rewards&Wages_Satisfaction_ No,-0.3149600028991699
+saudi,XGBoost,28,9,178,Business_Travel_ Travel rarely,0.22557029128074646
+saudi,XGBoost,28,10,35,Sector_Education sector,0.21976666152477264
+saudi,XGBoost,29,1,24,Years_Experience_ From 5 to 10 years,2.6071970462799072
+saudi,XGBoost,29,2,26,Years_experience_lastorganization_ Less than 5 years,1.8699053525924683
+saudi,XGBoost,29,3,22,Years_Experience_Less than 5 years,1.1945856809616089
+saudi,XGBoost,29,4,21,Years_Experience_From 5 to 10 years,0.7926880717277527
+saudi,XGBoost,29,5,212,Job_Opportunities_ No,0.45310693979263306
+saudi,XGBoost,29,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4508713483810425
+saudi,XGBoost,29,7,184,Emotional_Commitment_ High,-0.2708556652069092
+saudi,XGBoost,29,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,29,9,166,Rewards&Wages_Satisfaction_ No,0.20940659940242767
+saudi,XGBoost,29,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19891168177127838
+saudi,XGBoost,30,1,26,Years_experience_lastorganization_ Less than 5 years,2.356508255004883
+saudi,XGBoost,30,2,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,30,3,22,Years_Experience_Less than 5 years,1.1785943508148193
+saudi,XGBoost,30,4,21,Years_Experience_From 5 to 10 years,0.7669786810874939
+saudi,XGBoost,30,5,212,Job_Opportunities_ No,-0.4441540539264679
+saudi,XGBoost,30,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41003936529159546
+saudi,XGBoost,30,7,24,Years_Experience_ From 5 to 10 years,-0.40262269973754883
+saudi,XGBoost,30,8,188,Job_Engagement_ Easy,-0.2762545049190521
+saudi,XGBoost,30,9,202,Job_Stability_ No,0.260024756193161
+saudi,XGBoost,30,10,184,Emotional_Commitment_ High,-0.25676989555358887
+saudi,XGBoost,31,1,21,Years_Experience_From 5 to 10 years,-3.6302621364593506
+saudi,XGBoost,31,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1460386514663696
+saudi,XGBoost,31,3,29,Years_experience_lastorganization_From 5 to 10 years,1.065245509147644
+saudi,XGBoost,31,4,24,Years_Experience_ From 5 to 10 years,-0.8956060409545898
+saudi,XGBoost,31,5,22,Years_Experience_Less than 5 years,0.5791306495666504
+saudi,XGBoost,31,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,31,7,212,Job_Opportunities_ No,-0.36407190561294556
+saudi,XGBoost,31,8,202,Job_Stability_ No,0.33453094959259033
+saudi,XGBoost,31,9,166,Rewards&Wages_Satisfaction_ No,-0.2843713164329529
+saudi,XGBoost,31,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2220427393913269
+saudi,XGBoost,32,1,24,Years_Experience_ From 5 to 10 years,2.781073808670044
+saudi,XGBoost,32,2,26,Years_experience_lastorganization_ Less than 5 years,2.2226991653442383
+saudi,XGBoost,32,3,22,Years_Experience_Less than 5 years,1.1596182584762573
+saudi,XGBoost,32,4,21,Years_Experience_From 5 to 10 years,0.7667186260223389
+saudi,XGBoost,32,5,212,Job_Opportunities_ No,-0.4774731695652008
+saudi,XGBoost,32,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4290426969528198
+saudi,XGBoost,32,7,202,Job_Stability_ No,-0.30463624000549316
+saudi,XGBoost,32,8,166,Rewards&Wages_Satisfaction_ No,-0.300099641084671
+saudi,XGBoost,32,9,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,32,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2125960737466812
+saudi,XGBoost,33,1,24,Years_Experience_ From 5 to 10 years,2.6884520053863525
+saudi,XGBoost,33,2,26,Years_experience_lastorganization_ Less than 5 years,2.163736581802368
+saudi,XGBoost,33,3,22,Years_Experience_Less than 5 years,1.2052967548370361
+saudi,XGBoost,33,4,21,Years_Experience_From 5 to 10 years,0.8064783811569214
+saudi,XGBoost,33,5,212,Job_Opportunities_ No,0.46952593326568604
+saudi,XGBoost,33,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43310362100601196
+saudi,XGBoost,33,7,166,Rewards&Wages_Satisfaction_ No,-0.28941890597343445
+saudi,XGBoost,33,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,33,9,35,Sector_Education sector,0.2206786870956421
+saudi,XGBoost,33,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2078368216753006
+saudi,XGBoost,34,1,21,Years_Experience_From 5 to 10 years,-3.653992176055908
+saudi,XGBoost,34,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1415190696716309
+saudi,XGBoost,34,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0542594194412231
+saudi,XGBoost,34,4,24,Years_Experience_ From 5 to 10 years,-0.8907415270805359
+saudi,XGBoost,34,5,22,Years_Experience_Less than 5 years,0.5859442949295044
+saudi,XGBoost,34,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,34,7,212,Job_Opportunities_ No,-0.5108405947685242
+saudi,XGBoost,34,8,166,Rewards&Wages_Satisfaction_ No,-0.3663688898086548
+saudi,XGBoost,34,9,202,Job_Stability_ No,-0.28379353880882263
+saudi,XGBoost,34,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21023133397102356
+saudi,XGBoost,35,1,22,Years_Experience_Less than 5 years,-5.127666473388672
+saudi,XGBoost,35,2,26,Years_experience_lastorganization_ Less than 5 years,1.2893881797790527
+saudi,XGBoost,35,3,24,Years_Experience_ From 5 to 10 years,-0.7890056371688843
+saudi,XGBoost,35,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,35,5,21,Years_Experience_From 5 to 10 years,0.4529707729816437
+saudi,XGBoost,35,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43941134214401245
+saudi,XGBoost,35,7,212,Job_Opportunities_ No,-0.3834504783153534
+saudi,XGBoost,35,8,178,Business_Travel_ Travel rarely,0.20717428624629974
+saudi,XGBoost,35,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1977957934141159
+saudi,XGBoost,35,10,166,Rewards&Wages_Satisfaction_ No,0.19404195249080658
+saudi,XGBoost,36,1,22,Years_Experience_Less than 5 years,-4.847167015075684
+saudi,XGBoost,36,2,26,Years_experience_lastorganization_ Less than 5 years,1.612978458404541
+saudi,XGBoost,36,3,24,Years_Experience_ From 5 to 10 years,-0.7949858903884888
+saudi,XGBoost,36,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,36,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.44542479515075684
+saudi,XGBoost,36,6,21,Years_Experience_From 5 to 10 years,0.42890238761901855
+saudi,XGBoost,36,7,212,Job_Opportunities_ No,0.3192950189113617
+saudi,XGBoost,36,8,35,Sector_Education sector,-0.2892898917198181
+saudi,XGBoost,36,9,184,Emotional_Commitment_ High,-0.2295888513326645
+saudi,XGBoost,36,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19740457832813263
+saudi,XGBoost,37,1,22,Years_Experience_Less than 5 years,-4.965705871582031
+saudi,XGBoost,37,2,26,Years_experience_lastorganization_ Less than 5 years,1.3989074230194092
+saudi,XGBoost,37,3,24,Years_Experience_ From 5 to 10 years,-0.7943060994148254
+saudi,XGBoost,37,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,37,5,21,Years_Experience_From 5 to 10 years,0.4349176287651062
+saudi,XGBoost,37,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43377137184143066
+saudi,XGBoost,37,7,212,Job_Opportunities_ No,-0.38394275307655334
+saudi,XGBoost,37,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20386537909507751
+saudi,XGBoost,37,9,184,Emotional_Commitment_ High,-0.1914624720811844
+saudi,XGBoost,37,10,188,Job_Engagement_ Easy,-0.1839059293270111
+saudi,XGBoost,38,1,22,Years_Experience_Less than 5 years,-5.458446502685547
+saudi,XGBoost,38,2,26,Years_experience_lastorganization_ Less than 5 years,1.2539211511611938
+saudi,XGBoost,38,3,24,Years_Experience_ From 5 to 10 years,-0.7787865400314331
+saudi,XGBoost,38,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,38,5,21,Years_Experience_From 5 to 10 years,0.45887333154678345
+saudi,XGBoost,38,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4498533606529236
+saudi,XGBoost,38,7,212,Job_Opportunities_ No,0.3700692355632782
+saudi,XGBoost,38,8,178,Business_Travel_ Travel rarely,0.2256167232990265
+saudi,XGBoost,38,9,166,Rewards&Wages_Satisfaction_ No,0.21530835330486298
+saudi,XGBoost,38,10,184,Emotional_Commitment_ High,0.21277351677417755
+saudi,XGBoost,39,1,22,Years_Experience_Less than 5 years,-4.940138816833496
+saudi,XGBoost,39,2,26,Years_experience_lastorganization_ Less than 5 years,1.4768279790878296
+saudi,XGBoost,39,3,24,Years_Experience_ From 5 to 10 years,-0.7965834736824036
+saudi,XGBoost,39,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,39,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.47551000118255615
+saudi,XGBoost,39,6,21,Years_Experience_From 5 to 10 years,0.4275818169116974
+saudi,XGBoost,39,7,35,Sector_Education sector,-0.33555421233177185
+saudi,XGBoost,39,8,212,Job_Opportunities_ No,0.27571842074394226
+saudi,XGBoost,39,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1859375238418579
+saudi,XGBoost,39,10,184,Emotional_Commitment_ High,-0.16774217784404755
+saudi,XGBoost,40,1,24,Years_Experience_ From 5 to 10 years,2.9263391494750977
+saudi,XGBoost,40,2,29,Years_experience_lastorganization_From 5 to 10 years,1.6411422491073608
+saudi,XGBoost,40,3,22,Years_Experience_Less than 5 years,1.0577911138534546
+saudi,XGBoost,40,4,21,Years_Experience_From 5 to 10 years,1.0088870525360107
+saudi,XGBoost,40,5,26,Years_experience_lastorganization_ Less than 5 years,-0.7679156064987183
+saudi,XGBoost,40,6,212,Job_Opportunities_ No,0.4402286112308502
+saudi,XGBoost,40,7,166,Rewards&Wages_Satisfaction_ No,0.3457968533039093
+saudi,XGBoost,40,8,178,Business_Travel_ Travel rarely,0.27400049567222595
+saudi,XGBoost,40,9,35,Sector_Education sector,0.261728972196579
+saudi,XGBoost,40,10,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,41,1,29,Years_experience_lastorganization_From 5 to 10 years,1.8880850076675415
+saudi,XGBoost,41,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1532983779907227
+saudi,XGBoost,41,3,21,Years_Experience_From 5 to 10 years,0.9794797301292419
+saudi,XGBoost,41,4,22,Years_Experience_Less than 5 years,0.8983498215675354
+saudi,XGBoost,41,5,24,Years_Experience_ From 5 to 10 years,-0.8863202929496765
+saudi,XGBoost,41,6,212,Job_Opportunities_ No,0.6281453967094421
+saudi,XGBoost,41,7,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,41,8,166,Rewards&Wages_Satisfaction_ No,-0.33426806330680847
+saudi,XGBoost,41,9,35,Sector_Education sector,0.26231488585472107
+saudi,XGBoost,41,10,184,Emotional_Commitment_ High,-0.2612038850784302
+saudi,XGBoost,42,1,16,Years_Experience_From 11 to 15 years,-1.635096788406372
+saudi,XGBoost,42,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2564514875411987
+saudi,XGBoost,42,3,24,Years_Experience_ From 5 to 10 years,-0.8966405987739563
+saudi,XGBoost,42,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.7283260822296143
+saudi,XGBoost,42,5,35,Sector_Education sector,-0.6660590171813965
+saudi,XGBoost,42,6,22,Years_Experience_Less than 5 years,0.65973961353302
+saudi,XGBoost,42,7,212,Job_Opportunities_ No,-0.5688169598579407
+saudi,XGBoost,42,8,21,Years_Experience_From 5 to 10 years,0.5651710629463196
+saudi,XGBoost,42,9,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,42,10,29,Years_experience_lastorganization_From 5 to 10 years,-0.514286994934082
+saudi,XGBoost,43,1,26,Years_experience_lastorganization_ Less than 5 years,-1.404319405555725
+saudi,XGBoost,43,2,24,Years_Experience_ From 5 to 10 years,-0.8872696757316589
+saudi,XGBoost,43,3,22,Years_Experience_Less than 5 years,0.7985793352127075
+saudi,XGBoost,43,4,21,Years_Experience_From 5 to 10 years,0.6677722334861755
+saudi,XGBoost,43,5,212,Job_Opportunities_ No,-0.6320744156837463
+saudi,XGBoost,43,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.6069063544273376
+saudi,XGBoost,43,7,15,Years_Experience_ Less than 5 years,-0.5424476265907288
+saudi,XGBoost,43,8,166,Rewards&Wages_Satisfaction_ No,-0.37400248646736145
+saudi,XGBoost,43,9,184,Emotional_Commitment_ High,-0.368482768535614
+saudi,XGBoost,43,10,31,Years_experience_lastorganization_ From 16 to 20 years,-0.3629629611968994
+saudi,XGBoost,44,1,16,Years_Experience_From 11 to 15 years,-1.6410541534423828
+saudi,XGBoost,44,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2535067796707153
+saudi,XGBoost,44,3,24,Years_Experience_ From 5 to 10 years,-0.8966405987739563
+saudi,XGBoost,44,4,35,Sector_Education sector,-0.7324540019035339
+saudi,XGBoost,44,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7223687171936035
+saudi,XGBoost,44,6,22,Years_Experience_Less than 5 years,0.6641697287559509
+saudi,XGBoost,44,7,212,Job_Opportunities_ No,-0.5706983208656311
+saudi,XGBoost,44,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,44,9,21,Years_Experience_From 5 to 10 years,0.5347543358802795
+saudi,XGBoost,44,10,29,Years_experience_lastorganization_From 5 to 10 years,-0.5274304151535034
+saudi,XGBoost,45,1,22,Years_Experience_Less than 5 years,-4.918957710266113
+saudi,XGBoost,45,2,26,Years_experience_lastorganization_ Less than 5 years,1.470650553703308
+saudi,XGBoost,45,3,24,Years_Experience_ From 5 to 10 years,-0.7938265800476074
+saudi,XGBoost,45,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,45,5,21,Years_Experience_From 5 to 10 years,0.4344367980957031
+saudi,XGBoost,45,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3900880813598633
+saudi,XGBoost,45,7,35,Sector_Education sector,-0.36120685935020447
+saudi,XGBoost,45,8,212,Job_Opportunities_ No,-0.25115272402763367
+saudi,XGBoost,45,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20741073787212372
+saudi,XGBoost,45,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,46,1,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,46,2,26,Years_experience_lastorganization_ Less than 5 years,2.1806399822235107
+saudi,XGBoost,46,3,22,Years_Experience_Less than 5 years,1.230722427368164
+saudi,XGBoost,46,4,21,Years_Experience_From 5 to 10 years,0.8207890391349792
+saudi,XGBoost,46,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4566023349761963
+saudi,XGBoost,46,6,212,Job_Opportunities_ No,0.42897772789001465
+saudi,XGBoost,46,7,24,Years_Experience_ From 5 to 10 years,-0.39087387919425964
+saudi,XGBoost,46,8,166,Rewards&Wages_Satisfaction_ No,0.33375316858291626
+saudi,XGBoost,46,9,35,Sector_Education sector,0.2236703634262085
+saudi,XGBoost,46,10,202,Job_Stability_ No,-0.21708326041698456
+saudi,XGBoost,47,1,24,Years_Experience_ From 5 to 10 years,2.6795506477355957
+saudi,XGBoost,47,2,26,Years_experience_lastorganization_ Less than 5 years,2.114258289337158
+saudi,XGBoost,47,3,22,Years_Experience_Less than 5 years,1.2052967548370361
+saudi,XGBoost,47,4,21,Years_Experience_From 5 to 10 years,0.8101888298988342
+saudi,XGBoost,47,5,212,Job_Opportunities_ No,0.48264384269714355
+saudi,XGBoost,47,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43136876821517944
+saudi,XGBoost,47,7,166,Rewards&Wages_Satisfaction_ No,-0.2790675759315491
+saudi,XGBoost,47,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,47,9,35,Sector_Education sector,0.21846960484981537
+saudi,XGBoost,47,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2061796933412552
+saudi,XGBoost,48,1,21,Years_Experience_From 5 to 10 years,-3.960942506790161
+saudi,XGBoost,48,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0531026124954224
+saudi,XGBoost,48,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9767343401908875
+saudi,XGBoost,48,4,24,Years_Experience_ From 5 to 10 years,-0.8715333938598633
+saudi,XGBoost,48,5,22,Years_Experience_Less than 5 years,0.645567774772644
+saudi,XGBoost,48,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,48,7,212,Job_Opportunities_ No,0.391954630613327
+saudi,XGBoost,48,8,166,Rewards&Wages_Satisfaction_ No,0.3185632824897766
+saudi,XGBoost,48,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2163468897342682
+saudi,XGBoost,48,10,184,Emotional_Commitment_ High,-0.20847193896770477
+saudi,XGBoost,49,1,21,Years_Experience_From 5 to 10 years,-3.850693702697754
+saudi,XGBoost,49,2,29,Years_experience_lastorganization_From 5 to 10 years,1.0154818296432495
+saudi,XGBoost,49,3,26,Years_experience_lastorganization_ Less than 5 years,-0.994079053401947
+saudi,XGBoost,49,4,24,Years_Experience_ From 5 to 10 years,-0.8586201071739197
+saudi,XGBoost,49,5,22,Years_Experience_Less than 5 years,0.661651611328125
+saudi,XGBoost,49,6,15,Years_Experience_ Less than 5 years,-0.5430975556373596
+saudi,XGBoost,49,7,53,Department_Accounting,0.49945709109306335
+saudi,XGBoost,49,8,212,Job_Opportunities_ No,0.3833439350128174
+saudi,XGBoost,49,9,166,Rewards&Wages_Satisfaction_ No,0.35816726088523865
+saudi,XGBoost,49,10,188,Job_Engagement_ Easy,-0.27359724044799805
+saudi,XGBoost,50,1,22,Years_Experience_Less than 5 years,-5.247150421142578
+saudi,XGBoost,50,2,26,Years_experience_lastorganization_ Less than 5 years,1.3456166982650757
+saudi,XGBoost,50,3,24,Years_Experience_ From 5 to 10 years,-0.7912458181381226
+saudi,XGBoost,50,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,50,5,21,Years_Experience_From 5 to 10 years,0.45776480436325073
+saudi,XGBoost,50,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41987550258636475
+saudi,XGBoost,50,7,212,Job_Opportunities_ No,0.3255184292793274
+saudi,XGBoost,50,8,166,Rewards&Wages_Satisfaction_ No,-0.23536176979541779
+saudi,XGBoost,50,9,178,Business_Travel_ Travel rarely,0.20789310336112976
+saudi,XGBoost,50,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1946956217288971
+saudi,XGBoost,51,1,22,Years_Experience_Less than 5 years,-4.848577499389648
+saudi,XGBoost,51,2,26,Years_experience_lastorganization_ Less than 5 years,1.620028018951416
+saudi,XGBoost,51,3,24,Years_Experience_ From 5 to 10 years,-0.7982721924781799
+saudi,XGBoost,51,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,51,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.45017826557159424
+saudi,XGBoost,51,6,21,Years_Experience_From 5 to 10 years,0.42444363236427307
+saudi,XGBoost,51,7,212,Job_Opportunities_ No,0.33290696144104004
+saudi,XGBoost,51,8,35,Sector_Education sector,-0.32767993211746216
+saudi,XGBoost,51,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.201843723654747
+saudi,XGBoost,51,10,184,Emotional_Commitment_ High,-0.16388894617557526
+saudi,XGBoost,52,1,24,Years_Experience_ From 5 to 10 years,2.7466299533843994
+saudi,XGBoost,52,2,26,Years_experience_lastorganization_ Less than 5 years,2.04561710357666
+saudi,XGBoost,52,3,22,Years_Experience_Less than 5 years,1.165889859199524
+saudi,XGBoost,52,4,21,Years_Experience_From 5 to 10 years,0.7488610148429871
+saudi,XGBoost,52,5,212,Job_Opportunities_ No,-0.5151531100273132
+saudi,XGBoost,52,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43580442667007446
+saudi,XGBoost,52,7,188,Job_Engagement_ Easy,-0.24947813153266907
+saudi,XGBoost,52,8,202,Job_Stability_ No,-0.2366967499256134
+saudi,XGBoost,52,9,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,52,10,184,Emotional_Commitment_ High,-0.21436162292957306
+saudi,XGBoost,53,1,26,Years_experience_lastorganization_ Less than 5 years,-1.470760464668274
+saudi,XGBoost,53,2,24,Years_Experience_ From 5 to 10 years,-0.8932335376739502
+saudi,XGBoost,53,3,35,Sector_Education sector,-0.7493985891342163
+saudi,XGBoost,53,4,22,Years_Experience_Less than 5 years,0.7397175431251526
+saudi,XGBoost,53,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.6234775185585022
+saudi,XGBoost,53,6,21,Years_Experience_From 5 to 10 years,0.6058565974235535
+saudi,XGBoost,53,7,212,Job_Opportunities_ No,-0.5967764258384705
+saudi,XGBoost,53,8,15,Years_Experience_ Less than 5 years,-0.5424476265907288
+saudi,XGBoost,53,9,166,Rewards&Wages_Satisfaction_ No,-0.36422306299209595
+saudi,XGBoost,53,10,31,Years_experience_lastorganization_ From 16 to 20 years,-0.3629629611968994
+saudi,XGBoost,54,1,16,Years_Experience_From 11 to 15 years,-1.6378780603408813
+saudi,XGBoost,54,2,26,Years_experience_lastorganization_ Less than 5 years,-1.211865782737732
+saudi,XGBoost,54,3,24,Years_Experience_ From 5 to 10 years,-0.8968290090560913
+saudi,XGBoost,54,4,22,Years_Experience_Less than 5 years,0.6883883476257324
+saudi,XGBoost,54,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.6877655386924744
+saudi,XGBoost,54,6,21,Years_Experience_From 5 to 10 years,0.5942003130912781
+saudi,XGBoost,54,7,212,Job_Opportunities_ No,-0.5601698160171509
+saudi,XGBoost,54,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,54,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.53041011095047
+saudi,XGBoost,54,10,202,Job_Stability_ No,-0.35962212085723877
+saudi,XGBoost,55,1,16,Years_Experience_From 11 to 15 years,-1.6603885889053345
+saudi,XGBoost,55,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1290497779846191
+saudi,XGBoost,55,3,24,Years_Experience_ From 5 to 10 years,-0.8704568147659302
+saudi,XGBoost,55,4,22,Years_Experience_Less than 5 years,0.8126310706138611
+saudi,XGBoost,55,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.6848657131195068
+saudi,XGBoost,55,6,21,Years_Experience_From 5 to 10 years,0.6794004440307617
+saudi,XGBoost,55,7,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,55,8,29,Years_experience_lastorganization_From 5 to 10 years,-0.5331259369850159
+saudi,XGBoost,55,9,212,Job_Opportunities_ No,0.373512864112854
+saudi,XGBoost,55,10,166,Rewards&Wages_Satisfaction_ No,0.3589906096458435
+saudi,XGBoost,56,1,21,Years_Experience_From 5 to 10 years,-3.813927412033081
+saudi,XGBoost,56,2,26,Years_experience_lastorganization_ Less than 5 years,-1.085996389389038
+saudi,XGBoost,56,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0373425483703613
+saudi,XGBoost,56,4,24,Years_Experience_ From 5 to 10 years,-0.8869448900222778
+saudi,XGBoost,56,5,22,Years_Experience_Less than 5 years,0.584798276424408
+saudi,XGBoost,56,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,56,7,212,Job_Opportunities_ No,0.4542311728000641
+saudi,XGBoost,56,8,178,Business_Travel_ Travel rarely,0.27709800004959106
+saudi,XGBoost,56,9,166,Rewards&Wages_Satisfaction_ No,-0.24803426861763
+saudi,XGBoost,56,10,202,Job_Stability_ No,-0.2428549975156784
+saudi,XGBoost,57,1,21,Years_Experience_From 5 to 10 years,-3.5202476978302
+saudi,XGBoost,57,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1580448150634766
+saudi,XGBoost,57,3,29,Years_experience_lastorganization_From 5 to 10 years,1.1225790977478027
+saudi,XGBoost,57,4,24,Years_Experience_ From 5 to 10 years,-0.8945578336715698
+saudi,XGBoost,57,5,22,Years_Experience_Less than 5 years,0.5635994076728821
+saudi,XGBoost,57,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,57,7,212,Job_Opportunities_ No,-0.49874821305274963
+saudi,XGBoost,57,8,202,Job_Stability_ No,-0.27588245272636414
+saudi,XGBoost,57,9,166,Rewards&Wages_Satisfaction_ No,-0.23843738436698914
+saudi,XGBoost,57,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21091443300247192
+saudi,XGBoost,58,1,22,Years_Experience_Less than 5 years,-4.7908782958984375
+saudi,XGBoost,58,2,26,Years_experience_lastorganization_ Less than 5 years,1.5936652421951294
+saudi,XGBoost,58,3,24,Years_Experience_ From 5 to 10 years,-0.8054327964782715
+saudi,XGBoost,58,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,58,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.46331125497817993
+saudi,XGBoost,58,6,21,Years_Experience_From 5 to 10 years,0.43090370297431946
+saudi,XGBoost,58,7,212,Job_Opportunities_ No,-0.3521071970462799
+saudi,XGBoost,58,8,202,Job_Stability_ No,-0.2202473282814026
+saudi,XGBoost,58,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19983075559139252
+saudi,XGBoost,58,10,184,Emotional_Commitment_ High,-0.18215696513652802
+saudi,XGBoost,59,1,22,Years_Experience_Less than 5 years,-5.492514610290527
+saudi,XGBoost,59,2,26,Years_experience_lastorganization_ Less than 5 years,1.2954109907150269
+saudi,XGBoost,59,3,24,Years_Experience_ From 5 to 10 years,-0.7810585498809814
+saudi,XGBoost,59,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,59,5,21,Years_Experience_From 5 to 10 years,0.46636754274368286
+saudi,XGBoost,59,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4151054620742798
+saudi,XGBoost,59,7,212,Job_Opportunities_ No,0.3284658193588257
+saudi,XGBoost,59,8,166,Rewards&Wages_Satisfaction_ No,0.2250908613204956
+saudi,XGBoost,59,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2021879106760025
+saudi,XGBoost,59,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,60,1,22,Years_Experience_Less than 5 years,-5.240726470947266
+saudi,XGBoost,60,2,26,Years_experience_lastorganization_ Less than 5 years,1.3234026432037354
+saudi,XGBoost,60,3,24,Years_Experience_ From 5 to 10 years,-0.7877398729324341
+saudi,XGBoost,60,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,60,5,21,Years_Experience_From 5 to 10 years,0.4539933204650879
+saudi,XGBoost,60,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.44086939096450806
+saudi,XGBoost,60,7,187,Job_Engagement_ Difficult,0.3134568929672241
+saudi,XGBoost,60,8,202,Job_Stability_ No,0.21295525133609772
+saudi,XGBoost,60,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20080159604549408
+saudi,XGBoost,60,10,212,Job_Opportunities_ No,-0.16515371203422546
+saudi,XGBoost,61,1,24,Years_Experience_ From 5 to 10 years,2.569373369216919
+saudi,XGBoost,61,2,26,Years_experience_lastorganization_ Less than 5 years,1.8995282649993896
+saudi,XGBoost,61,3,22,Years_Experience_Less than 5 years,1.2376289367675781
+saudi,XGBoost,61,4,21,Years_Experience_From 5 to 10 years,0.8326292037963867
+saudi,XGBoost,61,5,212,Job_Opportunities_ No,0.4765557050704956
+saudi,XGBoost,61,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.458066463470459
+saudi,XGBoost,61,7,166,Rewards&Wages_Satisfaction_ No,0.27394023537635803
+saudi,XGBoost,61,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,61,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20238812267780304
+saudi,XGBoost,61,10,35,Sector_Education sector,0.2002502828836441
+saudi,XGBoost,62,1,26,Years_experience_lastorganization_ Less than 5 years,-1.2710469961166382
+saudi,XGBoost,62,2,22,Years_Experience_Less than 5 years,0.8855350017547607
+saudi,XGBoost,62,3,24,Years_Experience_ From 5 to 10 years,-0.8639339804649353
+saudi,XGBoost,62,4,21,Years_Experience_From 5 to 10 years,0.7409918308258057
+saudi,XGBoost,62,5,212,Job_Opportunities_ No,0.6288005709648132
+saudi,XGBoost,62,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.5897111892700195
+saudi,XGBoost,62,7,15,Years_Experience_ Less than 5 years,-0.5370847582817078
+saudi,XGBoost,62,8,184,Emotional_Commitment_ High,-0.36901038885116577
+saudi,XGBoost,62,9,31,Years_experience_lastorganization_ From 16 to 20 years,-0.3629629611968994
+saudi,XGBoost,62,10,17,Years_Experience_From 16 to 20 years,0.3294868469238281
+saudi,XGBoost,63,1,21,Years_Experience_From 5 to 10 years,-3.606658935546875
+saudi,XGBoost,63,2,26,Years_experience_lastorganization_ Less than 5 years,-1.145166277885437
+saudi,XGBoost,63,3,29,Years_experience_lastorganization_From 5 to 10 years,1.08231520652771
+saudi,XGBoost,63,4,24,Years_Experience_ From 5 to 10 years,-0.8915369510650635
+saudi,XGBoost,63,5,22,Years_Experience_Less than 5 years,0.5566539764404297
+saudi,XGBoost,63,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,63,7,212,Job_Opportunities_ No,0.4321114122867584
+saudi,XGBoost,63,8,35,Sector_Education sector,-0.39373499155044556
+saudi,XGBoost,63,9,166,Rewards&Wages_Satisfaction_ No,-0.3185303509235382
+saudi,XGBoost,63,10,202,Job_Stability_ No,-0.2419532984495163
+saudi,XGBoost,64,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,64,2,26,Years_experience_lastorganization_ Less than 5 years,2.2331528663635254
+saudi,XGBoost,64,3,22,Years_Experience_Less than 5 years,1.1853362321853638
+saudi,XGBoost,64,4,21,Years_Experience_From 5 to 10 years,0.7685948610305786
+saudi,XGBoost,64,5,212,Job_Opportunities_ No,-0.5360017418861389
+saudi,XGBoost,64,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.46123048663139343
+saudi,XGBoost,64,7,24,Years_Experience_ From 5 to 10 years,-0.39800170063972473
+saudi,XGBoost,64,8,166,Rewards&Wages_Satisfaction_ No,0.3366124629974365
+saudi,XGBoost,64,9,202,Job_Stability_ No,-0.23154282569885254
+saudi,XGBoost,64,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20850197970867157
+saudi,XGBoost,65,1,16,Years_Experience_From 11 to 15 years,-1.635096788406372
+saudi,XGBoost,65,2,26,Years_experience_lastorganization_ Less than 5 years,-1.305389165878296
+saudi,XGBoost,65,3,24,Years_Experience_ From 5 to 10 years,-0.9032909870147705
+saudi,XGBoost,65,4,35,Sector_Education sector,-0.7208813428878784
+saudi,XGBoost,65,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7166855931282043
+saudi,XGBoost,65,6,22,Years_Experience_Less than 5 years,0.6314050555229187
+saudi,XGBoost,65,7,212,Job_Opportunities_ No,-0.5622872114181519
+saudi,XGBoost,65,8,29,Years_experience_lastorganization_From 5 to 10 years,-0.5555528998374939
+saudi,XGBoost,65,9,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,65,10,21,Years_Experience_From 5 to 10 years,0.5030859708786011
+saudi,XGBoost,66,1,22,Years_Experience_Less than 5 years,-4.920138359069824
+saudi,XGBoost,66,2,26,Years_experience_lastorganization_ Less than 5 years,1.4138679504394531
+saudi,XGBoost,66,3,24,Years_Experience_ From 5 to 10 years,-0.7928780317306519
+saudi,XGBoost,66,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,66,5,21,Years_Experience_From 5 to 10 years,0.44375208020210266
+saudi,XGBoost,66,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3842281699180603
+saudi,XGBoost,66,7,35,Sector_Education sector,-0.33355647325515747
+saudi,XGBoost,66,8,212,Job_Opportunities_ No,-0.27581730484962463
+saudi,XGBoost,66,9,166,Rewards&Wages_Satisfaction_ No,0.22354337573051453
+saudi,XGBoost,66,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20919069647789001
+saudi,XGBoost,67,1,22,Years_Experience_Less than 5 years,-5.239900588989258
+saudi,XGBoost,67,2,26,Years_experience_lastorganization_ Less than 5 years,1.4005182981491089
+saudi,XGBoost,67,3,24,Years_Experience_ From 5 to 10 years,-0.7818479537963867
+saudi,XGBoost,67,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,67,5,21,Years_Experience_From 5 to 10 years,0.44526827335357666
+saudi,XGBoost,67,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.44326868653297424
+saudi,XGBoost,67,7,35,Sector_Education sector,-0.2582918107509613
+saudi,XGBoost,67,8,212,Job_Opportunities_ No,0.2536714971065521
+saudi,XGBoost,67,9,166,Rewards&Wages_Satisfaction_ No,0.2144613415002823
+saudi,XGBoost,67,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19298090040683746
+saudi,XGBoost,68,1,22,Years_Experience_Less than 5 years,-4.842775344848633
+saudi,XGBoost,68,2,26,Years_experience_lastorganization_ Less than 5 years,1.4593005180358887
+saudi,XGBoost,68,3,24,Years_Experience_ From 5 to 10 years,-0.7962782979011536
+saudi,XGBoost,68,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,68,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.440385639667511
+saudi,XGBoost,68,6,21,Years_Experience_From 5 to 10 years,0.42451807856559753
+saudi,XGBoost,68,7,212,Job_Opportunities_ No,0.36371952295303345
+saudi,XGBoost,68,8,35,Sector_Education sector,-0.3447266221046448
+saudi,XGBoost,68,9,184,Emotional_Commitment_ High,-0.22954005002975464
+saudi,XGBoost,68,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1929076611995697
+saudi,XGBoost,69,1,26,Years_experience_lastorganization_ Less than 5 years,2.4125754833221436
+saudi,XGBoost,69,2,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,69,3,22,Years_Experience_Less than 5 years,1.173550009727478
+saudi,XGBoost,69,4,21,Years_Experience_From 5 to 10 years,0.7810870409011841
+saudi,XGBoost,69,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.43715357780456543
+saudi,XGBoost,69,6,212,Job_Opportunities_ No,-0.4163091778755188
+saudi,XGBoost,69,7,24,Years_Experience_ From 5 to 10 years,-0.40612128376960754
+saudi,XGBoost,69,8,166,Rewards&Wages_Satisfaction_ No,-0.24269114434719086
+saudi,XGBoost,69,9,202,Job_Stability_ No,0.23825600743293762
+saudi,XGBoost,69,10,35,Sector_Education sector,0.21807238459587097
+saudi,XGBoost,70,1,22,Years_Experience_Less than 5 years,-4.896241188049316
+saudi,XGBoost,70,2,26,Years_experience_lastorganization_ Less than 5 years,1.489441990852356
+saudi,XGBoost,70,3,24,Years_Experience_ From 5 to 10 years,-0.8024001717567444
+saudi,XGBoost,70,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,70,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.44574207067489624
+saudi,XGBoost,70,6,21,Years_Experience_From 5 to 10 years,0.43766868114471436
+saudi,XGBoost,70,7,212,Job_Opportunities_ No,-0.2977071702480316
+saudi,XGBoost,70,8,184,Emotional_Commitment_ High,-0.2625323534011841
+saudi,XGBoost,70,9,202,Job_Stability_ No,0.244300976395607
+saudi,XGBoost,70,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1908060759305954
+saudi,XGBoost,71,1,22,Years_Experience_Less than 5 years,-5.277759552001953
+saudi,XGBoost,71,2,26,Years_experience_lastorganization_ Less than 5 years,1.4269821643829346
+saudi,XGBoost,71,3,24,Years_Experience_ From 5 to 10 years,-0.7856649160385132
+saudi,XGBoost,71,4,15,Years_Experience_ Less than 5 years,-0.5430975556373596
+saudi,XGBoost,71,5,21,Years_Experience_From 5 to 10 years,0.43992355465888977
+saudi,XGBoost,71,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.40765461325645447
+saudi,XGBoost,71,7,53,Department_Accounting,0.3711114525794983
+saudi,XGBoost,71,8,212,Job_Opportunities_ No,0.33884960412979126
+saudi,XGBoost,71,9,166,Rewards&Wages_Satisfaction_ No,-0.23129454255104065
+saudi,XGBoost,71,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19572731852531433
+saudi,XGBoost,72,1,22,Years_Experience_Less than 5 years,-4.828965187072754
+saudi,XGBoost,72,2,26,Years_experience_lastorganization_ Less than 5 years,1.5627731084823608
+saudi,XGBoost,72,3,24,Years_Experience_ From 5 to 10 years,-0.8043909072875977
+saudi,XGBoost,72,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,72,5,21,Years_Experience_From 5 to 10 years,0.43934720754623413
+saudi,XGBoost,72,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4318864047527313
+saudi,XGBoost,72,7,212,Job_Opportunities_ No,-0.3791252374649048
+saudi,XGBoost,72,8,184,Emotional_Commitment_ High,-0.24091562628746033
+saudi,XGBoost,72,9,202,Job_Stability_ No,-0.21433624625205994
+saudi,XGBoost,72,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20235824584960938
+saudi,XGBoost,73,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,73,2,26,Years_experience_lastorganization_ Less than 5 years,2.2191548347473145
+saudi,XGBoost,73,3,22,Years_Experience_Less than 5 years,1.2046892642974854
+saudi,XGBoost,73,4,21,Years_Experience_From 5 to 10 years,0.7906769514083862
+saudi,XGBoost,73,5,212,Job_Opportunities_ No,-0.4315755367279053
+saudi,XGBoost,73,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4005875587463379
+saudi,XGBoost,73,7,24,Years_Experience_ From 5 to 10 years,-0.39659756422042847
+saudi,XGBoost,73,8,166,Rewards&Wages_Satisfaction_ No,0.2629645764827728
+saudi,XGBoost,73,9,202,Job_Stability_ No,0.22773438692092896
+saudi,XGBoost,73,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21745836734771729
+saudi,XGBoost,74,1,21,Years_Experience_From 5 to 10 years,-3.73460054397583
+saudi,XGBoost,74,2,26,Years_experience_lastorganization_ Less than 5 years,-1.020430326461792
+saudi,XGBoost,74,3,29,Years_experience_lastorganization_From 5 to 10 years,0.959725558757782
+saudi,XGBoost,74,4,24,Years_Experience_ From 5 to 10 years,-0.8758956789970398
+saudi,XGBoost,74,5,22,Years_Experience_Less than 5 years,0.623020589351654
+saudi,XGBoost,74,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,74,7,212,Job_Opportunities_ No,-0.4800332188606262
+saudi,XGBoost,74,8,166,Rewards&Wages_Satisfaction_ No,0.4047899544239044
+saudi,XGBoost,74,9,178,Business_Travel_ Travel rarely,0.2731204628944397
+saudi,XGBoost,74,10,202,Job_Stability_ No,-0.2599358558654785
+saudi,XGBoost,75,1,26,Years_experience_lastorganization_ Less than 5 years,2.23282790184021
+saudi,XGBoost,75,2,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,75,3,22,Years_Experience_Less than 5 years,1.2319940328598022
+saudi,XGBoost,75,4,21,Years_Experience_From 5 to 10 years,0.8255505561828613
+saudi,XGBoost,75,5,212,Job_Opportunities_ No,0.45150282979011536
+saudi,XGBoost,75,6,24,Years_Experience_ From 5 to 10 years,-0.4399353563785553
+saudi,XGBoost,75,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.41269850730895996
+saudi,XGBoost,75,8,188,Job_Engagement_ Easy,-0.2980075478553772
+saudi,XGBoost,75,9,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,75,10,35,Sector_Education sector,0.2225046455860138
+saudi,XGBoost,76,1,24,Years_Experience_ From 5 to 10 years,2.721660614013672
+saudi,XGBoost,76,2,26,Years_experience_lastorganization_ Less than 5 years,2.2532949447631836
+saudi,XGBoost,76,3,22,Years_Experience_Less than 5 years,1.1894069910049438
+saudi,XGBoost,76,4,21,Years_Experience_From 5 to 10 years,0.7895012497901917
+saudi,XGBoost,76,5,212,Job_Opportunities_ No,0.4739236831665039
+saudi,XGBoost,76,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.46349000930786133
+saudi,XGBoost,76,7,184,Emotional_Commitment_ High,-0.27013838291168213
+saudi,XGBoost,76,8,202,Job_Stability_ No,-0.24756895005702972
+saudi,XGBoost,76,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,76,10,166,Rewards&Wages_Satisfaction_ No,-0.21466398239135742
+saudi,XGBoost,77,1,26,Years_experience_lastorganization_ Less than 5 years,2.2939844131469727
+saudi,XGBoost,77,2,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,77,3,22,Years_Experience_Less than 5 years,1.213862419128418
+saudi,XGBoost,77,4,21,Years_Experience_From 5 to 10 years,0.8123946189880371
+saudi,XGBoost,77,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4313720166683197
+saudi,XGBoost,77,6,212,Job_Opportunities_ No,0.42011335492134094
+saudi,XGBoost,77,7,24,Years_Experience_ From 5 to 10 years,-0.4043866693973541
+saudi,XGBoost,77,8,166,Rewards&Wages_Satisfaction_ No,-0.36050325632095337
+saudi,XGBoost,77,9,202,Job_Stability_ No,0.23103183507919312
+saudi,XGBoost,77,10,35,Sector_Education sector,0.21471454203128815
+saudi,XGBoost,78,1,24,Years_Experience_ From 5 to 10 years,3.1085448265075684
+saudi,XGBoost,78,2,29,Years_experience_lastorganization_From 5 to 10 years,1.8536202907562256
+saudi,XGBoost,78,3,22,Years_Experience_Less than 5 years,0.9756152033805847
+saudi,XGBoost,78,4,21,Years_Experience_From 5 to 10 years,0.9713823795318604
+saudi,XGBoost,78,5,26,Years_experience_lastorganization_ Less than 5 years,-0.9203513264656067
+saudi,XGBoost,78,6,212,Job_Opportunities_ No,0.5231728553771973
+saudi,XGBoost,78,7,202,Job_Stability_ No,-0.32049623131752014
+saudi,XGBoost,78,8,166,Rewards&Wages_Satisfaction_ No,-0.2477075755596161
+saudi,XGBoost,78,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,78,10,35,Sector_Education sector,0.2196018546819687
+saudi,XGBoost,79,1,21,Years_Experience_From 5 to 10 years,-3.5071961879730225
+saudi,XGBoost,79,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0264596939086914
+saudi,XGBoost,79,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9622380137443542
+saudi,XGBoost,79,4,24,Years_Experience_ From 5 to 10 years,-0.8799053430557251
+saudi,XGBoost,79,5,22,Years_Experience_Less than 5 years,0.6121231913566589
+saudi,XGBoost,79,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,79,7,35,Sector_Education sector,-0.4103511869907379
+saudi,XGBoost,79,8,212,Job_Opportunities_ No,-0.3827219307422638
+saudi,XGBoost,79,9,166,Rewards&Wages_Satisfaction_ No,0.3741994798183441
+saudi,XGBoost,79,10,178,Business_Travel_ Travel rarely,0.29322540760040283
+saudi,XGBoost,80,1,22,Years_Experience_Less than 5 years,-5.256789207458496
+saudi,XGBoost,80,2,26,Years_experience_lastorganization_ Less than 5 years,1.30817711353302
+saudi,XGBoost,80,3,24,Years_Experience_ From 5 to 10 years,-0.7895195484161377
+saudi,XGBoost,80,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,80,5,21,Years_Experience_From 5 to 10 years,0.4594844877719879
+saudi,XGBoost,80,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.40925878286361694
+saudi,XGBoost,80,7,212,Job_Opportunities_ No,-0.30427226424217224
+saudi,XGBoost,80,8,202,Job_Stability_ No,0.21864213049411774
+saudi,XGBoost,80,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20816457271575928
+saudi,XGBoost,80,10,166,Rewards&Wages_Satisfaction_ No,0.18715229630470276
+saudi,XGBoost,81,1,21,Years_Experience_From 5 to 10 years,-3.5865392684936523
+saudi,XGBoost,81,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1751022338867188
+saudi,XGBoost,81,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0396087169647217
+saudi,XGBoost,81,4,24,Years_Experience_ From 5 to 10 years,-0.8963500261306763
+saudi,XGBoost,81,5,22,Years_Experience_Less than 5 years,0.5540831685066223
+saudi,XGBoost,81,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,81,7,212,Job_Opportunities_ No,-0.4601658284664154
+saudi,XGBoost,81,8,202,Job_Stability_ No,-0.3580970764160156
+saudi,XGBoost,81,9,166,Rewards&Wages_Satisfaction_ No,-0.24706393480300903
+saudi,XGBoost,81,10,184,Emotional_Commitment_ High,-0.22156886756420135
+saudi,XGBoost,82,1,24,Years_Experience_ From 5 to 10 years,2.7072079181671143
+saudi,XGBoost,82,2,26,Years_experience_lastorganization_ Less than 5 years,2.236163377761841
+saudi,XGBoost,82,3,22,Years_Experience_Less than 5 years,1.1891331672668457
+saudi,XGBoost,82,4,21,Years_Experience_From 5 to 10 years,0.7863735556602478
+saudi,XGBoost,82,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.48376721143722534
+saudi,XGBoost,82,6,212,Job_Opportunities_ No,0.4466322660446167
+saudi,XGBoost,82,7,184,Emotional_Commitment_ High,-0.24936825037002563
+saudi,XGBoost,82,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,82,9,166,Rewards&Wages_Satisfaction_ No,-0.21718859672546387
+saudi,XGBoost,82,10,35,Sector_Education sector,0.21235442161560059
+saudi,XGBoost,83,1,21,Years_Experience_From 5 to 10 years,-3.5676729679107666
+saudi,XGBoost,83,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1259796619415283
+saudi,XGBoost,83,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0253722667694092
+saudi,XGBoost,83,4,24,Years_Experience_ From 5 to 10 years,-0.8964220881462097
+saudi,XGBoost,83,5,22,Years_Experience_Less than 5 years,0.5578837394714355
+saudi,XGBoost,83,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,83,7,212,Job_Opportunities_ No,-0.4781702756881714
+saudi,XGBoost,83,8,202,Job_Stability_ No,-0.3253931701183319
+saudi,XGBoost,83,9,178,Business_Travel_ Travel rarely,0.24931278824806213
+saudi,XGBoost,83,10,166,Rewards&Wages_Satisfaction_ No,-0.2351635992527008
+saudi,XGBoost,84,1,22,Years_Experience_Less than 5 years,-5.503307342529297
+saudi,XGBoost,84,2,26,Years_experience_lastorganization_ Less than 5 years,1.3097981214523315
+saudi,XGBoost,84,3,24,Years_Experience_ From 5 to 10 years,-0.7801489233970642
+saudi,XGBoost,84,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,84,5,21,Years_Experience_From 5 to 10 years,0.4660329222679138
+saudi,XGBoost,84,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.45631906390190125
+saudi,XGBoost,84,7,212,Job_Opportunities_ No,0.3514515161514282
+saudi,XGBoost,84,8,166,Rewards&Wages_Satisfaction_ No,0.237126886844635
+saudi,XGBoost,84,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.1924392431974411
+saudi,XGBoost,84,10,202,Job_Stability_ No,-0.16235539317131042
+saudi,XGBoost,85,1,16,Years_Experience_From 11 to 15 years,-1.6426259279251099
+saudi,XGBoost,85,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0942296981811523
+saudi,XGBoost,85,3,24,Years_Experience_ From 5 to 10 years,-0.8759484887123108
+saudi,XGBoost,85,4,22,Years_Experience_Less than 5 years,0.7723603844642639
+saudi,XGBoost,85,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.680874228477478
+saudi,XGBoost,85,6,21,Years_Experience_From 5 to 10 years,0.6444945335388184
+saudi,XGBoost,85,7,212,Job_Opportunities_ No,-0.5717134475708008
+saudi,XGBoost,85,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,85,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.4984341859817505
+saudi,XGBoost,85,10,166,Rewards&Wages_Satisfaction_ No,0.4374391734600067
+saudi,XGBoost,86,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,86,2,26,Years_experience_lastorganization_ Less than 5 years,2.176917314529419
+saudi,XGBoost,86,3,22,Years_Experience_Less than 5 years,1.208538293838501
+saudi,XGBoost,86,4,21,Years_Experience_From 5 to 10 years,0.789665162563324
+saudi,XGBoost,86,5,212,Job_Opportunities_ No,-0.4519517421722412
+saudi,XGBoost,86,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4362110495567322
+saudi,XGBoost,86,7,24,Years_Experience_ From 5 to 10 years,-0.3965299129486084
+saudi,XGBoost,86,8,166,Rewards&Wages_Satisfaction_ No,0.35659047961235046
+saudi,XGBoost,86,9,202,Job_Stability_ No,0.29576045274734497
+saudi,XGBoost,86,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21380598843097687
+saudi,XGBoost,87,1,24,Years_Experience_ From 5 to 10 years,2.5777759552001953
+saudi,XGBoost,87,2,26,Years_experience_lastorganization_ Less than 5 years,1.874072551727295
+saudi,XGBoost,87,3,22,Years_Experience_Less than 5 years,1.2387522459030151
+saudi,XGBoost,87,4,21,Years_Experience_From 5 to 10 years,0.8295345306396484
+saudi,XGBoost,87,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4083769619464874
+saudi,XGBoost,87,6,212,Job_Opportunities_ No,0.36822569370269775
+saudi,XGBoost,87,7,166,Rewards&Wages_Satisfaction_ No,0.3074907958507538
+saudi,XGBoost,87,8,35,Sector_Education sector,0.23374536633491516
+saudi,XGBoost,87,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,87,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20869968831539154
+saudi,XGBoost,88,1,16,Years_Experience_From 11 to 15 years,-1.6386350393295288
+saudi,XGBoost,88,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2075902223587036
+saudi,XGBoost,88,3,24,Years_Experience_ From 5 to 10 years,-0.898619532585144
+saudi,XGBoost,88,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.6992644667625427
+saudi,XGBoost,88,5,22,Years_Experience_Less than 5 years,0.6962151527404785
+saudi,XGBoost,88,6,21,Years_Experience_From 5 to 10 years,0.6015887260437012
+saudi,XGBoost,88,7,212,Job_Opportunities_ No,-0.5589584708213806
+saudi,XGBoost,88,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,88,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.516362726688385
+saudi,XGBoost,88,10,202,Job_Stability_ No,-0.41423702239990234
+saudi,XGBoost,89,1,24,Years_Experience_ From 5 to 10 years,3.046018362045288
+saudi,XGBoost,89,2,29,Years_experience_lastorganization_From 5 to 10 years,1.787847876548767
+saudi,XGBoost,89,3,22,Years_Experience_Less than 5 years,1.0032209157943726
+saudi,XGBoost,89,4,21,Years_Experience_From 5 to 10 years,0.9855705499649048
+saudi,XGBoost,89,5,26,Years_experience_lastorganization_ Less than 5 years,-0.8905371427536011
+saudi,XGBoost,89,6,212,Job_Opportunities_ No,0.5517717003822327
+saudi,XGBoost,89,7,166,Rewards&Wages_Satisfaction_ No,-0.318418949842453
+saudi,XGBoost,89,8,188,Job_Engagement_ Easy,-0.24451714754104614
+saudi,XGBoost,89,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,89,10,35,Sector_Education sector,0.2199971228837967
+saudi,XGBoost,90,1,22,Years_Experience_Less than 5 years,-5.129960060119629
+saudi,XGBoost,90,2,26,Years_experience_lastorganization_ Less than 5 years,1.2883403301239014
+saudi,XGBoost,90,3,24,Years_Experience_ From 5 to 10 years,-0.7897905111312866
+saudi,XGBoost,90,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,90,5,21,Years_Experience_From 5 to 10 years,0.4605073928833008
+saudi,XGBoost,90,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.42431890964508057
+saudi,XGBoost,90,7,202,Job_Stability_ No,0.2691723704338074
+saudi,XGBoost,90,8,212,Job_Opportunities_ No,-0.2583571672439575
+saudi,XGBoost,90,9,178,Business_Travel_ Travel rarely,0.21792565286159515
+saudi,XGBoost,90,10,188,Job_Engagement_ Easy,-0.20949673652648926
+saudi,XGBoost,91,1,24,Years_Experience_ From 5 to 10 years,2.59735369682312
+saudi,XGBoost,91,2,26,Years_experience_lastorganization_ Less than 5 years,1.931861400604248
+saudi,XGBoost,91,3,22,Years_Experience_Less than 5 years,1.1572636365890503
+saudi,XGBoost,91,4,21,Years_Experience_From 5 to 10 years,0.7578068971633911
+saudi,XGBoost,91,5,35,Sector_Education sector,-0.5779809951782227
+saudi,XGBoost,91,6,212,Job_Opportunities_ No,0.46074479818344116
+saudi,XGBoost,91,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.44505369663238525
+saudi,XGBoost,91,8,166,Rewards&Wages_Satisfaction_ No,0.25021106004714966
+saudi,XGBoost,91,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,91,10,202,Job_Stability_ No,-0.21227186918258667
+saudi,XGBoost,92,1,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,92,2,29,Years_experience_lastorganization_From 5 to 10 years,1.5933210849761963
+saudi,XGBoost,92,3,21,Years_Experience_From 5 to 10 years,1.0163648128509521
+saudi,XGBoost,92,4,22,Years_Experience_Less than 5 years,0.9959617257118225
+saudi,XGBoost,92,5,26,Years_experience_lastorganization_ Less than 5 years,-0.979988157749176
+saudi,XGBoost,92,6,212,Job_Opportunities_ No,0.524520754814148
+saudi,XGBoost,92,7,24,Years_Experience_ From 5 to 10 years,-0.5138983726501465
+saudi,XGBoost,92,8,166,Rewards&Wages_Satisfaction_ No,0.40623611211776733
+saudi,XGBoost,92,9,178,Business_Travel_ Travel rarely,0.29368215799331665
+saudi,XGBoost,92,10,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,93,1,24,Years_Experience_ From 5 to 10 years,2.564596176147461
+saudi,XGBoost,93,2,26,Years_experience_lastorganization_ Less than 5 years,1.8764852285385132
+saudi,XGBoost,93,3,22,Years_Experience_Less than 5 years,1.2503941059112549
+saudi,XGBoost,93,4,21,Years_Experience_From 5 to 10 years,0.8260770440101624
+saudi,XGBoost,93,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.42253443598747253
+saudi,XGBoost,93,6,212,Job_Opportunities_ No,0.3967995345592499
+saudi,XGBoost,93,7,166,Rewards&Wages_Satisfaction_ No,0.2621273398399353
+saudi,XGBoost,93,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,93,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20833803713321686
+saudi,XGBoost,93,10,35,Sector_Education sector,0.2039557844400406
+saudi,XGBoost,94,1,24,Years_Experience_ From 5 to 10 years,2.662255048751831
+saudi,XGBoost,94,2,26,Years_experience_lastorganization_ Less than 5 years,1.9617680311203003
+saudi,XGBoost,94,3,22,Years_Experience_Less than 5 years,1.2186781167984009
+saudi,XGBoost,94,4,21,Years_Experience_From 5 to 10 years,0.8246146440505981
+saudi,XGBoost,94,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4160570502281189
+saudi,XGBoost,94,6,212,Job_Opportunities_ No,0.39908385276794434
+saudi,XGBoost,94,7,166,Rewards&Wages_Satisfaction_ No,-0.2662709355354309
+saudi,XGBoost,94,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,94,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20684167742729187
+saudi,XGBoost,94,10,35,Sector_Education sector,0.2013334035873413
+saudi,XGBoost,95,1,26,Years_experience_lastorganization_ Less than 5 years,2.3339149951934814
+saudi,XGBoost,95,2,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,95,3,22,Years_Experience_Less than 5 years,1.1949840784072876
+saudi,XGBoost,95,4,21,Years_Experience_From 5 to 10 years,0.8144162893295288
+saudi,XGBoost,95,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4495978057384491
+saudi,XGBoost,95,6,24,Years_Experience_ From 5 to 10 years,-0.3987361788749695
+saudi,XGBoost,95,7,212,Job_Opportunities_ No,0.3668922483921051
+saudi,XGBoost,95,8,166,Rewards&Wages_Satisfaction_ No,-0.24564994871616364
+saudi,XGBoost,95,9,168,Get_ Deserved_Promotion_ No,-0.208209827542305
+saudi,XGBoost,95,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2008809745311737
+saudi,XGBoost,96,1,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,96,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0815118551254272
+saudi,XGBoost,96,3,30,Years_experience_lastorganization_ From 11 to 15 years,0.9205556511878967
+saudi,XGBoost,96,4,22,Years_Experience_Less than 5 years,0.9135558009147644
+saudi,XGBoost,96,5,35,Sector_Education sector,-0.7511084675788879
+saudi,XGBoost,96,6,21,Years_Experience_From 5 to 10 years,0.737662672996521
+saudi,XGBoost,96,7,212,Job_Opportunities_ No,0.581713855266571
+saudi,XGBoost,96,8,24,Years_Experience_ From 5 to 10 years,-0.5184463262557983
+saudi,XGBoost,96,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.5075710415840149
+saudi,XGBoost,96,10,166,Rewards&Wages_Satisfaction_ No,0.45593082904815674
+saudi,XGBoost,97,1,24,Years_Experience_ From 5 to 10 years,2.690223455429077
+saudi,XGBoost,97,2,26,Years_experience_lastorganization_ Less than 5 years,1.9488391876220703
+saudi,XGBoost,97,3,22,Years_Experience_Less than 5 years,1.2129985094070435
+saudi,XGBoost,97,4,21,Years_Experience_From 5 to 10 years,0.7866142988204956
+saudi,XGBoost,97,5,212,Job_Opportunities_ No,-0.41856375336647034
+saudi,XGBoost,97,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41397809982299805
+saudi,XGBoost,97,7,166,Rewards&Wages_Satisfaction_ No,0.30193090438842773
+saudi,XGBoost,97,8,202,Job_Stability_ No,0.27057966589927673
+saudi,XGBoost,97,9,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,97,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21810264885425568
+saudi,XGBoost,98,1,22,Years_Experience_Less than 5 years,-5.159116744995117
+saudi,XGBoost,98,2,26,Years_experience_lastorganization_ Less than 5 years,1.5042465925216675
+saudi,XGBoost,98,3,24,Years_Experience_ From 5 to 10 years,-0.7941650748252869
+saudi,XGBoost,98,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,98,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.47299039363861084
+saudi,XGBoost,98,6,21,Years_Experience_From 5 to 10 years,0.4531533718109131
+saudi,XGBoost,98,7,212,Job_Opportunities_ No,0.3441788852214813
+saudi,XGBoost,98,8,184,Emotional_Commitment_ High,-0.23935316503047943
+saudi,XGBoost,98,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.18914413452148438
+saudi,XGBoost,98,10,168,Get_ Deserved_Promotion_ No,-0.18806339800357819
+saudi,XGBoost,99,1,22,Years_Experience_Less than 5 years,-5.555710792541504
+saudi,XGBoost,99,2,26,Years_experience_lastorganization_ Less than 5 years,1.186560869216919
+saudi,XGBoost,99,3,24,Years_Experience_ From 5 to 10 years,-0.7793363928794861
+saudi,XGBoost,99,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,99,5,21,Years_Experience_From 5 to 10 years,0.4796939492225647
+saudi,XGBoost,99,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.39561718702316284
+saudi,XGBoost,99,7,212,Job_Opportunities_ No,0.268900066614151
+saudi,XGBoost,99,8,166,Rewards&Wages_Satisfaction_ No,0.21257995069026947
+saudi,XGBoost,99,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.204740971326828
+saudi,XGBoost,99,10,178,Business_Travel_ Travel rarely,0.19304649531841278
+saudi,XGBoost,100,1,22,Years_Experience_Less than 5 years,-4.939573287963867
+saudi,XGBoost,100,2,26,Years_experience_lastorganization_ Less than 5 years,1.5339699983596802
+saudi,XGBoost,100,3,24,Years_Experience_ From 5 to 10 years,-0.8029302954673767
+saudi,XGBoost,100,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,100,5,21,Years_Experience_From 5 to 10 years,0.4578382074832916
+saudi,XGBoost,100,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3928185701370239
+saudi,XGBoost,100,7,212,Job_Opportunities_ No,-0.3533387780189514
+saudi,XGBoost,100,8,166,Rewards&Wages_Satisfaction_ No,-0.24003565311431885
+saudi,XGBoost,100,9,202,Job_Stability_ No,-0.21170370280742645
+saudi,XGBoost,100,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19848373532295227
+saudi,XGBoost,101,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,101,2,26,Years_experience_lastorganization_ Less than 5 years,2.1649248600006104
+saudi,XGBoost,101,3,22,Years_Experience_Less than 5 years,1.1488425731658936
+saudi,XGBoost,101,4,21,Years_Experience_From 5 to 10 years,0.7312169671058655
+saudi,XGBoost,101,5,35,Sector_Education sector,-0.5036468505859375
+saudi,XGBoost,101,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.40016910433769226
+saudi,XGBoost,101,7,24,Years_Experience_ From 5 to 10 years,-0.3927631974220276
+saudi,XGBoost,101,8,212,Job_Opportunities_ No,-0.33278194069862366
+saudi,XGBoost,101,9,166,Rewards&Wages_Satisfaction_ No,0.3282005786895752
+saudi,XGBoost,101,10,187,Job_Engagement_ Difficult,0.2911677956581116
+saudi,XGBoost,102,1,24,Years_Experience_ From 5 to 10 years,3.0262033939361572
+saudi,XGBoost,102,2,29,Years_experience_lastorganization_From 5 to 10 years,1.7810659408569336
+saudi,XGBoost,102,3,22,Years_Experience_Less than 5 years,1.010336995124817
+saudi,XGBoost,102,4,21,Years_Experience_From 5 to 10 years,0.9915452003479004
+saudi,XGBoost,102,5,26,Years_experience_lastorganization_ Less than 5 years,-0.8905757069587708
+saudi,XGBoost,102,6,212,Job_Opportunities_ No,0.4182668924331665
+saudi,XGBoost,102,7,166,Rewards&Wages_Satisfaction_ No,-0.2837347388267517
+saudi,XGBoost,102,8,35,Sector_Education sector,0.25503140687942505
+saudi,XGBoost,102,9,202,Job_Stability_ No,-0.24820822477340698
+saudi,XGBoost,102,10,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,103,1,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,103,2,26,Years_experience_lastorganization_ Less than 5 years,2.1129119396209717
+saudi,XGBoost,103,3,22,Years_Experience_Less than 5 years,1.1477059125900269
+saudi,XGBoost,103,4,21,Years_Experience_From 5 to 10 years,0.7627485394477844
+saudi,XGBoost,103,5,35,Sector_Education sector,-0.6210893392562866
+saudi,XGBoost,103,6,24,Years_Experience_ From 5 to 10 years,-0.43981122970581055
+saudi,XGBoost,103,7,212,Job_Opportunities_ No,0.4374854564666748
+saudi,XGBoost,103,8,29,Years_experience_lastorganization_From 5 to 10 years,-0.4083637595176697
+saudi,XGBoost,103,9,188,Job_Engagement_ Easy,-0.27693915367126465
+saudi,XGBoost,103,10,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,104,1,24,Years_Experience_ From 5 to 10 years,2.9102976322174072
+saudi,XGBoost,104,2,29,Years_experience_lastorganization_From 5 to 10 years,1.6888720989227295
+saudi,XGBoost,104,3,22,Years_Experience_Less than 5 years,1.077069878578186
+saudi,XGBoost,104,4,21,Years_Experience_From 5 to 10 years,1.007871150970459
+saudi,XGBoost,104,5,26,Years_experience_lastorganization_ Less than 5 years,-0.7635664343833923
+saudi,XGBoost,104,6,212,Job_Opportunities_ No,0.4130384922027588
+saudi,XGBoost,104,7,166,Rewards&Wages_Satisfaction_ No,0.3235390782356262
+saudi,XGBoost,104,8,178,Business_Travel_ Travel rarely,0.295214980840683
+saudi,XGBoost,104,9,35,Sector_Education sector,0.23680523037910461
+saudi,XGBoost,104,10,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,105,1,21,Years_Experience_From 5 to 10 years,-3.6710898876190186
+saudi,XGBoost,105,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1484177112579346
+saudi,XGBoost,105,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0120015144348145
+saudi,XGBoost,105,4,24,Years_Experience_ From 5 to 10 years,-0.8916862607002258
+saudi,XGBoost,105,5,22,Years_Experience_Less than 5 years,0.5789279937744141
+saudi,XGBoost,105,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,105,7,212,Job_Opportunities_ No,-0.47162821888923645
+saudi,XGBoost,105,8,166,Rewards&Wages_Satisfaction_ No,-0.3980887234210968
+saudi,XGBoost,105,9,202,Job_Stability_ No,-0.3029487431049347
+saudi,XGBoost,105,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21463844180107117
+saudi,XGBoost,106,1,26,Years_experience_lastorganization_ Less than 5 years,2.3477025032043457
+saudi,XGBoost,106,2,15,Years_Experience_ Less than 5 years,2.171015501022339
+saudi,XGBoost,106,3,22,Years_Experience_Less than 5 years,1.19180428981781
+saudi,XGBoost,106,4,21,Years_Experience_From 5 to 10 years,0.7989692687988281
+saudi,XGBoost,106,5,212,Job_Opportunities_ No,0.501826822757721
+saudi,XGBoost,106,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.44214674830436707
+saudi,XGBoost,106,7,24,Years_Experience_ From 5 to 10 years,-0.39867544174194336
+saudi,XGBoost,106,8,53,Department_Accounting,0.3521636724472046
+saudi,XGBoost,106,9,166,Rewards&Wages_Satisfaction_ No,-0.3431297242641449
+saudi,XGBoost,106,10,184,Emotional_Commitment_ High,0.21601742506027222
+saudi,XGBoost,107,1,24,Years_Experience_ From 5 to 10 years,2.528376817703247
+saudi,XGBoost,107,2,26,Years_experience_lastorganization_ Less than 5 years,1.9231725931167603
+saudi,XGBoost,107,3,22,Years_Experience_Less than 5 years,1.2470606565475464
+saudi,XGBoost,107,4,21,Years_Experience_From 5 to 10 years,0.804154098033905
+saudi,XGBoost,107,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.43097203969955444
+saudi,XGBoost,107,6,212,Job_Opportunities_ No,0.3998437821865082
+saudi,XGBoost,107,7,53,Department_Accounting,0.3203464150428772
+saudi,XGBoost,107,8,166,Rewards&Wages_Satisfaction_ No,0.24174252152442932
+saudi,XGBoost,107,9,15,Years_Experience_ Less than 5 years,-0.22890792787075043
+saudi,XGBoost,107,10,35,Sector_Education sector,0.210922971367836
+saudi,XGBoost,108,1,22,Years_Experience_Less than 5 years,-5.22142219543457
+saudi,XGBoost,108,2,26,Years_experience_lastorganization_ Less than 5 years,1.40049409866333
+saudi,XGBoost,108,3,24,Years_Experience_ From 5 to 10 years,-0.7827965021133423
+saudi,XGBoost,108,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,108,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4530535042285919
+saudi,XGBoost,108,6,21,Years_Experience_From 5 to 10 years,0.4452493190765381
+saudi,XGBoost,108,7,35,Sector_Education sector,-0.33723658323287964
+saudi,XGBoost,108,8,212,Job_Opportunities_ No,0.26109999418258667
+saudi,XGBoost,108,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19918672740459442
+saudi,XGBoost,108,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,109,1,22,Years_Experience_Less than 5 years,-4.527650833129883
+saudi,XGBoost,109,2,26,Years_experience_lastorganization_ Less than 5 years,1.6355221271514893
+saudi,XGBoost,109,3,24,Years_Experience_ From 5 to 10 years,-0.8044630885124207
+saudi,XGBoost,109,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,109,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4346068501472473
+saudi,XGBoost,109,6,21,Years_Experience_From 5 to 10 years,0.4150962233543396
+saudi,XGBoost,109,7,212,Job_Opportunities_ No,-0.356175035238266
+saudi,XGBoost,109,8,35,Sector_Education sector,-0.29029685258865356
+saudi,XGBoost,109,9,202,Job_Stability_ No,-0.2710491120815277
+saudi,XGBoost,109,10,184,Emotional_Commitment_ High,-0.21150647103786469
+saudi,XGBoost,110,1,26,Years_experience_lastorganization_ Less than 5 years,2.302002191543579
+saudi,XGBoost,110,2,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,110,3,22,Years_Experience_Less than 5 years,1.21158766746521
+saudi,XGBoost,110,4,21,Years_Experience_From 5 to 10 years,0.8106361031532288
+saudi,XGBoost,110,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4629119336605072
+saudi,XGBoost,110,6,212,Job_Opportunities_ No,0.4227932393550873
+saudi,XGBoost,110,7,24,Years_Experience_ From 5 to 10 years,-0.40467700362205505
+saudi,XGBoost,110,8,166,Rewards&Wages_Satisfaction_ No,-0.3464692234992981
+saudi,XGBoost,110,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2031785100698471
+saudi,XGBoost,110,10,35,Sector_Education sector,0.1979992389678955
+saudi,XGBoost,111,1,16,Years_Experience_From 11 to 15 years,-1.643835425376892
+saudi,XGBoost,111,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1154316663742065
+saudi,XGBoost,111,3,24,Years_Experience_ From 5 to 10 years,-0.8746718764305115
+saudi,XGBoost,111,4,22,Years_Experience_Less than 5 years,0.7895837426185608
+saudi,XGBoost,111,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7329045534133911
+saudi,XGBoost,111,6,21,Years_Experience_From 5 to 10 years,0.6477326154708862
+saudi,XGBoost,111,7,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,111,8,212,Job_Opportunities_ No,-0.488910436630249
+saudi,XGBoost,111,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.4785515367984772
+saudi,XGBoost,111,10,166,Rewards&Wages_Satisfaction_ No,0.4478650391101837
+saudi,XGBoost,112,1,22,Years_Experience_Less than 5 years,-4.9155683517456055
+saudi,XGBoost,112,2,26,Years_experience_lastorganization_ Less than 5 years,1.3328338861465454
+saudi,XGBoost,112,3,24,Years_Experience_ From 5 to 10 years,-0.7852163910865784
+saudi,XGBoost,112,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,112,5,21,Years_Experience_From 5 to 10 years,0.44782859086990356
+saudi,XGBoost,112,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3842465877532959
+saudi,XGBoost,112,7,187,Job_Engagement_ Difficult,0.2874464690685272
+saudi,XGBoost,112,8,35,Sector_Education sector,-0.233481764793396
+saudi,XGBoost,112,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21705365180969238
+saudi,XGBoost,112,10,166,Rewards&Wages_Satisfaction_ No,0.21051780879497528
+saudi,XGBoost,113,1,16,Years_Experience_From 11 to 15 years,-1.6536164283752441
+saudi,XGBoost,113,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1040312051773071
+saudi,XGBoost,113,3,24,Years_Experience_ From 5 to 10 years,-0.8670861721038818
+saudi,XGBoost,113,4,22,Years_Experience_Less than 5 years,0.8415224552154541
+saudi,XGBoost,113,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7136785984039307
+saudi,XGBoost,113,6,21,Years_Experience_From 5 to 10 years,0.6708238124847412
+saudi,XGBoost,113,7,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,113,8,29,Years_experience_lastorganization_From 5 to 10 years,-0.48962873220443726
+saudi,XGBoost,113,9,212,Job_Opportunities_ No,0.4845580458641052
+saudi,XGBoost,113,10,166,Rewards&Wages_Satisfaction_ No,0.47170233726501465
+saudi,XGBoost,114,1,15,Years_Experience_ Less than 5 years,2.2296993732452393
+saudi,XGBoost,114,2,26,Years_experience_lastorganization_ Less than 5 years,2.1817190647125244
+saudi,XGBoost,114,3,22,Years_Experience_Less than 5 years,1.2014106512069702
+saudi,XGBoost,114,4,21,Years_Experience_From 5 to 10 years,0.7769557237625122
+saudi,XGBoost,114,5,24,Years_Experience_ From 5 to 10 years,-0.38932275772094727
+saudi,XGBoost,114,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3699403703212738
+saudi,XGBoost,114,7,53,Department_Accounting,0.3424842357635498
+saudi,XGBoost,114,8,212,Job_Opportunities_ No,-0.3244137465953827
+saudi,XGBoost,114,9,187,Job_Engagement_ Difficult,0.2911677956581116
+saudi,XGBoost,114,10,166,Rewards&Wages_Satisfaction_ No,0.2484855353832245
+saudi,XGBoost,115,1,16,Years_Experience_From 11 to 15 years,-1.6386350393295288
+saudi,XGBoost,115,2,26,Years_experience_lastorganization_ Less than 5 years,-1.235135793685913
+saudi,XGBoost,115,3,24,Years_Experience_ From 5 to 10 years,-0.8956016302108765
+saudi,XGBoost,115,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.7267189025878906
+saudi,XGBoost,115,5,35,Sector_Education sector,-0.6817902326583862
+saudi,XGBoost,115,6,22,Years_Experience_Less than 5 years,0.6552467346191406
+saudi,XGBoost,115,7,212,Job_Opportunities_ No,-0.5752238631248474
+saudi,XGBoost,115,8,21,Years_Experience_From 5 to 10 years,0.5542047619819641
+saudi,XGBoost,115,9,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,115,10,29,Years_experience_lastorganization_From 5 to 10 years,-0.5140186548233032
+saudi,XGBoost,116,1,21,Years_Experience_From 5 to 10 years,-3.3575363159179688
+saudi,XGBoost,116,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1856335401535034
+saudi,XGBoost,116,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0610613822937012
+saudi,XGBoost,116,4,24,Years_Experience_ From 5 to 10 years,-0.8999751806259155
+saudi,XGBoost,116,5,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,116,6,22,Years_Experience_Less than 5 years,0.5305405259132385
+saudi,XGBoost,116,7,212,Job_Opportunities_ No,-0.4358099699020386
+saudi,XGBoost,116,8,35,Sector_Education sector,-0.35447320342063904
+saudi,XGBoost,116,9,166,Rewards&Wages_Satisfaction_ No,-0.310276597738266
+saudi,XGBoost,116,10,202,Job_Stability_ No,-0.29832538962364197
+saudi,XGBoost,117,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,117,2,26,Years_experience_lastorganization_ Less than 5 years,2.228445053100586
+saudi,XGBoost,117,3,22,Years_Experience_Less than 5 years,1.2075655460357666
+saudi,XGBoost,117,4,21,Years_Experience_From 5 to 10 years,0.7834814190864563
+saudi,XGBoost,117,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4505067467689514
+saudi,XGBoost,117,6,212,Job_Opportunities_ No,-0.44112345576286316
+saudi,XGBoost,117,7,24,Years_Experience_ From 5 to 10 years,-0.3978380262851715
+saudi,XGBoost,117,8,166,Rewards&Wages_Satisfaction_ No,0.3366802930831909
+saudi,XGBoost,117,9,202,Job_Stability_ No,0.2974003851413727
+saudi,XGBoost,117,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21279315650463104
+saudi,XGBoost,118,1,21,Years_Experience_From 5 to 10 years,-3.8144044876098633
+saudi,XGBoost,118,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1260696649551392
+saudi,XGBoost,118,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0806434154510498
+saudi,XGBoost,118,4,24,Years_Experience_ From 5 to 10 years,-0.8870689272880554
+saudi,XGBoost,118,5,22,Years_Experience_Less than 5 years,0.5808897018432617
+saudi,XGBoost,118,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,118,7,212,Job_Opportunities_ No,0.44941475987434387
+saudi,XGBoost,118,8,166,Rewards&Wages_Satisfaction_ No,-0.27175015211105347
+saudi,XGBoost,118,9,202,Job_Stability_ No,-0.23235569894313812
+saudi,XGBoost,118,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21057702600955963
+saudi,XGBoost,119,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,119,2,26,Years_experience_lastorganization_ Less than 5 years,2.031597137451172
+saudi,XGBoost,119,3,22,Years_Experience_Less than 5 years,1.1782252788543701
+saudi,XGBoost,119,4,21,Years_Experience_From 5 to 10 years,0.7957499027252197
+saudi,XGBoost,119,5,24,Years_Experience_ From 5 to 10 years,-0.39162594079971313
+saudi,XGBoost,119,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.3915695548057556
+saudi,XGBoost,119,7,212,Job_Opportunities_ No,-0.3443737328052521
+saudi,XGBoost,119,8,187,Job_Engagement_ Difficult,0.2767890691757202
+saudi,XGBoost,119,9,166,Rewards&Wages_Satisfaction_ No,0.25068145990371704
+saudi,XGBoost,119,10,202,Job_Stability_ No,0.22324439883232117
+saudi,XGBoost,120,1,26,Years_experience_lastorganization_ Less than 5 years,2.283907651901245
+saudi,XGBoost,120,2,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,120,3,22,Years_Experience_Less than 5 years,1.2044814825057983
+saudi,XGBoost,120,4,21,Years_Experience_From 5 to 10 years,0.796562135219574
+saudi,XGBoost,120,5,24,Years_Experience_ From 5 to 10 years,-0.4475211203098297
+saudi,XGBoost,120,6,212,Job_Opportunities_ No,-0.4456794261932373
+saudi,XGBoost,120,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.39947760105133057
+saudi,XGBoost,120,8,15,Years_Experience_ Less than 5 years,-0.2775965929031372
+saudi,XGBoost,120,9,166,Rewards&Wages_Satisfaction_ No,0.22250103950500488
+saudi,XGBoost,120,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21190761029720306
+saudi,XGBoost,121,1,22,Years_Experience_Less than 5 years,-5.136322021484375
+saudi,XGBoost,121,2,26,Years_experience_lastorganization_ Less than 5 years,1.419562578201294
+saudi,XGBoost,121,3,24,Years_Experience_ From 5 to 10 years,-0.7962061166763306
+saudi,XGBoost,121,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,121,5,21,Years_Experience_From 5 to 10 years,0.4457991123199463
+saudi,XGBoost,121,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4319233298301697
+saudi,XGBoost,121,7,212,Job_Opportunities_ No,0.32996684312820435
+saudi,XGBoost,121,8,184,Emotional_Commitment_ High,-0.23976536095142365
+saudi,XGBoost,121,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19585858285427094
+saudi,XGBoost,121,10,202,Job_Stability_ No,-0.18089215457439423
+saudi,XGBoost,122,1,26,Years_experience_lastorganization_ Less than 5 years,-1.410166621208191
+saudi,XGBoost,122,2,24,Years_Experience_ From 5 to 10 years,-0.8890601992607117
+saudi,XGBoost,122,3,22,Years_Experience_Less than 5 years,0.7984713315963745
+saudi,XGBoost,122,4,21,Years_Experience_From 5 to 10 years,0.6646445393562317
+saudi,XGBoost,122,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.6090627908706665
+saudi,XGBoost,122,6,212,Job_Opportunities_ No,-0.6038206219673157
+saudi,XGBoost,122,7,15,Years_Experience_ Less than 5 years,-0.5424476265907288
+saudi,XGBoost,122,8,166,Rewards&Wages_Satisfaction_ No,-0.3863312304019928
+saudi,XGBoost,122,9,31,Years_experience_lastorganization_ From 16 to 20 years,-0.3629629611968994
+saudi,XGBoost,122,10,184,Emotional_Commitment_ High,-0.33097702264785767
+saudi,XGBoost,123,1,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,123,2,26,Years_experience_lastorganization_ Less than 5 years,2.1359305381774902
+saudi,XGBoost,123,3,22,Years_Experience_Less than 5 years,1.227743148803711
+saudi,XGBoost,123,4,21,Years_Experience_From 5 to 10 years,0.8100335597991943
+saudi,XGBoost,123,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.42495253682136536
+saudi,XGBoost,123,6,24,Years_Experience_ From 5 to 10 years,-0.3926987648010254
+saudi,XGBoost,123,7,212,Job_Opportunities_ No,0.33926281332969666
+saudi,XGBoost,123,8,166,Rewards&Wages_Satisfaction_ No,0.2410905510187149
+saudi,XGBoost,123,9,184,Emotional_Commitment_ High,-0.21895872056484222
+saudi,XGBoost,123,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20285025238990784
+saudi,XGBoost,124,1,22,Years_Experience_Less than 5 years,-5.577907562255859
+saudi,XGBoost,124,2,26,Years_experience_lastorganization_ Less than 5 years,1.2223434448242188
+saudi,XGBoost,124,3,24,Years_Experience_ From 5 to 10 years,-0.7790580987930298
+saudi,XGBoost,124,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,124,5,21,Years_Experience_From 5 to 10 years,0.4691964089870453
+saudi,XGBoost,124,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.40654319524765015
+saudi,XGBoost,124,7,166,Rewards&Wages_Satisfaction_ No,0.2324092984199524
+saudi,XGBoost,124,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20283910632133484
+saudi,XGBoost,124,9,212,Job_Opportunities_ No,0.16562706232070923
+saudi,XGBoost,124,10,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,125,1,22,Years_Experience_Less than 5 years,-5.059086799621582
+saudi,XGBoost,125,2,26,Years_experience_lastorganization_ Less than 5 years,1.421194076538086
+saudi,XGBoost,125,3,24,Years_Experience_ From 5 to 10 years,-0.8018218874931335
+saudi,XGBoost,125,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,125,5,21,Years_Experience_From 5 to 10 years,0.45540913939476013
+saudi,XGBoost,125,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43704721331596375
+saudi,XGBoost,125,7,212,Job_Opportunities_ No,-0.32941171526908875
+saudi,XGBoost,125,8,202,Job_Stability_ No,0.2735498547554016
+saudi,XGBoost,125,9,166,Rewards&Wages_Satisfaction_ No,-0.21204200387001038
+saudi,XGBoost,125,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2074442058801651
+saudi,XGBoost,126,1,23,Years_Experience_ From 11 to 15 years,2.171247720718384
+saudi,XGBoost,126,2,29,Years_experience_lastorganization_From 5 to 10 years,1.8791992664337158
+saudi,XGBoost,126,3,26,Years_experience_lastorganization_ Less than 5 years,-1.1170326471328735
+saudi,XGBoost,126,4,21,Years_Experience_From 5 to 10 years,0.924251139163971
+saudi,XGBoost,126,5,22,Years_Experience_Less than 5 years,0.8543858528137207
+saudi,XGBoost,126,6,35,Sector_Education sector,-0.6518480181694031
+saudi,XGBoost,126,7,24,Years_Experience_ From 5 to 10 years,-0.5385065674781799
+saudi,XGBoost,126,8,212,Job_Opportunities_ No,0.502411425113678
+saudi,XGBoost,126,9,166,Rewards&Wages_Satisfaction_ No,-0.3274228572845459
+saudi,XGBoost,126,10,202,Job_Stability_ No,0.3077947199344635
+saudi,XGBoost,127,1,24,Years_Experience_ From 5 to 10 years,2.5957858562469482
+saudi,XGBoost,127,2,26,Years_experience_lastorganization_ Less than 5 years,2.0164058208465576
+saudi,XGBoost,127,3,22,Years_Experience_Less than 5 years,1.1975258588790894
+saudi,XGBoost,127,4,21,Years_Experience_From 5 to 10 years,0.7732887864112854
+saudi,XGBoost,127,5,35,Sector_Education sector,-0.577502965927124
+saudi,XGBoost,127,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43554404377937317
+saudi,XGBoost,127,7,212,Job_Opportunities_ No,0.3948764503002167
+saudi,XGBoost,127,8,166,Rewards&Wages_Satisfaction_ No,0.28564944863319397
+saudi,XGBoost,127,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,127,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19312287867069244
+saudi,XGBoost,128,1,21,Years_Experience_From 5 to 10 years,-3.8458144664764404
+saudi,XGBoost,128,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0216383934020996
+saudi,XGBoost,128,3,29,Years_experience_lastorganization_From 5 to 10 years,1.0084370374679565
+saudi,XGBoost,128,4,24,Years_Experience_ From 5 to 10 years,-0.8589798808097839
+saudi,XGBoost,128,5,22,Years_Experience_Less than 5 years,0.6590742468833923
+saudi,XGBoost,128,6,15,Years_Experience_ Less than 5 years,-0.5430975556373596
+saudi,XGBoost,128,7,53,Department_Accounting,0.5008161067962646
+saudi,XGBoost,128,8,212,Job_Opportunities_ No,0.4851624369621277
+saudi,XGBoost,128,9,166,Rewards&Wages_Satisfaction_ No,0.387884259223938
+saudi,XGBoost,128,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20318952202796936
+saudi,XGBoost,129,1,21,Years_Experience_From 5 to 10 years,-3.4107837677001953
+saudi,XGBoost,129,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0966538190841675
+saudi,XGBoost,129,3,29,Years_experience_lastorganization_From 5 to 10 years,1.003410816192627
+saudi,XGBoost,129,4,24,Years_Experience_ From 5 to 10 years,-0.8910778164863586
+saudi,XGBoost,129,5,22,Years_Experience_Less than 5 years,0.5699382424354553
+saudi,XGBoost,129,6,15,Years_Experience_ Less than 5 years,-0.5484604239463806
+saudi,XGBoost,129,7,53,Department_Accounting,0.5071246027946472
+saudi,XGBoost,129,8,212,Job_Opportunities_ No,-0.47582122683525085
+saudi,XGBoost,129,9,202,Job_Stability_ No,-0.32136252522468567
+saudi,XGBoost,129,10,184,Emotional_Commitment_ High,-0.2716568410396576
+saudi,XGBoost,130,1,24,Years_Experience_ From 5 to 10 years,2.7242369651794434
+saudi,XGBoost,130,2,26,Years_experience_lastorganization_ Less than 5 years,2.0753939151763916
+saudi,XGBoost,130,3,22,Years_Experience_Less than 5 years,1.164222002029419
+saudi,XGBoost,130,4,21,Years_Experience_From 5 to 10 years,0.7878085970878601
+saudi,XGBoost,130,5,212,Job_Opportunities_ No,0.46493086218833923
+saudi,XGBoost,130,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43130970001220703
+saudi,XGBoost,130,7,184,Emotional_Commitment_ High,-0.32094407081604004
+saudi,XGBoost,130,8,202,Job_Stability_ No,-0.2520385682582855
+saudi,XGBoost,130,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,130,10,166,Rewards&Wages_Satisfaction_ No,-0.2082689106464386
+saudi,XGBoost,131,1,24,Years_Experience_ From 5 to 10 years,2.6968271732330322
+saudi,XGBoost,131,2,26,Years_experience_lastorganization_ Less than 5 years,2.1858890056610107
+saudi,XGBoost,131,3,22,Years_Experience_Less than 5 years,1.2066230773925781
+saudi,XGBoost,131,4,21,Years_Experience_From 5 to 10 years,0.7914806008338928
+saudi,XGBoost,131,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4872831404209137
+saudi,XGBoost,131,6,212,Job_Opportunities_ No,0.37158289551734924
+saudi,XGBoost,131,7,202,Job_Stability_ No,0.27404993772506714
+saudi,XGBoost,131,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,131,9,35,Sector_Education sector,0.21497082710266113
+saudi,XGBoost,131,10,184,Emotional_Commitment_ High,-0.21396008133888245
+saudi,XGBoost,132,1,22,Years_Experience_Less than 5 years,-4.890239715576172
+saudi,XGBoost,132,2,26,Years_experience_lastorganization_ Less than 5 years,1.5739831924438477
+saudi,XGBoost,132,3,24,Years_Experience_ From 5 to 10 years,-0.8019855618476868
+saudi,XGBoost,132,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,132,5,21,Years_Experience_From 5 to 10 years,0.44610241055488586
+saudi,XGBoost,132,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43412864208221436
+saudi,XGBoost,132,7,212,Job_Opportunities_ No,-0.3728042244911194
+saudi,XGBoost,132,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19872713088989258
+saudi,XGBoost,132,9,166,Rewards&Wages_Satisfaction_ No,-0.1917179375886917
+saudi,XGBoost,132,10,188,Job_Engagement_ Easy,-0.18088437616825104
+saudi,XGBoost,133,1,22,Years_Experience_Less than 5 years,-5.502388954162598
+saudi,XGBoost,133,2,26,Years_experience_lastorganization_ Less than 5 years,1.363427996635437
+saudi,XGBoost,133,3,24,Years_Experience_ From 5 to 10 years,-0.7819394469261169
+saudi,XGBoost,133,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,133,5,21,Years_Experience_From 5 to 10 years,0.4647287428379059
+saudi,XGBoost,133,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4402494728565216
+saudi,XGBoost,133,7,212,Job_Opportunities_ No,0.337532639503479
+saudi,XGBoost,133,8,166,Rewards&Wages_Satisfaction_ No,0.2180454134941101
+saudi,XGBoost,133,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.18723547458648682
+saudi,XGBoost,133,10,202,Job_Stability_ No,-0.16510923206806183
+saudi,XGBoost,134,1,26,Years_experience_lastorganization_ Less than 5 years,-1.2740082740783691
+saudi,XGBoost,134,2,24,Years_Experience_ From 5 to 10 years,-0.8818383812904358
+saudi,XGBoost,134,3,22,Years_Experience_Less than 5 years,0.8553778529167175
+saudi,XGBoost,134,4,21,Years_Experience_From 5 to 10 years,0.7282696962356567
+saudi,XGBoost,134,5,35,Sector_Education sector,-0.6713204383850098
+saudi,XGBoost,134,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.59553062915802
+saudi,XGBoost,134,7,212,Job_Opportunities_ No,-0.5887811183929443
+saudi,XGBoost,134,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,134,9,166,Rewards&Wages_Satisfaction_ No,0.47368645668029785
+saudi,XGBoost,134,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.3160749673843384
+saudi,XGBoost,135,1,21,Years_Experience_From 5 to 10 years,-3.8273260593414307
+saudi,XGBoost,135,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1433484554290771
+saudi,XGBoost,135,3,29,Years_experience_lastorganization_From 5 to 10 years,1.064023733139038
+saudi,XGBoost,135,4,24,Years_Experience_ From 5 to 10 years,-0.8870689272880554
+saudi,XGBoost,135,5,22,Years_Experience_Less than 5 years,0.5809702277183533
+saudi,XGBoost,135,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,135,7,212,Job_Opportunities_ No,0.47174498438835144
+saudi,XGBoost,135,8,166,Rewards&Wages_Satisfaction_ No,-0.27643996477127075
+saudi,XGBoost,135,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2065281718969345
+saudi,XGBoost,135,10,184,Emotional_Commitment_ High,-0.2025584876537323
+saudi,XGBoost,136,1,22,Years_Experience_Less than 5 years,-5.023530006408691
+saudi,XGBoost,136,2,26,Years_experience_lastorganization_ Less than 5 years,1.5283844470977783
+saudi,XGBoost,136,3,24,Years_Experience_ From 5 to 10 years,-0.7940726280212402
+saudi,XGBoost,136,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,136,5,21,Years_Experience_From 5 to 10 years,0.45243942737579346
+saudi,XGBoost,136,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4309511184692383
+saudi,XGBoost,136,7,187,Job_Engagement_ Difficult,0.24324311316013336
+saudi,XGBoost,136,8,202,Job_Stability_ No,0.2153434008359909
+saudi,XGBoost,136,9,212,Job_Opportunities_ No,-0.2010764181613922
+saudi,XGBoost,136,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19679921865463257
+saudi,XGBoost,137,1,21,Years_Experience_From 5 to 10 years,-3.357393503189087
+saudi,XGBoost,137,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1866862773895264
+saudi,XGBoost,137,3,29,Years_experience_lastorganization_From 5 to 10 years,1.068897008895874
+saudi,XGBoost,137,4,24,Years_Experience_ From 5 to 10 years,-0.899680495262146
+saudi,XGBoost,137,5,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,137,6,22,Years_Experience_Less than 5 years,0.5308255553245544
+saudi,XGBoost,137,7,212,Job_Opportunities_ No,-0.46276816725730896
+saudi,XGBoost,137,8,35,Sector_Education sector,-0.3702963888645172
+saudi,XGBoost,137,9,166,Rewards&Wages_Satisfaction_ No,-0.3303181231021881
+saudi,XGBoost,137,10,202,Job_Stability_ No,-0.2569825053215027
+saudi,XGBoost,138,1,22,Years_Experience_Less than 5 years,-5.250600814819336
+saudi,XGBoost,138,2,26,Years_experience_lastorganization_ Less than 5 years,1.3018032312393188
+saudi,XGBoost,138,3,24,Years_Experience_ From 5 to 10 years,-0.7921909689903259
+saudi,XGBoost,138,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,138,5,21,Years_Experience_From 5 to 10 years,0.45492762327194214
+saudi,XGBoost,138,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.44165030121803284
+saudi,XGBoost,138,7,212,Job_Opportunities_ No,-0.2820175290107727
+saudi,XGBoost,138,8,166,Rewards&Wages_Satisfaction_ No,0.22537857294082642
+saudi,XGBoost,138,9,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20269609987735748
+saudi,XGBoost,138,10,202,Job_Stability_ No,0.19222886860370636
+saudi,XGBoost,139,1,16,Years_Experience_From 11 to 15 years,-1.6426259279251099
+saudi,XGBoost,139,2,26,Years_experience_lastorganization_ Less than 5 years,-1.257416844367981
+saudi,XGBoost,139,3,24,Years_Experience_ From 5 to 10 years,-0.8958919644355774
+saudi,XGBoost,139,4,35,Sector_Education sector,-0.7424585223197937
+saudi,XGBoost,139,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7181777358055115
+saudi,XGBoost,139,6,22,Years_Experience_Less than 5 years,0.6621065735816956
+saudi,XGBoost,139,7,212,Job_Opportunities_ No,-0.5746691823005676
+saudi,XGBoost,139,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,139,9,21,Years_Experience_From 5 to 10 years,0.5472524166107178
+saudi,XGBoost,139,10,29,Years_experience_lastorganization_From 5 to 10 years,-0.5384025573730469
+saudi,XGBoost,140,1,22,Years_Experience_Less than 5 years,-4.917370796203613
+saudi,XGBoost,140,2,26,Years_experience_lastorganization_ Less than 5 years,1.423482060432434
+saudi,XGBoost,140,3,24,Years_Experience_ From 5 to 10 years,-0.7906549572944641
+saudi,XGBoost,140,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,140,5,21,Years_Experience_From 5 to 10 years,0.4467903673648834
+saudi,XGBoost,140,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4203643202781677
+saudi,XGBoost,140,7,35,Sector_Education sector,-0.2854037582874298
+saudi,XGBoost,140,8,212,Job_Opportunities_ No,-0.26813316345214844
+saudi,XGBoost,140,9,202,Job_Stability_ No,0.219713494181633
+saudi,XGBoost,140,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2054889053106308
+saudi,XGBoost,141,1,24,Years_Experience_ From 5 to 10 years,2.652034044265747
+saudi,XGBoost,141,2,26,Years_experience_lastorganization_ Less than 5 years,1.9856511354446411
+saudi,XGBoost,141,3,22,Years_Experience_Less than 5 years,1.213045358657837
+saudi,XGBoost,141,4,21,Years_Experience_From 5 to 10 years,0.7985817193984985
+saudi,XGBoost,141,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.42461133003234863
+saudi,XGBoost,141,6,212,Job_Opportunities_ No,-0.3558789789676666
+saudi,XGBoost,141,7,202,Job_Stability_ No,0.27494916319847107
+saudi,XGBoost,141,8,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,141,9,187,Job_Engagement_ Difficult,0.2287420779466629
+saudi,XGBoost,141,10,35,Sector_Education sector,0.22632254660129547
+saudi,XGBoost,142,1,21,Years_Experience_From 5 to 10 years,-3.756042718887329
+saudi,XGBoost,142,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0379024744033813
+saudi,XGBoost,142,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9424985647201538
+saudi,XGBoost,142,4,24,Years_Experience_ From 5 to 10 years,-0.8720722794532776
+saudi,XGBoost,142,5,22,Years_Experience_Less than 5 years,0.6386706233024597
+saudi,XGBoost,142,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,142,7,166,Rewards&Wages_Satisfaction_ No,0.3949919641017914
+saudi,XGBoost,142,8,187,Job_Engagement_ Difficult,0.3505645990371704
+saudi,XGBoost,142,9,212,Job_Opportunities_ No,-0.28127428889274597
+saudi,XGBoost,142,10,202,Job_Stability_ No,0.2458987683057785
+saudi,XGBoost,143,1,26,Years_experience_lastorganization_ Less than 5 years,2.317371368408203
+saudi,XGBoost,143,2,22,Years_Experience_Less than 5 years,1.2395025491714478
+saudi,XGBoost,143,3,21,Years_Experience_From 5 to 10 years,0.7963175773620605
+saudi,XGBoost,143,4,24,Years_Experience_ From 5 to 10 years,-0.7825976014137268
+saudi,XGBoost,143,5,15,Years_Experience_ Less than 5 years,-0.5370847582817078
+saudi,XGBoost,143,6,212,Job_Opportunities_ No,0.47825780510902405
+saudi,XGBoost,143,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.41177886724472046
+saudi,XGBoost,143,8,17,Years_Experience_From 16 to 20 years,0.4010098874568939
+saudi,XGBoost,143,9,188,Job_Engagement_ Easy,-0.2634512484073639
+saudi,XGBoost,143,10,202,Job_Stability_ No,0.25721022486686707
+saudi,XGBoost,144,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,144,2,26,Years_experience_lastorganization_ Less than 5 years,2.2185251712799072
+saudi,XGBoost,144,3,22,Years_Experience_Less than 5 years,1.206536054611206
+saudi,XGBoost,144,4,21,Years_Experience_From 5 to 10 years,0.7967075705528259
+saudi,XGBoost,144,5,212,Job_Opportunities_ No,-0.4478263854980469
+saudi,XGBoost,144,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4376629889011383
+saudi,XGBoost,144,7,24,Years_Experience_ From 5 to 10 years,-0.39657673239707947
+saudi,XGBoost,144,8,202,Job_Stability_ No,0.25585389137268066
+saudi,XGBoost,144,9,166,Rewards&Wages_Satisfaction_ No,0.2517769932746887
+saudi,XGBoost,144,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2128039300441742
+saudi,XGBoost,145,1,24,Years_Experience_ From 5 to 10 years,3.0720040798187256
+saudi,XGBoost,145,2,29,Years_experience_lastorganization_From 5 to 10 years,1.6997040510177612
+saudi,XGBoost,145,3,22,Years_Experience_Less than 5 years,0.9502813220024109
+saudi,XGBoost,145,4,21,Years_Experience_From 5 to 10 years,0.9042843580245972
+saudi,XGBoost,145,5,26,Years_experience_lastorganization_ Less than 5 years,-0.883990466594696
+saudi,XGBoost,145,6,35,Sector_Education sector,-0.635521411895752
+saudi,XGBoost,145,7,212,Job_Opportunities_ No,-0.5651143193244934
+saudi,XGBoost,145,8,166,Rewards&Wages_Satisfaction_ No,0.3676363527774811
+saudi,XGBoost,145,9,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,145,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.22554290294647217
+saudi,XGBoost,146,1,26,Years_experience_lastorganization_ Less than 5 years,2.4164090156555176
+saudi,XGBoost,146,2,23,Years_Experience_ From 11 to 15 years,2.171247720718384
+saudi,XGBoost,146,3,22,Years_Experience_Less than 5 years,1.107616662979126
+saudi,XGBoost,146,4,21,Years_Experience_From 5 to 10 years,0.7399023771286011
+saudi,XGBoost,146,5,212,Job_Opportunities_ No,-0.5847266912460327
+saudi,XGBoost,146,6,24,Years_Experience_ From 5 to 10 years,-0.4644744396209717
+saudi,XGBoost,146,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.4526635706424713
+saudi,XGBoost,146,8,184,Emotional_Commitment_ High,-0.33768266439437866
+saudi,XGBoost,146,9,15,Years_Experience_ Less than 5 years,-0.2775965929031372
+saudi,XGBoost,146,10,202,Job_Stability_ No,-0.27271905541419983
+saudi,XGBoost,147,1,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,147,2,26,Years_experience_lastorganization_ Less than 5 years,2.10323429107666
+saudi,XGBoost,147,3,22,Years_Experience_Less than 5 years,1.2462865114212036
+saudi,XGBoost,147,4,21,Years_Experience_From 5 to 10 years,0.8260573148727417
+saudi,XGBoost,147,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4542730450630188
+saudi,XGBoost,147,6,212,Job_Opportunities_ No,0.44317084550857544
+saudi,XGBoost,147,7,24,Years_Experience_ From 5 to 10 years,-0.3901268243789673
+saudi,XGBoost,147,8,166,Rewards&Wages_Satisfaction_ No,0.36032217741012573
+saudi,XGBoost,147,9,202,Job_Stability_ No,0.2554749846458435
+saudi,XGBoost,147,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20468565821647644
+saudi,XGBoost,148,1,22,Years_Experience_Less than 5 years,-5.2593488693237305
+saudi,XGBoost,148,2,26,Years_experience_lastorganization_ Less than 5 years,1.3619227409362793
+saudi,XGBoost,148,3,24,Years_Experience_ From 5 to 10 years,-0.792387068271637
+saudi,XGBoost,148,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,148,5,21,Years_Experience_From 5 to 10 years,0.45671695470809937
+saudi,XGBoost,148,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.42993098497390747
+saudi,XGBoost,148,7,212,Job_Opportunities_ No,-0.3336990773677826
+saudi,XGBoost,148,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20274551212787628
+saudi,XGBoost,148,9,166,Rewards&Wages_Satisfaction_ No,0.1886267215013504
+saudi,XGBoost,148,10,202,Job_Stability_ No,0.16876621544361115
+saudi,XGBoost,149,1,24,Years_Experience_ From 5 to 10 years,3.2237837314605713
+saudi,XGBoost,149,2,29,Years_experience_lastorganization_From 5 to 10 years,1.8244744539260864
+saudi,XGBoost,149,3,22,Years_Experience_Less than 5 years,0.9372052550315857
+saudi,XGBoost,149,4,21,Years_Experience_From 5 to 10 years,0.9295631647109985
+saudi,XGBoost,149,5,26,Years_experience_lastorganization_ Less than 5 years,-0.9280598163604736
+saudi,XGBoost,149,6,212,Job_Opportunities_ No,-0.5464950203895569
+saudi,XGBoost,149,7,202,Job_Stability_ No,-0.35814550518989563
+saudi,XGBoost,149,8,184,Emotional_Commitment_ High,-0.3110801577568054
+saudi,XGBoost,149,9,166,Rewards&Wages_Satisfaction_ No,-0.266329824924469
+saudi,XGBoost,149,10,178,Business_Travel_ Travel rarely,0.24809782207012177
+saudi,XGBoost,150,1,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,150,2,26,Years_experience_lastorganization_ Less than 5 years,2.1756839752197266
+saudi,XGBoost,150,3,22,Years_Experience_Less than 5 years,1.2303141355514526
+saudi,XGBoost,150,4,21,Years_Experience_From 5 to 10 years,0.8305860757827759
+saudi,XGBoost,150,5,212,Job_Opportunities_ No,0.42320388555526733
+saudi,XGBoost,150,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.41791921854019165
+saudi,XGBoost,150,7,24,Years_Experience_ From 5 to 10 years,-0.3925415575504303
+saudi,XGBoost,150,8,188,Job_Engagement_ Easy,-0.28485581278800964
+saudi,XGBoost,150,9,35,Sector_Education sector,0.22103595733642578
+saudi,XGBoost,150,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2127879559993744
+saudi,XGBoost,151,1,16,Years_Experience_From 11 to 15 years,-1.6426259279251099
+saudi,XGBoost,151,2,26,Years_experience_lastorganization_ Less than 5 years,-1.208067536354065
+saudi,XGBoost,151,3,24,Years_Experience_ From 5 to 10 years,-0.9020442366600037
+saudi,XGBoost,151,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.6852190494537354
+saudi,XGBoost,151,5,35,Sector_Education sector,-0.6710273027420044
+saudi,XGBoost,151,6,22,Years_Experience_Less than 5 years,0.6301988363265991
+saudi,XGBoost,151,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.5625211000442505
+saudi,XGBoost,151,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,151,9,212,Job_Opportunities_ No,-0.5455781817436218
+saudi,XGBoost,151,10,21,Years_Experience_From 5 to 10 years,0.5371590256690979
+saudi,XGBoost,152,1,16,Years_Experience_From 11 to 15 years,-1.6504403352737427
+saudi,XGBoost,152,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2105084657669067
+saudi,XGBoost,152,3,24,Years_Experience_ From 5 to 10 years,-0.8878499269485474
+saudi,XGBoost,152,4,22,Years_Experience_Less than 5 years,0.7348301410675049
+saudi,XGBoost,152,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.6909160017967224
+saudi,XGBoost,152,6,21,Years_Experience_From 5 to 10 years,0.6366454362869263
+saudi,XGBoost,152,7,212,Job_Opportunities_ No,0.5656183362007141
+saudi,XGBoost,152,8,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,152,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.5436402559280396
+saudi,XGBoost,152,10,166,Rewards&Wages_Satisfaction_ No,-0.3304324746131897
+saudi,XGBoost,153,1,21,Years_Experience_From 5 to 10 years,-3.9356746673583984
+saudi,XGBoost,153,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0328930616378784
+saudi,XGBoost,153,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9917746186256409
+saudi,XGBoost,153,4,24,Years_Experience_ From 5 to 10 years,-0.8800164461135864
+saudi,XGBoost,153,5,22,Years_Experience_Less than 5 years,0.6080474853515625
+saudi,XGBoost,153,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,153,7,212,Job_Opportunities_ No,0.4692468047142029
+saudi,XGBoost,153,8,166,Rewards&Wages_Satisfaction_ No,-0.39342767000198364
+saudi,XGBoost,153,9,178,Business_Travel_ Travel rarely,0.2889402210712433
+saudi,XGBoost,153,10,184,Emotional_Commitment_ High,0.2285798341035843
+saudi,XGBoost,154,1,22,Years_Experience_Less than 5 years,-5.311675071716309
+saudi,XGBoost,154,2,26,Years_experience_lastorganization_ Less than 5 years,1.432384729385376
+saudi,XGBoost,154,3,24,Years_Experience_ From 5 to 10 years,-0.7861341238021851
+saudi,XGBoost,154,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,154,5,21,Years_Experience_From 5 to 10 years,0.4595779776573181
+saudi,XGBoost,154,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.421539843082428
+saudi,XGBoost,154,7,212,Job_Opportunities_ No,0.35100194811820984
+saudi,XGBoost,154,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19855421781539917
+saudi,XGBoost,154,9,188,Job_Engagement_ Easy,-0.19787909090518951
+saudi,XGBoost,154,10,184,Emotional_Commitment_ High,-0.19095149636268616
+saudi,XGBoost,155,1,24,Years_Experience_ From 5 to 10 years,3.0872182846069336
+saudi,XGBoost,155,2,29,Years_experience_lastorganization_From 5 to 10 years,1.7840913534164429
+saudi,XGBoost,155,3,22,Years_Experience_Less than 5 years,0.9540829658508301
+saudi,XGBoost,155,4,21,Years_Experience_From 5 to 10 years,0.9327437877655029
+saudi,XGBoost,155,5,26,Years_experience_lastorganization_ Less than 5 years,-0.9241771697998047
+saudi,XGBoost,155,6,35,Sector_Education sector,-0.6239637136459351
+saudi,XGBoost,155,7,212,Job_Opportunities_ No,0.5392937064170837
+saudi,XGBoost,155,8,166,Rewards&Wages_Satisfaction_ No,-0.3728680908679962
+saudi,XGBoost,155,9,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,155,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2161479890346527
+saudi,XGBoost,156,1,22,Years_Experience_Less than 5 years,-4.827991485595703
+saudi,XGBoost,156,2,26,Years_experience_lastorganization_ Less than 5 years,1.4961374998092651
+saudi,XGBoost,156,3,24,Years_Experience_ From 5 to 10 years,-0.793996274471283
+saudi,XGBoost,156,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,156,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.43087175488471985
+saudi,XGBoost,156,6,21,Years_Experience_From 5 to 10 years,0.42615383863449097
+saudi,XGBoost,156,7,35,Sector_Education sector,-0.38777288794517517
+saudi,XGBoost,156,8,187,Job_Engagement_ Difficult,0.32849016785621643
+saudi,XGBoost,156,9,184,Emotional_Commitment_ High,-0.2201375514268875
+saudi,XGBoost,156,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.2020932286977768
+saudi,XGBoost,157,1,22,Years_Experience_Less than 5 years,-5.458162307739258
+saudi,XGBoost,157,2,26,Years_experience_lastorganization_ Less than 5 years,1.3579565286636353
+saudi,XGBoost,157,3,24,Years_Experience_ From 5 to 10 years,-0.7814165949821472
+saudi,XGBoost,157,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,157,5,21,Years_Experience_From 5 to 10 years,0.47042229771614075
+saudi,XGBoost,157,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4079706370830536
+saudi,XGBoost,157,7,30,Years_experience_lastorganization_ From 11 to 15 years,-0.19319896399974823
+saudi,XGBoost,157,8,212,Job_Opportunities_ No,0.18248623609542847
+saudi,XGBoost,157,9,23,Years_Experience_ From 11 to 15 years,-0.16012008488178253
+saudi,XGBoost,157,10,187,Job_Engagement_ Difficult,0.1450871080160141
+saudi,XGBoost,158,1,21,Years_Experience_From 5 to 10 years,-3.7164292335510254
+saudi,XGBoost,158,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1505324840545654
+saudi,XGBoost,158,3,29,Years_experience_lastorganization_From 5 to 10 years,1.074199914932251
+saudi,XGBoost,158,4,24,Years_Experience_ From 5 to 10 years,-0.8870689272880554
+saudi,XGBoost,158,5,22,Years_Experience_Less than 5 years,0.6024523973464966
+saudi,XGBoost,158,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,158,7,212,Job_Opportunities_ No,0.4375914931297302
+saudi,XGBoost,158,8,166,Rewards&Wages_Satisfaction_ No,-0.2606813311576843
+saudi,XGBoost,158,9,202,Job_Stability_ No,-0.22442688047885895
+saudi,XGBoost,158,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20947907865047455
+saudi,XGBoost,159,1,21,Years_Experience_From 5 to 10 years,-3.6856942176818848
+saudi,XGBoost,159,2,29,Years_experience_lastorganization_From 5 to 10 years,1.0934828519821167
+saudi,XGBoost,159,3,26,Years_experience_lastorganization_ Less than 5 years,-1.0759409666061401
+saudi,XGBoost,159,4,24,Years_Experience_ From 5 to 10 years,-0.874226987361908
+saudi,XGBoost,159,5,22,Years_Experience_Less than 5 years,0.5954689383506775
+saudi,XGBoost,159,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,159,7,35,Sector_Education sector,-0.450663298368454
+saudi,XGBoost,159,8,212,Job_Opportunities_ No,0.3501448929309845
+saudi,XGBoost,159,9,166,Rewards&Wages_Satisfaction_ No,0.25581493973731995
+saudi,XGBoost,159,10,188,Job_Engagement_ Easy,-0.2218855321407318
+saudi,XGBoost,160,1,23,Years_Experience_ From 11 to 15 years,2.171247720718384
+saudi,XGBoost,160,2,29,Years_experience_lastorganization_From 5 to 10 years,1.8687556982040405
+saudi,XGBoost,160,3,26,Years_experience_lastorganization_ Less than 5 years,-1.120940923690796
+saudi,XGBoost,160,4,21,Years_Experience_From 5 to 10 years,0.9787153005599976
+saudi,XGBoost,160,5,22,Years_Experience_Less than 5 years,0.9086806178092957
+saudi,XGBoost,160,6,24,Years_Experience_ From 5 to 10 years,-0.5339138507843018
+saudi,XGBoost,160,7,212,Job_Opportunities_ No,0.5140547156333923
+saudi,XGBoost,160,8,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,160,9,166,Rewards&Wages_Satisfaction_ No,-0.23618198931217194
+saudi,XGBoost,160,10,202,Job_Stability_ No,0.22722390294075012
+saudi,XGBoost,161,1,16,Years_Experience_From 11 to 15 years,-1.6536164283752441
+saudi,XGBoost,161,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1977227926254272
+saudi,XGBoost,161,3,24,Years_Experience_ From 5 to 10 years,-0.8886014819145203
+saudi,XGBoost,161,4,22,Years_Experience_Less than 5 years,0.7425764799118042
+saudi,XGBoost,161,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.6904401183128357
+saudi,XGBoost,161,6,21,Years_Experience_From 5 to 10 years,0.6463720202445984
+saudi,XGBoost,161,7,212,Job_Opportunities_ No,0.5531101822853088
+saudi,XGBoost,161,8,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,161,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.536165714263916
+saudi,XGBoost,161,10,166,Rewards&Wages_Satisfaction_ No,-0.365925669670105
+saudi,XGBoost,162,1,24,Years_Experience_ From 5 to 10 years,2.718482494354248
+saudi,XGBoost,162,2,26,Years_experience_lastorganization_ Less than 5 years,2.162498712539673
+saudi,XGBoost,162,3,22,Years_Experience_Less than 5 years,1.2066230773925781
+saudi,XGBoost,162,4,21,Years_Experience_From 5 to 10 years,0.7914806008338928
+saudi,XGBoost,162,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.448045015335083
+saudi,XGBoost,162,6,212,Job_Opportunities_ No,0.3798382878303528
+saudi,XGBoost,162,7,202,Job_Stability_ No,0.24415872991085052
+saudi,XGBoost,162,8,15,Years_Experience_ Less than 5 years,-0.2292216271162033
+saudi,XGBoost,162,9,35,Sector_Education sector,0.2198634147644043
+saudi,XGBoost,162,10,166,Rewards&Wages_Satisfaction_ No,-0.21643154323101044
+saudi,XGBoost,163,1,16,Years_Experience_From 11 to 15 years,-1.6386350393295288
+saudi,XGBoost,163,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1004785299301147
+saudi,XGBoost,163,3,24,Years_Experience_ From 5 to 10 years,-0.8801162242889404
+saudi,XGBoost,163,4,22,Years_Experience_Less than 5 years,0.7355195879936218
+saudi,XGBoost,163,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.7141067981719971
+saudi,XGBoost,163,6,35,Sector_Education sector,-0.6693449020385742
+saudi,XGBoost,163,7,21,Years_Experience_From 5 to 10 years,0.5882802605628967
+saudi,XGBoost,163,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,163,9,212,Job_Opportunities_ No,-0.4892907440662384
+saudi,XGBoost,163,10,29,Years_experience_lastorganization_From 5 to 10 years,-0.4725759029388428
+saudi,XGBoost,164,1,26,Years_experience_lastorganization_ Less than 5 years,2.3068995475769043
+saudi,XGBoost,164,2,15,Years_Experience_ Less than 5 years,2.184170961380005
+saudi,XGBoost,164,3,22,Years_Experience_Less than 5 years,1.206873893737793
+saudi,XGBoost,164,4,21,Years_Experience_From 5 to 10 years,0.8017937541007996
+saudi,XGBoost,164,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.47166621685028076
+saudi,XGBoost,164,6,212,Job_Opportunities_ No,0.43204933404922485
+saudi,XGBoost,164,7,24,Years_Experience_ From 5 to 10 years,-0.4028865396976471
+saudi,XGBoost,164,8,166,Rewards&Wages_Satisfaction_ No,-0.2739260792732239
+saudi,XGBoost,164,9,188,Job_Engagement_ Easy,-0.23659257590770721
+saudi,XGBoost,164,10,202,Job_Stability_ No,0.2355796992778778
+saudi,XGBoost,165,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,165,2,26,Years_experience_lastorganization_ Less than 5 years,2.2253916263580322
+saudi,XGBoost,165,3,22,Years_Experience_Less than 5 years,1.1843302249908447
+saudi,XGBoost,165,4,21,Years_Experience_From 5 to 10 years,0.7796005010604858
+saudi,XGBoost,165,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.40492263436317444
+saudi,XGBoost,165,6,24,Years_Experience_ From 5 to 10 years,-0.39680367708206177
+saudi,XGBoost,165,7,212,Job_Opportunities_ No,-0.3553830683231354
+saudi,XGBoost,165,8,187,Job_Engagement_ Difficult,0.281920850276947
+saudi,XGBoost,165,9,184,Emotional_Commitment_ High,-0.2765798270702362
+saudi,XGBoost,165,10,166,Rewards&Wages_Satisfaction_ No,0.25773388147354126
+saudi,XGBoost,166,1,24,Years_Experience_ From 5 to 10 years,2.714712142944336
+saudi,XGBoost,166,2,26,Years_experience_lastorganization_ Less than 5 years,2.163649559020996
+saudi,XGBoost,166,3,22,Years_Experience_Less than 5 years,1.1431628465652466
+saudi,XGBoost,166,4,21,Years_Experience_From 5 to 10 years,0.7289172410964966
+saudi,XGBoost,166,5,35,Sector_Education sector,-0.5792453289031982
+saudi,XGBoost,166,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.4257012903690338
+saudi,XGBoost,166,7,212,Job_Opportunities_ No,-0.37121784687042236
+saudi,XGBoost,166,8,188,Job_Engagement_ Easy,-0.3140467405319214
+saudi,XGBoost,166,9,202,Job_Stability_ No,0.2323625683784485
+saudi,XGBoost,166,10,15,Years_Experience_ Less than 5 years,-0.2308969497680664
+saudi,XGBoost,167,1,21,Years_Experience_From 5 to 10 years,-3.5674986839294434
+saudi,XGBoost,167,2,26,Years_experience_lastorganization_ Less than 5 years,-1.1838589906692505
+saudi,XGBoost,167,3,29,Years_experience_lastorganization_From 5 to 10 years,1.1012872457504272
+saudi,XGBoost,167,4,24,Years_Experience_ From 5 to 10 years,-0.891242265701294
+saudi,XGBoost,167,5,22,Years_Experience_Less than 5 years,0.5508395433425903
+saudi,XGBoost,167,6,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,167,7,212,Job_Opportunities_ No,0.4215620160102844
+saudi,XGBoost,167,8,35,Sector_Education sector,-0.4160848557949066
+saudi,XGBoost,167,9,166,Rewards&Wages_Satisfaction_ No,-0.2775733470916748
+saudi,XGBoost,167,10,202,Job_Stability_ No,-0.23750093579292297
+saudi,XGBoost,168,1,21,Years_Experience_From 5 to 10 years,-3.7991440296173096
+saudi,XGBoost,168,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0681928396224976
+saudi,XGBoost,168,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9293085932731628
+saudi,XGBoost,168,4,24,Years_Experience_ From 5 to 10 years,-0.8756814002990723
+saudi,XGBoost,168,5,22,Years_Experience_Less than 5 years,0.6381362676620483
+saudi,XGBoost,168,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,168,7,166,Rewards&Wages_Satisfaction_ No,0.38783106207847595
+saudi,XGBoost,168,8,212,Job_Opportunities_ No,-0.3844907879829407
+saudi,XGBoost,168,9,202,Job_Stability_ No,0.2714971899986267
+saudi,XGBoost,168,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.23111414909362793
+saudi,XGBoost,169,1,21,Years_Experience_From 5 to 10 years,-3.691890001296997
+saudi,XGBoost,169,2,26,Years_experience_lastorganization_ Less than 5 years,-1.0988101959228516
+saudi,XGBoost,169,3,29,Years_experience_lastorganization_From 5 to 10 years,0.9835289120674133
+saudi,XGBoost,169,4,24,Years_Experience_ From 5 to 10 years,-0.8886606693267822
+saudi,XGBoost,169,5,22,Years_Experience_Less than 5 years,0.5814736485481262
+saudi,XGBoost,169,6,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,169,7,212,Job_Opportunities_ No,-0.5012316107749939
+saudi,XGBoost,169,8,166,Rewards&Wages_Satisfaction_ No,-0.37614139914512634
+saudi,XGBoost,169,9,202,Job_Stability_ No,-0.3078804016113281
+saudi,XGBoost,169,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21621446311473846
+saudi,XGBoost,170,1,16,Years_Experience_From 11 to 15 years,-1.646254539489746
+saudi,XGBoost,170,2,26,Years_experience_lastorganization_ Less than 5 years,-1.2020076513290405
+saudi,XGBoost,170,3,24,Years_Experience_ From 5 to 10 years,-0.8894416689872742
+saudi,XGBoost,170,4,22,Years_Experience_Less than 5 years,0.7219985723495483
+saudi,XGBoost,170,5,30,Years_experience_lastorganization_ From 11 to 15 years,0.704912543296814
+saudi,XGBoost,170,6,21,Years_Experience_From 5 to 10 years,0.5960160493850708
+saudi,XGBoost,170,7,212,Job_Opportunities_ No,-0.5839404463768005
+saudi,XGBoost,170,8,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,170,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.5146129131317139
+saudi,XGBoost,170,10,166,Rewards&Wages_Satisfaction_ No,-0.4672505259513855
+saudi,XGBoost,171,1,26,Years_experience_lastorganization_ Less than 5 years,-1.273125171661377
+saudi,XGBoost,171,2,30,Years_experience_lastorganization_ From 11 to 15 years,0.9773309826850891
+saudi,XGBoost,171,3,24,Years_Experience_ From 5 to 10 years,-0.8858345150947571
+saudi,XGBoost,171,4,22,Years_Experience_Less than 5 years,0.8248676061630249
+saudi,XGBoost,171,5,35,Sector_Education sector,-0.7375418543815613
+saudi,XGBoost,171,6,21,Years_Experience_From 5 to 10 years,0.6857028007507324
+saudi,XGBoost,171,7,212,Job_Opportunities_ No,-0.5814967155456543
+saudi,XGBoost,171,8,15,Years_Experience_ Less than 5 years,-0.5424476265907288
+saudi,XGBoost,171,9,29,Years_experience_lastorganization_From 5 to 10 years,-0.5339502096176147
+saudi,XGBoost,171,10,166,Rewards&Wages_Satisfaction_ No,-0.48147228360176086
+saudi,XGBoost,172,1,22,Years_Experience_Less than 5 years,-4.829179763793945
+saudi,XGBoost,172,2,26,Years_experience_lastorganization_ Less than 5 years,1.5916988849639893
+saudi,XGBoost,172,3,24,Years_Experience_ From 5 to 10 years,-0.8061814308166504
+saudi,XGBoost,172,4,15,Years_Experience_ Less than 5 years,-0.5494858026504517
+saudi,XGBoost,172,5,21,Years_Experience_From 5 to 10 years,0.43934720754623413
+saudi,XGBoost,172,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.43727850914001465
+saudi,XGBoost,172,7,212,Job_Opportunities_ No,-0.3637033700942993
+saudi,XGBoost,172,8,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20541377365589142
+saudi,XGBoost,172,9,184,Emotional_Commitment_ High,-0.19680452346801758
+saudi,XGBoost,172,10,202,Job_Stability_ No,-0.18800026178359985
+saudi,XGBoost,173,1,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,173,2,26,Years_experience_lastorganization_ Less than 5 years,-1.061219334602356
+saudi,XGBoost,173,3,22,Years_Experience_Less than 5 years,0.9753380417823792
+saudi,XGBoost,173,4,30,Years_experience_lastorganization_ From 11 to 15 years,0.9524176716804504
+saudi,XGBoost,173,5,21,Years_Experience_From 5 to 10 years,0.8361270427703857
+saudi,XGBoost,173,6,24,Years_Experience_ From 5 to 10 years,-0.5151579976081848
+saudi,XGBoost,173,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.4913231134414673
+saudi,XGBoost,173,8,212,Job_Opportunities_ No,0.4751115143299103
+saudi,XGBoost,173,9,166,Rewards&Wages_Satisfaction_ No,0.3210298418998718
+saudi,XGBoost,173,10,188,Job_Engagement_ Easy,-0.3011414408683777
+saudi,XGBoost,174,1,15,Years_Experience_ Less than 5 years,2.2428548336029053
+saudi,XGBoost,174,2,26,Years_experience_lastorganization_ Less than 5 years,2.1949803829193115
+saudi,XGBoost,174,3,22,Years_Experience_Less than 5 years,1.2070975303649902
+saudi,XGBoost,174,4,21,Years_Experience_From 5 to 10 years,0.7754130363464355
+saudi,XGBoost,174,5,212,Job_Opportunities_ No,-0.4573383033275604
+saudi,XGBoost,174,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.42239710688591003
+saudi,XGBoost,174,7,24,Years_Experience_ From 5 to 10 years,-0.39598241448402405
+saudi,XGBoost,174,8,166,Rewards&Wages_Satisfaction_ No,0.3337401747703552
+saudi,XGBoost,174,9,202,Job_Stability_ No,0.2650083899497986
+saudi,XGBoost,174,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.21326717734336853
+saudi,XGBoost,175,1,26,Years_experience_lastorganization_ Less than 5 years,2.2745251655578613
+saudi,XGBoost,175,2,15,Years_Experience_ Less than 5 years,2.171015501022339
+saudi,XGBoost,175,3,22,Years_Experience_Less than 5 years,1.2079691886901855
+saudi,XGBoost,175,4,21,Years_Experience_From 5 to 10 years,0.8012307286262512
+saudi,XGBoost,175,5,29,Years_experience_lastorganization_From 5 to 10 years,-0.4243149757385254
+saudi,XGBoost,175,6,212,Job_Opportunities_ No,0.4214184582233429
+saudi,XGBoost,175,7,24,Years_Experience_ From 5 to 10 years,-0.399190217256546
+saudi,XGBoost,175,8,53,Department_Accounting,0.35313743352890015
+saudi,XGBoost,175,9,166,Rewards&Wages_Satisfaction_ No,-0.30790266394615173
+saudi,XGBoost,175,10,202,Job_Stability_ No,0.22229227423667908
+saudi,XGBoost,176,1,26,Years_experience_lastorganization_ Less than 5 years,2.3073513507843018
+saudi,XGBoost,176,2,23,Years_Experience_ From 11 to 15 years,2.171247720718384
+saudi,XGBoost,176,3,22,Years_Experience_Less than 5 years,1.1513177156448364
+saudi,XGBoost,176,4,21,Years_Experience_From 5 to 10 years,0.7881937026977539
+saudi,XGBoost,176,5,212,Job_Opportunities_ No,0.4539147913455963
+saudi,XGBoost,176,6,24,Years_Experience_ From 5 to 10 years,-0.4532306492328644
+saudi,XGBoost,176,7,29,Years_experience_lastorganization_From 5 to 10 years,-0.4379520118236542
+saudi,XGBoost,176,8,184,Emotional_Commitment_ High,-0.3046095669269562
+saudi,XGBoost,176,9,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,176,10,166,Rewards&Wages_Satisfaction_ No,-0.22679707407951355
+saudi,XGBoost,177,1,23,Years_Experience_ From 11 to 15 years,2.1540637016296387
+saudi,XGBoost,177,2,26,Years_experience_lastorganization_ Less than 5 years,2.145510673522949
+saudi,XGBoost,177,3,22,Years_Experience_Less than 5 years,1.2447994947433472
+saudi,XGBoost,177,4,21,Years_Experience_From 5 to 10 years,0.8423879742622375
+saudi,XGBoost,177,5,24,Years_Experience_ From 5 to 10 years,-0.4368635416030884
+saudi,XGBoost,177,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.39403411746025085
+saudi,XGBoost,177,7,212,Job_Opportunities_ No,0.37057456374168396
+saudi,XGBoost,177,8,15,Years_Experience_ Less than 5 years,-0.272233784198761
+saudi,XGBoost,177,9,166,Rewards&Wages_Satisfaction_ No,0.24837426841259003
+saudi,XGBoost,177,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20658212900161743
+saudi,XGBoost,178,1,22,Years_Experience_Less than 5 years,-4.957372665405273
+saudi,XGBoost,178,2,26,Years_experience_lastorganization_ Less than 5 years,1.5084397792816162
+saudi,XGBoost,178,3,24,Years_Experience_ From 5 to 10 years,-0.7921249270439148
+saudi,XGBoost,178,4,15,Years_Experience_ Less than 5 years,-0.5441229343414307
+saudi,XGBoost,178,5,21,Years_Experience_From 5 to 10 years,0.44087257981300354
+saudi,XGBoost,178,6,29,Years_experience_lastorganization_From 5 to 10 years,-0.42504367232322693
+saudi,XGBoost,178,7,212,Job_Opportunities_ No,0.324294775724411
+saudi,XGBoost,178,8,35,Sector_Education sector,-0.28455767035484314
+saudi,XGBoost,178,9,166,Rewards&Wages_Satisfaction_ No,-0.2307574301958084
+saudi,XGBoost,178,10,30,Years_experience_lastorganization_ From 11 to 15 years,-0.20084966719150543

@@ -1,0 +1,68 @@
+================================================================================
+HULAAN corrected pipeline run (UTC 2026-09-26T09:12:26.437981+00:00)
+================================================================================
+Working directory     : E:\SCOPUS\R4.HULAAN\HULAAN
+Git commit            : unavailable (git executable not found on PATH)
+Python                : 3.14.3 (C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\python.exe)
+OS / platform         : Windows-10-10.0.19045-SP0 / AMD64
+CPU count (logical)   : 4
+RAM                   : psutil not installed; not measured
+GPU                   : not reported (CPU-only execution)
+Primary seed          : 42
+--------------------------------------------------------------------------------
+Package versions:
+    numpy                2.4.6
+    pandas               3.0.5
+    scikit-learn         1.9.0
+    imbalanced-learn     0.14.2
+    xgboost              3.3.0
+    shap                 0.52.0
+    lime                 0.2.0.1
+    matplotlib           3.11.1
+    seaborn              0.13.2
+    fairlearn            0.14.0
+    statsmodels          0.14.6
+    scikit-posthocs      0.14.0
+    scipy                1.18.0
+    openpyxl             3.1.5
+    PyYAML               6.0.3
+--------------------------------------------------------------------------------
+Working directory: E:\SCOPUS\R4.HULAAN\HULAAN
+RUN_GRID_SEARCH = False (False = predefined/fixed hyperparameters)
+================================================================================
+RUNNING HULAAN PIPELINE ON DATASET: IBM
+================================================================================
+[ibm] Split: train=1249, test=221, stratified=15%, random_state=42
+[ibm] Model selection: 'Logistic Regression' (criterion = highest holdout test ROC-AUC = 0.8402)
+[ibm] Surrogate fidelity: 78.28%
+================================================================================
+RUNNING HULAAN PIPELINE ON DATASET: SAUDI
+================================================================================
+[saudi] Split: train=1012, test=179, stratified=15%, random_state=42
+[saudi] Model selection: 'XGBoost' (criterion = highest holdout test ROC-AUC = 0.9992)
+[saudi] Surrogate fidelity: 84.92%
+
+================================================================================
+PREDICTIVE PERFORMANCE (test metrics)
+================================================================================
+dataset               model  accuracy  precision  recall     f1  balanced_accuracy  roc_auc  pr_auc  brier
+    ibm Logistic Regression    0.7828     0.4091  0.7500 0.5294             0.7696   0.8402  0.6305 0.1474
+    ibm       Decision Tree    0.8416     0.5263  0.2778 0.3636             0.6146   0.7101  0.3668 0.1341
+    ibm       Random Forest    0.8643     0.7143  0.2778 0.4000             0.6281   0.8107  0.5460 0.1068
+    ibm             XGBoost    0.8643     0.7143  0.2778 0.4000             0.6281   0.8191  0.5899 0.0995
+  saudi Logistic Regression    0.9832     0.9868  0.9740 0.9804             0.9821   0.9975  0.9972 0.0252
+  saudi       Decision Tree    0.9944     1.0000  0.9870 0.9935             0.9935   0.9938  0.9927 0.0055
+  saudi       Random Forest    0.9777     0.9867  0.9610 0.9737             0.9756   0.9913  0.9932 0.0513
+  saudi             XGBoost    0.9944     1.0000  0.9870 0.9935             0.9935   0.9992  0.9991 0.0063
+
+DATASET SUMMARY
+dataset  total_n  train_n  test_n  attrition_count  non_attrition_count  attrition_pct  n_predictors  random_seed  split_seed  test_size
+    ibm     1470     1249     221              237                 1233      16.122449            30           42          42       0.15
+  saudi     1191     1012     179              515                  676      43.240974            33           42          42       0.15
+
+VALIDATION CHECKS
+    32/32 passed; all_passed=True
+
+Best models (highest holdout test ROC-AUC):
+    ibm: Logistic Regression (test ROC-AUC = 0.8402)
+    saudi: XGBoost (test ROC-AUC = 0.9992)

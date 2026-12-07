@@ -1,0 +1,52 @@
+feature_index,feature_name
+0,BusinessTravel_Non-Travel
+1,BusinessTravel_Travel_Frequently
+2,BusinessTravel_Travel_Rarely
+3,Department_Human Resources
+4,Department_Research & Development
+5,Department_Sales
+6,EducationField_Human Resources
+7,EducationField_Life Sciences
+8,EducationField_Marketing
+9,EducationField_Medical
+10,EducationField_Other
+11,EducationField_Technical Degree
+12,Gender_Female
+13,Gender_Male
+14,JobRole_Healthcare Representative
+15,JobRole_Human Resources
+16,JobRole_Laboratory Technician
+17,JobRole_Manager
+18,JobRole_Manufacturing Director
+19,JobRole_Research Director
+20,JobRole_Research Scientist
+21,JobRole_Sales Executive
+22,JobRole_Sales Representative
+23,MaritalStatus_Divorced
+24,MaritalStatus_Married
+25,MaritalStatus_Single
+26,OverTime_No
+27,OverTime_Yes
+28,Age
+29,DailyRate
+30,DistanceFromHome
+31,Education
+32,EnvironmentSatisfaction
+33,HourlyRate
+34,JobInvolvement
+35,JobLevel
+36,JobSatisfaction
+37,MonthlyIncome
+38,MonthlyRate
+39,NumCompaniesWorked
+40,PercentSalaryHike
+41,PerformanceRating
+42,RelationshipSatisfaction
+43,StockOptionLevel
+44,TotalWorkingYears
+45,TrainingTimesLastYear
+46,WorkLifeBalance
+47,YearsAtCompany
+48,YearsInCurrentRole
+49,YearsSinceLastPromotion
+50,YearsWithCurrManager

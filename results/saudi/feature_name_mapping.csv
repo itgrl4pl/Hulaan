@@ -1,0 +1,216 @@
+feature_index,feature_name
+0,Gender_ Male
+1,Gender_Female
+2,Age_21 to 30 
+3,Age_31 to 40
+4,Age_41 to 50
+5,Age_51 to 60 
+6,Maritalstatus_ Divorced
+7,Maritalstatus_ Married
+8,Maritalstatus_ Single
+9,Maritalstatus_Married
+10,Academic_degree_ Bachelor's
+11,Academic_degree_ Master's
+12,Academic_degree_Bachelor's
+13,Academic_degree_Diploma or secondary
+14,Academic_degree_Ph.D
+15,Years_Experience_ Less than 5 years
+16,Years_Experience_From 11 to 15 years
+17,Years_Experience_From 16 to 20 years
+18,Years_Experience_From 21 to 25 years
+19,Years_Experience_From 26 to 30 years
+20,Years_Experience_From 31 to 35 years
+21,Years_Experience_From 5 to 10 years
+22,Years_Experience_Less than 5 years
+23,Years_Experience_ From 11 to 15 years
+24,Years_Experience_ From 5 to 10 years
+25,Years_experience_lastorganization_ From 31 to 35 years
+26,Years_experience_lastorganization_ Less than 5 years
+27,Years_experience_lastorganization_From 21 to 25 years
+28,Years_experience_lastorganization_From 26 to 30 years
+29,Years_experience_lastorganization_From 5 to 10 years
+30,Years_experience_lastorganization_ From 11 to 15 years
+31,Years_experience_lastorganization_ From 16 to 20 years
+32,Sector_ Energy sector
+33,Sector_Communications and IT sector
+34,Sector_Economic sector
+35,Sector_Education sector
+36,Sector_Engineering consulting companies
+37,"Sector_Environment, Water, and Agriculture sector"
+38,Sector_Financial sector
+39,Sector_Food production sector
+40,Sector_Industry sector
+41,Sector_Law firm
+42,Sector_Media sector
+43,Sector_Medical sector
+44,Sector_Restaurant sector
+45,Sector_Tourism sector
+46,Sector_Transport sector
+47,Sector_education sector
+48,Department_ Administration
+49,Department_ Processes
+50,Department_ Relations
+51,Department_ Sales
+52,Department_ Technical support
+53,Department_Accounting
+54,Department_Administration
+55,Department_Banking operations
+56,Department_Customers service
+57,Department_HR
+58,Department_Information technology
+59,Department_Legal Affairs
+60,Department_Marketing
+61,Department_Medical service
+62,Department_Patient Affairs
+63,Department_Processes
+64,Department_Production
+65,Department_Relations
+66,Department_Safety & Security 
+67,Department_Studies and design
+68,Department_Teaching
+69,Department_Training 
+70,Department_Treasury
+71,Department_patient Affairs
+72,Department_technical support
+73,JobTitle_ Coordinator
+74,JobTitle_Accountant
+75,JobTitle_Admin accountant 
+76,JobTitle_Administrative manager
+77,JobTitle_After sales service manager 
+78,JobTitle_Application specialist 
+79,JobTitle_Banking operations
+80,JobTitle_Business partners 
+81,JobTitle_Chemical Engineer 
+82,JobTitle_Civil engineer
+83,JobTitle_Civil engineer 
+84,JobTitle_Consultant
+85,JobTitle_Coordinator
+86,JobTitle_Customer services representative
+87,JobTitle_Cybersecurity director
+88,JobTitle_Data entry operator
+89,JobTitle_Dentist
+90,JobTitle_Doctor
+91,JobTitle_Driver
+92,JobTitle_Electrical engineer
+93,JobTitle_Engineer
+94,JobTitle_Financial Analyst
+95,JobTitle_Financial Manager
+96,JobTitle_Graphic designer
+97,JobTitle_Graphic designer 
+98,JobTitle_HR Specialist 
+99,JobTitle_Head of treasury
+100,JobTitle_Hiring specialist
+101,JobTitle_Hr Specialist 
+102,JobTitle_IT specialist 
+103,JobTitle_Insurance officer
+104,JobTitle_Lab specialist
+105,JobTitle_Lawyer 
+106,JobTitle_Lecturer
+107,JobTitle_Manger assistant
+108,JobTitle_Marketing Specialist
+109,JobTitle_Mechanical engineer 
+110,JobTitle_Nurse
+111,JobTitle_Nurse 
+112,JobTitle_Nutrition specialist
+113,JobTitle_Operation and Maintenance Manager (Acting)
+114,JobTitle_Operations Supervisor 
+115,JobTitle_Passenger services assistant 
+116,JobTitle_Pharmacist
+117,JobTitle_Pharmacist 
+118,JobTitle_Production supervisor
+119,JobTitle_Project Engineer 
+120,JobTitle_Project Manager 
+121,JobTitle_Project manager
+122,JobTitle_Purchase specialist 
+123,JobTitle_Quality Specialist
+124,JobTitle_Quality Specialist 
+125,JobTitle_Quality controller
+126,JobTitle_Radiographer
+127,JobTitle_Receptionist
+128,JobTitle_Relations manager 
+129,JobTitle_Relationships Specialist
+130,JobTitle_Reports Manager
+131,JobTitle_Sales executive
+132,JobTitle_Sales representative
+133,JobTitle_Salesman
+134,JobTitle_Scribe
+135,JobTitle_Secretariat
+136,JobTitle_Security and safety specialist
+137,JobTitle_Social worker
+138,JobTitle_Supervisor
+139,JobTitle_Supervisor 
+140,JobTitle_Teacher
+141,JobTitle_Trainer
+142,JobTitle_Treasury agent
+143,JobTitle_Warehouse officer
+144,JobTitle_customer services representative
+145,JobTitle_it specialist 
+146,JobTitle_nurse
+147,JobTitle_pharmacist 
+148,JobTitle_salesman
+149,JobTitle_supervisor
+150,MonthlySalary_ From 16000 to 20000 S.R
+151,MonthlySalary_ From 5000 to 10000 S.R 
+152,MonthlySalary_ S.R 31000 - and more
+153,MonthlySalary_From 11000 to 15000 S.R
+154,MonthlySalary_From 21000 to 25000 S.R
+155,MonthlySalary_Less than 5000 SAR
+156,MonthlySalary_ From 26000 to 30000 S.R
+157,MedicalInsurance_ No
+158,MedicalInsurance_Yes
+159,Bonus_No
+160,Bonus_Yes
+161,OverTime_ No
+162,OverTime_Yes
+163,Payment_Overtime_ I don't have overtime
+164,Payment_Overtime_ No
+165,Payment_Overtime_ Yes
+166,Rewards&Wages_Satisfaction_ No
+167,Rewards&Wages_Satisfaction_ Yes
+168,Get_ Deserved_Promotion_ No
+169,Get_ Deserved_Promotion_Yes
+170,Training_programs_ During_last_three_years_ I did not receive any training
+171,Training_programs_ During_last_three_years_From 4 to 6 training programs
+172,Training_programs_ During_last_three_years_ From 1 to 3 training programs
+173,Training_programs_ During_last_three_years_ From 7  training programs to more
+174,Useful_Training_Programs_ Yes
+175,Useful_Training_Programs_No
+176,Business_Travel_ I do not travel for work
+177,Business_Travel_ Travel frequently
+178,Business_Travel_ Travel rarely
+179,Job_Support_ High
+180,Job_Support_ Low
+181,Job_Support_Medium
+182,Recognition_ Yes
+183,Recognition_No
+184,Emotional_Commitment_ High
+185,Emotional_Commitment_ Medium
+186,Emotional_Commitment_Low
+187,Job_Engagement_ Difficult
+188,Job_Engagement_ Easy
+189,Job_Engagement_Medium
+190,Distance_to_work_ Close
+191,Distance_to_work_ Medium
+192,Distance_to_work_Far
+193,Work_Live_Balance_ Medium
+194,Work_Live_Balance_Difficult
+195,Work_Live_Balance_Easy
+196,Physical_Stress_ No
+197,Physical_Stress_ Sometimes
+198,Physical_Stress_ Yes
+199,Psychological_Exhaustion_ No
+200,Psychological_Exhaustion_ Sometimes
+201,Psychological_Exhaustion_ Yes
+202,Job_Stability_ No
+203,Job_Stability_ Yes
+204,Health_Issues_ No
+205,Health_Issues_ Yes
+206,Environment_Satisfaction_ High
+207,Environment_Satisfaction_Low
+208,Environment_Satisfaction_Medium
+209,Job_Satisfaction_ Not satisfied
+210,Job_Satisfaction_ Satisfied
+211,Job_Satisfaction_ Very satisfied
+212,Job_Opportunities_ No
+213,Job_Opportunities_Yes
+214,Allowances

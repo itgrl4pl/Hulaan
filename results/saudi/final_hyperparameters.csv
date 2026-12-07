@@ -1,0 +1,5 @@
+dataset,model,parameter,hyperparameter_source,grid_search_performed,random_seed
+saudi,Logistic Regression,"C=0.1, penalty=l2",predefined (fixed),False,42
+saudi,Decision Tree,"max_depth=5, min_samples_leaf=2",predefined (fixed),False,42
+saudi,Random Forest,"max_depth=10, n_estimators=200",predefined (fixed),False,42
+saudi,XGBoost,"learning_rate=0.03, max_depth=3, n_estimators=500, subsample=0.8",predefined (fixed),False,42

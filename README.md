@@ -1,6 +1,6 @@
 # HULAAN
 
-**Human-centred Unified Learning for Attrition Analysis and iNterpretability**
+**Human-centred Unified Learning for Attrition Analysis and Interpretability**
 
 HULAAN is a reproducible experimental pipeline for employee-attrition prediction. It compares four machine-learning models and evaluates predictive performance, probability calibration, explainability, subgroup fairness, and statistical differences.
 

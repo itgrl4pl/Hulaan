@@ -1,0 +1,333 @@
+{
+  "generated_utc": "2026-09-26T09:12:26.437981+00:00",
+  "project": "HULAAN \u2014 Human-centred Unified Learning for Attrition Analysis & iNterpretability",
+  "git_commit": null,
+  "git_commit_note": "git executable not found on PATH",
+  "python_version": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "os": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+    "logical_cpu_count": 4,
+    "gpu": "not reported (CPU-only execution)",
+    "total_ram_gb": "psutil not installed; not measured"
+  },
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.3.0",
+    "shap": "0.52.0",
+    "lime": "0.2.0.1",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2",
+    "fairlearn": "0.14.0",
+    "statsmodels": "0.14.6",
+    "scikit-posthocs": "0.14.0",
+    "scipy": "1.18.0",
+    "openpyxl": "3.1.5",
+    "PyYAML": "6.0.3"
+  },
+  "seeds": {
+    "primary_seed": 42,
+    "split_seed": 42,
+    "cv_seed": 42,
+    "smote_seed": 42,
+    "bootstrap_seed": 42,
+    "permutation_seed": 42,
+    "lime_seed": 42,
+    "model_seed": 42
+  },
+  "experiment_config": {
+    "test_size": 0.15,
+    "cv_folds": 5,
+    "n_bootstrap_ci": 1000,
+    "ci_alpha": 0.05,
+    "n_bootstrap_stability": 20,
+    "stability_top_k": 10,
+    "shap_lime_top_k": 5,
+    "shap_lime_instances": 30,
+    "lime_num_samples": 5000,
+    "ece_n_bins": 10,
+    "ece_binning": "equal_width",
+    "calibration_method": "isotonic",
+    "calibration_cv": 5,
+    "fairness_n_permutations": 1000,
+    "fairness_alpha": 0.05,
+    "run_grid_search": false
+  },
+  "datasets": {
+    "ibm": {
+      "path": "data/ibm_hr_attrition.csv",
+      "raw_rows": 1470,
+      "rows": 1470,
+      "n_predictors": 30,
+      "train_n": 1249,
+      "test_n": 221,
+      "attrition_count": 237,
+      "non_attrition_count": 1233,
+      "excluded_fields": [
+        "EmployeeCount",
+        "EmployeeNumber",
+        "Over18",
+        "StandardHours"
+      ],
+      "predictors": [
+        "Age",
+        "BusinessTravel",
+        "DailyRate",
+        "Department",
+        "DistanceFromHome",
+        "Education",
+        "EducationField",
+        "EnvironmentSatisfaction",
+        "Gender",
+        "HourlyRate",
+        "JobInvolvement",
+        "JobLevel",
+        "JobRole",
+        "JobSatisfaction",
+        "MaritalStatus",
+        "MonthlyIncome",
+        "MonthlyRate",
+        "NumCompaniesWorked",
+        "OverTime",
+        "PercentSalaryHike",
+        "PerformanceRating",
+        "RelationshipSatisfaction",
+        "StockOptionLevel",
+        "TotalWorkingYears",
+        "TrainingTimesLastYear",
+        "WorkLifeBalance",
+        "YearsAtCompany",
+        "YearsInCurrentRole",
+        "YearsSinceLastPromotion",
+        "YearsWithCurrManager"
+      ]
+    },
+    "saudi": {
+      "path": "data/saudi_attrition.xlsx",
+      "raw_rows": 1191,
+      "rows": 1191,
+      "n_predictors": 33,
+      "train_n": 1012,
+      "test_n": 179,
+      "attrition_count": 515,
+      "non_attrition_count": 676,
+      "excluded_fields": [
+        "ID"
+      ],
+      "predictors": [
+        "Gender",
+        "Age",
+        "Maritalstatus",
+        "Academic_degree",
+        "Years_Experience",
+        "Years_experience_lastorganization",
+        "Sector",
+        "Department",
+        "JobTitle",
+        "MonthlySalary",
+        "Allowances",
+        "MedicalInsurance",
+        "Bonus",
+        "OverTime",
+        "Payment_Overtime",
+        "Rewards&Wages_Satisfaction",
+        "Get_ Deserved_Promotion",
+        "Training_programs_ During_last_three_years",
+        "Useful_Training_Programs",
+        "Business_Travel",
+        "Job_Support",
+        "Recognition",
+        "Emotional_Commitment",
+        "Job_Engagement",
+        "Distance_to_work",
+        "Work_Live_Balance",
+        "Physical_Stress",
+        "Psychological_Exhaustion",
+        "Job_Stability",
+        "Health_Issues",
+        "Environment_Satisfaction",
+        "Job_Satisfaction",
+        "Job_Opportunities"
+      ]
+    }
+  },
+  "models": {
+    "ibm::Logistic Regression": {
+      "family": "Logistic Regression",
+      "uses_scaling": true
+    },
+    "ibm::Decision Tree": {
+      "family": "Decision Tree",
+      "uses_scaling": false
+    },
+    "ibm::Random Forest": {
+      "family": "Random Forest",
+      "uses_scaling": false
+    },
+    "ibm::XGBoost": {
+      "family": "XGBoost",
+      "uses_scaling": false
+    },
+    "saudi::Logistic Regression": {
+      "family": "Logistic Regression",
+      "uses_scaling": true
+    },
+    "saudi::Decision Tree": {
+      "family": "Decision Tree",
+      "uses_scaling": false
+    },
+    "saudi::Random Forest": {
+      "family": "Random Forest",
+      "uses_scaling": false
+    },
+    "saudi::XGBoost": {
+      "family": "XGBoost",
+      "uses_scaling": false
+    }
+  },
+  "hyperparameters": {
+    "ibm::Logistic Regression": {
+      "params": {
+        "C": 0.1,
+        "penalty": "l2"
+      },
+      "source": "predefined (fixed)"
+    },
+    "ibm::Decision Tree": {
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 2
+      },
+      "source": "predefined (fixed)"
+    },
+    "ibm::Random Forest": {
+      "params": {
+        "max_depth": 10,
+        "n_estimators": 200
+      },
+      "source": "predefined (fixed)"
+    },
+    "ibm::XGBoost": {
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "source": "predefined (fixed)"
+    },
+    "saudi::Logistic Regression": {
+      "params": {
+        "C": 0.1,
+        "penalty": "l2"
+      },
+      "source": "predefined (fixed)"
+    },
+    "saudi::Decision Tree": {
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 2
+      },
+      "source": "predefined (fixed)"
+    },
+    "saudi::Random Forest": {
+      "params": {
+        "max_depth": 10,
+        "n_estimators": 200
+      },
+      "source": "predefined (fixed)"
+    },
+    "saudi::XGBoost": {
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "source": "predefined (fixed)"
+    }
+  },
+  "metrics": {
+    "ibm::Logistic Regression": {
+      "accuracy": 0.7828054298642534,
+      "precision": 0.4090909090909091,
+      "recall": 0.75,
+      "f1": 0.5294117647058824,
+      "balanced_accuracy": 0.7695945945945946,
+      "roc_auc": 0.8402402402402402,
+      "pr_auc": 0.6304920236062913,
+      "brier": 0.1474455779704623
+    },
+    "saudi::XGBoost": {
+      "accuracy": 0.994413407821229,
+      "precision": 1.0,
+      "recall": 0.987012987012987,
+      "f1": 0.9934640522875817,
+      "balanced_accuracy": 0.9935064935064934,
+      "roc_auc": 0.9992360580595875,
+      "pr_auc": 0.9990611797840713,
+      "brier": 0.006309189833700657
+    }
+  },
+  "output_paths": {
+    "ibm::metrics": "results/ibm/metrics.csv",
+    "ibm::bootstrap_ci": "results/ibm/bootstrap_confidence_intervals.csv",
+    "ibm::calibration": "results/ibm/calibration_metrics.csv",
+    "ibm::calibration_curves": "results/ibm/calibration_curves_data.csv",
+    "ibm::stability": "results/ibm/explanation_stability.csv",
+    "ibm::stability_resamples": "results/ibm/explanation_stability_resamples.csv",
+    "ibm::consistency": "results/ibm/shap_lime_consistency.csv",
+    "ibm::consistency_instances": "results/ibm/shap_lime_consistency_instances.csv",
+    "ibm::shap_global": "results/ibm/shap_global_ibm_Logistic_Regression.csv",
+    "ibm::shap_local": "results/ibm/shap_local_ibm_Logistic_Regression.csv",
+    "ibm::feature_mapping": "results/ibm/feature_name_mapping.csv",
+    "ibm::fairness": "results/ibm/fairness_metrics.csv",
+    "ibm::fairness_perm": "results/ibm/fairness_permutation_tests.csv",
+    "ibm::stat_tests": "results/ibm/statistical_tests.csv",
+    "ibm::hyperparams": "results/ibm/final_hyperparameters.csv",
+    "ibm::dataset_summary": "results/ibm/dataset_summary.csv",
+    "ibm::curves": "results/ibm/curve_data",
+    "saudi::metrics": "results/saudi/metrics.csv",
+    "saudi::bootstrap_ci": "results/saudi/bootstrap_confidence_intervals.csv",
+    "saudi::calibration": "results/saudi/calibration_metrics.csv",
+    "saudi::calibration_curves": "results/saudi/calibration_curves_data.csv",
+    "saudi::stability": "results/saudi/explanation_stability.csv",
+    "saudi::stability_resamples": "results/saudi/explanation_stability_resamples.csv",
+    "saudi::consistency": "results/saudi/shap_lime_consistency.csv",
+    "saudi::consistency_instances": "results/saudi/shap_lime_consistency_instances.csv",
+    "saudi::shap_global": "results/saudi/shap_global_saudi_XGBoost.csv",
+    "saudi::shap_local": "results/saudi/shap_local_saudi_XGBoost.csv",
+    "saudi::feature_mapping": "results/saudi/feature_name_mapping.csv",
+    "saudi::fairness": "results/saudi/fairness_metrics.csv",
+    "saudi::fairness_perm": "results/saudi/fairness_permutation_tests.csv",
+    "saudi::stat_tests": "results/saudi/statistical_tests.csv",
+    "saudi::hyperparams": "results/saudi/final_hyperparameters.csv",
+    "saudi::dataset_summary": "results/saudi/dataset_summary.csv",
+    "saudi::curves": "results/saudi/curve_data",
+    "aggregate::test_metrics.csv": "results/test_metrics.csv",
+    "aggregate::bootstrap_confidence_intervals.csv": "results/bootstrap_confidence_intervals.csv",
+    "aggregate::calibration_metrics.csv": "results/calibration_metrics.csv",
+    "aggregate::calibration_curves_data.csv": "results/calibration_curves_data.csv",
+    "aggregate::explanation_stability.csv": "results/explanation_stability.csv",
+    "aggregate::shap_lime_consistency.csv": "results/shap_lime_consistency.csv",
+    "aggregate::fairness_metrics.csv": "results/fairness_metrics.csv",
+    "aggregate::fairness_permutation_tests.csv": "results/fairness_permutation_tests.csv",
+    "aggregate::statistical_tests.csv": "results/statistical_tests.csv",
+    "aggregate::final_hyperparameters.csv": "results/final_hyperparameters.csv",
+    "aggregate::dataset_summary.csv": "results/dataset_summary.csv",
+    "aggregate::shap_global_importance.csv": "results/shap_global_importance.csv",
+    "aggregate::validation_checks.csv": "results/validation_checks.csv"
+  },
+  "validation_summary": {
+    "n_checks": 32,
+    "n_passed": 32,
+    "n_failed": 0,
+    "all_passed": true
+  },
+  "skipped_datasets": []
+}

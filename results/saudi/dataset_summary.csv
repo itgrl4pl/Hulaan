@@ -1,0 +1,2 @@
+dataset,total_n,train_n,test_n,attrition_count,non_attrition_count,attrition_pct,n_predictors,random_seed,split_seed,test_size
+saudi,1191,1012,179,515,676,43.24097397145256,33,42,42,0.15

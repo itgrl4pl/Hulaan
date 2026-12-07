@@ -1,0 +1,6 @@
+dataset,test,comparison,statistical_unit,statistic,p_value,notes
+ibm,McNemar,Logistic Regression vs XGBoost,paired binary predictions on the same holdout observations,5.351851851851852,0.02070027372641721,"n01=18, n10=36, n_paired=221"
+ibm,paired bootstrap (roc_auc),Logistic Regression vs XGBoost,holdout test observation (paired predictions),0.021171171171171177,0.36,"95% CI [-0.0197, 0.0623]; McNemar not applicable to this continuous metric"
+ibm,paired bootstrap (pr_auc),Logistic Regression vs XGBoost,holdout test observation (paired predictions),0.040568030031366775,0.402,"95% CI [-0.0460, 0.1214]; McNemar not applicable to this continuous metric"
+ibm,paired bootstrap (brier),Logistic Regression vs XGBoost,holdout test observation (paired predictions),0.04794288783402964,0.002,"95% CI [0.0171, 0.0785]; McNemar not applicable to this continuous metric"
+ibm,Friedman (repeated-CV block means) + Nemenyi,all 4 models,mean CV ROC-AUC of one repeated-CV block (1 unit per repeat),14.039999999999992,0.0028512084304522568,"n_units=5; Nemenyi applied=True; average ranks={'Logistic Regression': 4.0, 'Decision Tree': 1.0, 'Random Forest': 2.0, 'XGBoost': 3.0}"

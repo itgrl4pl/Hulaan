@@ -1,0 +1,52 @@
+feature_index,feature_name,mean_abs_shap,dataset,model
+0,BusinessTravel_Non-Travel,0.16510610787669677,ibm,Logistic Regression
+1,BusinessTravel_Travel_Frequently,0.20776604567493212,ibm,Logistic Regression
+2,BusinessTravel_Travel_Rarely,0.0390949651380719,ibm,Logistic Regression
+3,Department_Human Resources,0.007049486970496046,ibm,Logistic Regression
+4,Department_Research & Development,0.12590517877130367,ibm,Logistic Regression
+5,Department_Sales,0.17600708932685552,ibm,Logistic Regression
+6,EducationField_Human Resources,0.0059266963114513425,ibm,Logistic Regression
+7,EducationField_Life Sciences,0.0946541418297009,ibm,Logistic Regression
+8,EducationField_Marketing,0.0003757546297513867,ibm,Logistic Regression
+9,EducationField_Medical,0.039282311852841256,ibm,Logistic Regression
+10,EducationField_Other,0.03928675866476644,ibm,Logistic Regression
+11,EducationField_Technical Degree,0.053740588214987485,ibm,Logistic Regression
+12,Gender_Female,0.12357219855334071,ibm,Logistic Regression
+13,Gender_Male,0.12146564936460826,ibm,Logistic Regression
+14,JobRole_Healthcare Representative,0.01966610321833383,ibm,Logistic Regression
+15,JobRole_Human Resources,0.0006167263063952933,ibm,Logistic Regression
+16,JobRole_Laboratory Technician,0.25225898506667754,ibm,Logistic Regression
+17,JobRole_Manager,0.01480953812575962,ibm,Logistic Regression
+18,JobRole_Manufacturing Director,0.038003934500927164,ibm,Logistic Regression
+19,JobRole_Research Director,0.06402076223314225,ibm,Logistic Regression
+20,JobRole_Research Scientist,0.07896347659590416,ibm,Logistic Regression
+21,JobRole_Sales Executive,0.006030318418562183,ibm,Logistic Regression
+22,JobRole_Sales Representative,0.0519404484262579,ibm,Logistic Regression
+23,MaritalStatus_Divorced,0.16928576801117748,ibm,Logistic Regression
+24,MaritalStatus_Married,0.04477479865972848,ibm,Logistic Regression
+25,MaritalStatus_Single,0.24171585925021738,ibm,Logistic Regression
+26,OverTime_No,0.33741827185915824,ibm,Logistic Regression
+27,OverTime_Yes,0.3357230664591337,ibm,Logistic Regression
+28,Age,0.16904193436624004,ibm,Logistic Regression
+29,DailyRate,0.17786483973553763,ibm,Logistic Regression
+30,DistanceFromHome,0.23773747244531543,ibm,Logistic Regression
+31,Education,0.07420658395713552,ibm,Logistic Regression
+32,EnvironmentSatisfaction,0.43011032556872375,ibm,Logistic Regression
+33,HourlyRate,0.02689401291276059,ibm,Logistic Regression
+34,JobInvolvement,0.32185901866200506,ibm,Logistic Regression
+35,JobLevel,0.053394634094074654,ibm,Logistic Regression
+36,JobSatisfaction,0.25328731934350773,ibm,Logistic Regression
+37,MonthlyIncome,0.026898969625245236,ibm,Logistic Regression
+38,MonthlyRate,0.0031898955637242755,ibm,Logistic Regression
+39,NumCompaniesWorked,0.39377651863115387,ibm,Logistic Regression
+40,PercentSalaryHike,0.15390959216388989,ibm,Logistic Regression
+41,PerformanceRating,0.05211461987323301,ibm,Logistic Regression
+42,RelationshipSatisfaction,0.2111793672052407,ibm,Logistic Regression
+43,StockOptionLevel,0.23584632734939398,ibm,Logistic Regression
+44,TotalWorkingYears,0.4327184254047196,ibm,Logistic Regression
+45,TrainingTimesLastYear,0.14241238523591376,ibm,Logistic Regression
+46,WorkLifeBalance,0.15711055846567756,ibm,Logistic Regression
+47,YearsAtCompany,0.16254912608122515,ibm,Logistic Regression
+48,YearsInCurrentRole,0.2450914314489683,ibm,Logistic Regression
+49,YearsSinceLastPromotion,0.2559033905317557,ibm,Logistic Regression
+50,YearsWithCurrManager,0.26889641761456684,ibm,Logistic Regression

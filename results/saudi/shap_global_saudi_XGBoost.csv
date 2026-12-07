@@ -1,0 +1,216 @@
+feature_index,feature_name,mean_abs_shap,dataset,model
+0,Gender_ Male,0.08197318,saudi,XGBoost
+1,Gender_Female,0.0,saudi,XGBoost
+2,Age_21 to 30 ,0.063702114,saudi,XGBoost
+3,Age_31 to 40,0.016538486,saudi,XGBoost
+4,Age_41 to 50,0.026665717,saudi,XGBoost
+5,Age_51 to 60 ,0.0,saudi,XGBoost
+6,Maritalstatus_ Divorced,0.0,saudi,XGBoost
+7,Maritalstatus_ Married,0.010747544,saudi,XGBoost
+8,Maritalstatus_ Single,0.007350333,saudi,XGBoost
+9,Maritalstatus_Married,0.0,saudi,XGBoost
+10,Academic_degree_ Bachelor's,0.0023243937,saudi,XGBoost
+11,Academic_degree_ Master's,0.042132217,saudi,XGBoost
+12,Academic_degree_Bachelor's,0.05622121,saudi,XGBoost
+13,Academic_degree_Diploma or secondary,0.0,saudi,XGBoost
+14,Academic_degree_Ph.D,0.0,saudi,XGBoost
+15,Years_Experience_ Less than 5 years,0.6955791,saudi,XGBoost
+16,Years_Experience_From 11 to 15 years,0.25788826,saudi,XGBoost
+17,Years_Experience_From 16 to 20 years,0.081651405,saudi,XGBoost
+18,Years_Experience_From 21 to 25 years,0.018994948,saudi,XGBoost
+19,Years_Experience_From 26 to 30 years,0.0,saudi,XGBoost
+20,Years_Experience_From 31 to 35 years,0.0,saudi,XGBoost
+21,Years_Experience_From 5 to 10 years,1.1707852,saudi,XGBoost
+22,Years_Experience_Less than 5 years,2.0812647,saudi,XGBoost
+23,Years_Experience_ From 11 to 15 years,0.26221484,saudi,XGBoost
+24,Years_Experience_ From 5 to 10 years,1.1572752,saudi,XGBoost
+25,Years_experience_lastorganization_ From 31 to 35 years,0.0,saudi,XGBoost
+26,Years_experience_lastorganization_ Less than 5 years,1.5327886,saudi,XGBoost
+27,Years_experience_lastorganization_From 21 to 25 years,0.012987462,saudi,XGBoost
+28,Years_experience_lastorganization_From 26 to 30 years,0.0,saudi,XGBoost
+29,Years_experience_lastorganization_From 5 to 10 years,0.6659533,saudi,XGBoost
+30,Years_experience_lastorganization_ From 11 to 15 years,0.270329,saudi,XGBoost
+31,Years_experience_lastorganization_ From 16 to 20 years,0.030012107,saudi,XGBoost
+32,Sector_ Energy sector,0.008401796,saudi,XGBoost
+33,Sector_Communications and IT sector,0.0,saudi,XGBoost
+34,Sector_Economic sector,0.0,saudi,XGBoost
+35,Sector_Education sector,0.26272967,saudi,XGBoost
+36,Sector_Engineering consulting companies,0.0,saudi,XGBoost
+37,"Sector_Environment, Water, and Agriculture sector",0.0,saudi,XGBoost
+38,Sector_Financial sector,0.0054008,saudi,XGBoost
+39,Sector_Food production sector,0.0,saudi,XGBoost
+40,Sector_Industry sector,0.0,saudi,XGBoost
+41,Sector_Law firm,0.0,saudi,XGBoost
+42,Sector_Media sector,0.0,saudi,XGBoost
+43,Sector_Medical sector,0.02950296,saudi,XGBoost
+44,Sector_Restaurant sector,0.0,saudi,XGBoost
+45,Sector_Tourism sector,0.0,saudi,XGBoost
+46,Sector_Transport sector,0.0,saudi,XGBoost
+47,Sector_education sector,0.0,saudi,XGBoost
+48,Department_ Administration,0.0,saudi,XGBoost
+49,Department_ Processes,0.0,saudi,XGBoost
+50,Department_ Relations,0.0,saudi,XGBoost
+51,Department_ Sales,0.0,saudi,XGBoost
+52,Department_ Technical support,0.0,saudi,XGBoost
+53,Department_Accounting,0.054732468,saudi,XGBoost
+54,Department_Administration,0.0,saudi,XGBoost
+55,Department_Banking operations,0.0,saudi,XGBoost
+56,Department_Customers service,0.0,saudi,XGBoost
+57,Department_HR,0.0,saudi,XGBoost
+58,Department_Information technology,0.0,saudi,XGBoost
+59,Department_Legal Affairs,0.0,saudi,XGBoost
+60,Department_Marketing,0.0,saudi,XGBoost
+61,Department_Medical service,0.0,saudi,XGBoost
+62,Department_Patient Affairs,0.003504089,saudi,XGBoost
+63,Department_Processes,0.0,saudi,XGBoost
+64,Department_Production,0.0,saudi,XGBoost
+65,Department_Relations,0.0,saudi,XGBoost
+66,Department_Safety & Security ,0.0,saudi,XGBoost
+67,Department_Studies and design,0.0,saudi,XGBoost
+68,Department_Teaching,0.0035311456,saudi,XGBoost
+69,Department_Training ,0.0,saudi,XGBoost
+70,Department_Treasury,0.0,saudi,XGBoost
+71,Department_patient Affairs,0.0,saudi,XGBoost
+72,Department_technical support,0.0,saudi,XGBoost
+73,JobTitle_ Coordinator,0.0,saudi,XGBoost
+74,JobTitle_Accountant,0.0,saudi,XGBoost
+75,JobTitle_Admin accountant ,0.0,saudi,XGBoost
+76,JobTitle_Administrative manager,0.0,saudi,XGBoost
+77,JobTitle_After sales service manager ,0.0,saudi,XGBoost
+78,JobTitle_Application specialist ,0.0,saudi,XGBoost
+79,JobTitle_Banking operations,0.0,saudi,XGBoost
+80,JobTitle_Business partners ,0.0,saudi,XGBoost
+81,JobTitle_Chemical Engineer ,0.0,saudi,XGBoost
+82,JobTitle_Civil engineer,0.0,saudi,XGBoost
+83,JobTitle_Civil engineer ,0.0,saudi,XGBoost
+84,JobTitle_Consultant,0.0,saudi,XGBoost
+85,JobTitle_Coordinator,0.0,saudi,XGBoost
+86,JobTitle_Customer services representative,0.0,saudi,XGBoost
+87,JobTitle_Cybersecurity director,0.0,saudi,XGBoost
+88,JobTitle_Data entry operator,0.0,saudi,XGBoost
+89,JobTitle_Dentist,0.0,saudi,XGBoost
+90,JobTitle_Doctor,0.0,saudi,XGBoost
+91,JobTitle_Driver,0.0,saudi,XGBoost
+92,JobTitle_Electrical engineer,0.0,saudi,XGBoost
+93,JobTitle_Engineer,0.0,saudi,XGBoost
+94,JobTitle_Financial Analyst,0.0,saudi,XGBoost
+95,JobTitle_Financial Manager,0.0,saudi,XGBoost
+96,JobTitle_Graphic designer,0.0,saudi,XGBoost
+97,JobTitle_Graphic designer ,0.0,saudi,XGBoost
+98,JobTitle_HR Specialist ,0.0,saudi,XGBoost
+99,JobTitle_Head of treasury,0.0,saudi,XGBoost
+100,JobTitle_Hiring specialist,0.0,saudi,XGBoost
+101,JobTitle_Hr Specialist ,0.0,saudi,XGBoost
+102,JobTitle_IT specialist ,0.0,saudi,XGBoost
+103,JobTitle_Insurance officer,0.0,saudi,XGBoost
+104,JobTitle_Lab specialist,0.0,saudi,XGBoost
+105,JobTitle_Lawyer ,0.0,saudi,XGBoost
+106,JobTitle_Lecturer,0.0,saudi,XGBoost
+107,JobTitle_Manger assistant,0.0,saudi,XGBoost
+108,JobTitle_Marketing Specialist,0.0,saudi,XGBoost
+109,JobTitle_Mechanical engineer ,0.0,saudi,XGBoost
+110,JobTitle_Nurse,0.0,saudi,XGBoost
+111,JobTitle_Nurse ,0.0,saudi,XGBoost
+112,JobTitle_Nutrition specialist,0.0,saudi,XGBoost
+113,JobTitle_Operation and Maintenance Manager (Acting),0.0,saudi,XGBoost
+114,JobTitle_Operations Supervisor ,0.0,saudi,XGBoost
+115,JobTitle_Passenger services assistant ,0.0,saudi,XGBoost
+116,JobTitle_Pharmacist,0.0,saudi,XGBoost
+117,JobTitle_Pharmacist ,0.0,saudi,XGBoost
+118,JobTitle_Production supervisor,0.0,saudi,XGBoost
+119,JobTitle_Project Engineer ,0.0,saudi,XGBoost
+120,JobTitle_Project Manager ,0.0,saudi,XGBoost
+121,JobTitle_Project manager,0.0,saudi,XGBoost
+122,JobTitle_Purchase specialist ,0.0,saudi,XGBoost
+123,JobTitle_Quality Specialist,0.0,saudi,XGBoost
+124,JobTitle_Quality Specialist ,0.0,saudi,XGBoost
+125,JobTitle_Quality controller,0.0,saudi,XGBoost
+126,JobTitle_Radiographer,0.0,saudi,XGBoost
+127,JobTitle_Receptionist,0.0,saudi,XGBoost
+128,JobTitle_Relations manager ,0.0,saudi,XGBoost
+129,JobTitle_Relationships Specialist,0.0,saudi,XGBoost
+130,JobTitle_Reports Manager,0.0,saudi,XGBoost
+131,JobTitle_Sales executive,0.0,saudi,XGBoost
+132,JobTitle_Sales representative,0.0,saudi,XGBoost
+133,JobTitle_Salesman,0.0,saudi,XGBoost
+134,JobTitle_Scribe,0.0,saudi,XGBoost
+135,JobTitle_Secretariat,0.0,saudi,XGBoost
+136,JobTitle_Security and safety specialist,0.0,saudi,XGBoost
+137,JobTitle_Social worker,0.0,saudi,XGBoost
+138,JobTitle_Supervisor,0.0,saudi,XGBoost
+139,JobTitle_Supervisor ,0.0,saudi,XGBoost
+140,JobTitle_Teacher,0.0020407594,saudi,XGBoost
+141,JobTitle_Trainer,0.0,saudi,XGBoost
+142,JobTitle_Treasury agent,0.0,saudi,XGBoost
+143,JobTitle_Warehouse officer,0.0,saudi,XGBoost
+144,JobTitle_customer services representative,0.0,saudi,XGBoost
+145,JobTitle_it specialist ,0.0,saudi,XGBoost
+146,JobTitle_nurse,0.0,saudi,XGBoost
+147,JobTitle_pharmacist ,0.0,saudi,XGBoost
+148,JobTitle_salesman,0.0,saudi,XGBoost
+149,JobTitle_supervisor,0.0,saudi,XGBoost
+150,MonthlySalary_ From 16000 to 20000 S.R,0.0,saudi,XGBoost
+151,MonthlySalary_ From 5000 to 10000 S.R ,0.042189732,saudi,XGBoost
+152,MonthlySalary_ S.R 31000 - and more,0.0,saudi,XGBoost
+153,MonthlySalary_From 11000 to 15000 S.R,0.0084708845,saudi,XGBoost
+154,MonthlySalary_From 21000 to 25000 S.R,0.0,saudi,XGBoost
+155,MonthlySalary_Less than 5000 SAR,0.017071277,saudi,XGBoost
+156,MonthlySalary_ From 26000 to 30000 S.R,0.0,saudi,XGBoost
+157,MedicalInsurance_ No,0.055796623,saudi,XGBoost
+158,MedicalInsurance_Yes,0.0,saudi,XGBoost
+159,Bonus_No,0.027379617,saudi,XGBoost
+160,Bonus_Yes,0.0,saudi,XGBoost
+161,OverTime_ No,0.059285324,saudi,XGBoost
+162,OverTime_Yes,0.0,saudi,XGBoost
+163,Payment_Overtime_ I don't have overtime,0.0028697776,saudi,XGBoost
+164,Payment_Overtime_ No,0.04299844,saudi,XGBoost
+165,Payment_Overtime_ Yes,0.0016204675,saudi,XGBoost
+166,Rewards&Wages_Satisfaction_ No,0.27175227,saudi,XGBoost
+167,Rewards&Wages_Satisfaction_ Yes,0.0,saudi,XGBoost
+168,Get_ Deserved_Promotion_ No,0.11863984,saudi,XGBoost
+169,Get_ Deserved_Promotion_Yes,0.0,saudi,XGBoost
+170,Training_programs_ During_last_three_years_ I did not receive any training,0.050447505,saudi,XGBoost
+171,Training_programs_ During_last_three_years_From 4 to 6 training programs,0.0034722146,saudi,XGBoost
+172,Training_programs_ During_last_three_years_ From 1 to 3 training programs,0.04654135,saudi,XGBoost
+173,Training_programs_ During_last_three_years_ From 7  training programs to more,0.021558147,saudi,XGBoost
+174,Useful_Training_Programs_ Yes,0.0052239755,saudi,XGBoost
+175,Useful_Training_Programs_No,0.0,saudi,XGBoost
+176,Business_Travel_ I do not travel for work,0.043308865,saudi,XGBoost
+177,Business_Travel_ Travel frequently,0.0,saudi,XGBoost
+178,Business_Travel_ Travel rarely,0.111362256,saudi,XGBoost
+179,Job_Support_ High,0.0327781,saudi,XGBoost
+180,Job_Support_ Low,0.0030785652,saudi,XGBoost
+181,Job_Support_Medium,0.0091510285,saudi,XGBoost
+182,Recognition_ Yes,0.074627295,saudi,XGBoost
+183,Recognition_No,0.0,saudi,XGBoost
+184,Emotional_Commitment_ High,0.20328191,saudi,XGBoost
+185,Emotional_Commitment_ Medium,0.104633674,saudi,XGBoost
+186,Emotional_Commitment_Low,0.009052078,saudi,XGBoost
+187,Job_Engagement_ Difficult,0.09957995,saudi,XGBoost
+188,Job_Engagement_ Easy,0.096448824,saudi,XGBoost
+189,Job_Engagement_Medium,0.007850773,saudi,XGBoost
+190,Distance_to_work_ Close,0.016345726,saudi,XGBoost
+191,Distance_to_work_ Medium,0.00713015,saudi,XGBoost
+192,Distance_to_work_Far,0.0032800462,saudi,XGBoost
+193,Work_Live_Balance_ Medium,0.038175963,saudi,XGBoost
+194,Work_Live_Balance_Difficult,0.0075970837,saudi,XGBoost
+195,Work_Live_Balance_Easy,0.002187349,saudi,XGBoost
+196,Physical_Stress_ No,0.005724605,saudi,XGBoost
+197,Physical_Stress_ Sometimes,0.0016113778,saudi,XGBoost
+198,Physical_Stress_ Yes,0.017388098,saudi,XGBoost
+199,Psychological_Exhaustion_ No,0.009194906,saudi,XGBoost
+200,Psychological_Exhaustion_ Sometimes,0.032295965,saudi,XGBoost
+201,Psychological_Exhaustion_ Yes,0.04812255,saudi,XGBoost
+202,Job_Stability_ No,0.21808472,saudi,XGBoost
+203,Job_Stability_ Yes,0.0,saudi,XGBoost
+204,Health_Issues_ No,0.0,saudi,XGBoost
+205,Health_Issues_ Yes,0.0,saudi,XGBoost
+206,Environment_Satisfaction_ High,0.026025543,saudi,XGBoost
+207,Environment_Satisfaction_Low,0.0,saudi,XGBoost
+208,Environment_Satisfaction_Medium,0.011298719,saudi,XGBoost
+209,Job_Satisfaction_ Not satisfied,0.019523693,saudi,XGBoost
+210,Job_Satisfaction_ Satisfied,0.019025931,saudi,XGBoost
+211,Job_Satisfaction_ Very satisfied,0.00026723105,saudi,XGBoost
+212,Job_Opportunities_ No,0.4176793,saudi,XGBoost
+213,Job_Opportunities_Yes,0.0,saudi,XGBoost
+214,Allowances,0.05635803,saudi,XGBoost

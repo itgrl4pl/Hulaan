@@ -1,0 +1,2 @@
+dataset,model,n_instances,top_k,mean_jaccard,std_jaccard,metric,lime_num_samples,lime_random_state
+ibm,Logistic Regression,30,5,0.3101851851851852,0.12236343453703398,Jaccard similarity = |A ∩ B| / |A ∪ B| on canonical feature indices,5000,42

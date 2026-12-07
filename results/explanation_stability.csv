@@ -1,0 +1,3 @@
+dataset,model,top_k,n_bootstrap,seed,metric,mean_jaccard,std_jaccard,ci_lower,ci_upper,ci_level,mean_top_k_hit_rate
+ibm,Logistic Regression,10,20,42,Jaccard similarity = |A ∩ B| / |A ∪ B|,0.8227272727272726,0.09392910372204032,0.6666666666666666,1.0,0.95,0.9
+saudi,XGBoost,10,20,42,Jaccard similarity = |A ∩ B| / |A ∪ B|,0.8303030303030303,0.08649574383522808,0.6666666666666666,1.0,0.95,0.9049999999999999

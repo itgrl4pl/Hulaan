@@ -1,0 +1,81 @@
+dataset,model,stage,bin_index,bin_lower,bin_upper,n,mean_predicted_probability,observed_frequency,absolute_gap
+saudi,Logistic Regression,before_calibration,0,0.0,0.1,62,0.05501336874838706,0.0,0.05501336874838706
+saudi,Logistic Regression,before_calibration,1,0.1,0.2,28,0.1490825796418778,0.03571428571428571,0.11336829392759208
+saudi,Logistic Regression,before_calibration,2,0.2,0.30000000000000004,10,0.24441536288082505,0.0,0.24441536288082505
+saudi,Logistic Regression,before_calibration,3,0.30000000000000004,0.4,1,0.3443242720823678,1.0,0.6556757279176322
+saudi,Logistic Regression,before_calibration,4,0.4,0.5,2,0.40499540401192113,0.0,0.40499540401192113
+saudi,Logistic Regression,before_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,Logistic Regression,before_calibration,6,0.6000000000000001,0.7000000000000001,3,0.665190492503017,0.6666666666666666,0.0014761741636496462
+saudi,Logistic Regression,before_calibration,7,0.7000000000000001,0.8,7,0.7464910615526231,1.0,0.2535089384473769
+saudi,Logistic Regression,before_calibration,8,0.8,0.9,19,0.8599611255165606,1.0,0.14003887448343944
+saudi,Logistic Regression,before_calibration,9,0.9,1.0,47,0.9381167541702481,1.0,0.06188324582975191
+saudi,Logistic Regression,after_calibration,0,0.0,0.1,99,0.0038211330062454807,0.010101010101010102,0.006279877094764621
+saudi,Logistic Regression,after_calibration,1,0.1,0.2,1,0.10410370268555355,0.0,0.10410370268555355
+saudi,Logistic Regression,after_calibration,2,0.2,0.30000000000000004,1,0.26238063883333257,1.0,0.7376193611666675
+saudi,Logistic Regression,after_calibration,3,0.30000000000000004,0.4,0,,,
+saudi,Logistic Regression,after_calibration,4,0.4,0.5,1,0.42416413171042916,0.0,0.42416413171042916
+saudi,Logistic Regression,after_calibration,5,0.5,0.6000000000000001,1,0.5043597459259012,0.0,0.5043597459259012
+saudi,Logistic Regression,after_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,Logistic Regression,after_calibration,7,0.7000000000000001,0.8,0,,,
+saudi,Logistic Regression,after_calibration,8,0.8,0.9,2,0.8473469646778131,0.5,0.3473469646778131
+saudi,Logistic Regression,after_calibration,9,0.9,1.0,74,0.9969958078860142,1.0,0.0030041921139858374
+saudi,Decision Tree,before_calibration,0,0.0,0.1,103,0.00708040551413399,0.009708737864077669,0.002628332349943679
+saudi,Decision Tree,before_calibration,1,0.1,0.2,0,,,
+saudi,Decision Tree,before_calibration,2,0.2,0.30000000000000004,0,,,
+saudi,Decision Tree,before_calibration,3,0.30000000000000004,0.4,0,,,
+saudi,Decision Tree,before_calibration,4,0.4,0.5,0,,,
+saudi,Decision Tree,before_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,Decision Tree,before_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,Decision Tree,before_calibration,7,0.7000000000000001,0.8,0,,,
+saudi,Decision Tree,before_calibration,8,0.8,0.9,0,,,
+saudi,Decision Tree,before_calibration,9,0.9,1.0,76,1.0,1.0,0.0
+saudi,Decision Tree,after_calibration,0,0.0,0.1,103,0.006992908094079415,0.009708737864077669,0.002715829769998254
+saudi,Decision Tree,after_calibration,1,0.1,0.2,0,,,
+saudi,Decision Tree,after_calibration,2,0.2,0.30000000000000004,0,,,
+saudi,Decision Tree,after_calibration,3,0.30000000000000004,0.4,0,,,
+saudi,Decision Tree,after_calibration,4,0.4,0.5,0,,,
+saudi,Decision Tree,after_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,Decision Tree,after_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,Decision Tree,after_calibration,7,0.7000000000000001,0.8,0,,,
+saudi,Decision Tree,after_calibration,8,0.8,0.9,0,,,
+saudi,Decision Tree,after_calibration,9,0.9,1.0,76,1.0,1.0,0.0
+saudi,Random Forest,before_calibration,0,0.0,0.1,26,0.052038857224236554,0.0,0.052038857224236554
+saudi,Random Forest,before_calibration,1,0.1,0.2,39,0.14804598195382115,0.02564102564102564,0.12240495631279552
+saudi,Random Forest,before_calibration,2,0.2,0.30000000000000004,28,0.2439290018493004,0.0,0.2439290018493004
+saudi,Random Forest,before_calibration,3,0.30000000000000004,0.4,6,0.33822510982015114,0.0,0.33822510982015114
+saudi,Random Forest,before_calibration,4,0.4,0.5,5,0.4400050341698634,0.4,0.040005034169863396
+saudi,Random Forest,before_calibration,5,0.5,0.6000000000000001,2,0.545672722060761,0.5,0.045672722060761006
+saudi,Random Forest,before_calibration,6,0.6000000000000001,0.7000000000000001,11,0.6647592709156117,1.0,0.3352407290843883
+saudi,Random Forest,before_calibration,7,0.7000000000000001,0.8,21,0.7651016321291833,1.0,0.23489836787081675
+saudi,Random Forest,before_calibration,8,0.8,0.9,37,0.8468043238029528,1.0,0.15319567619704721
+saudi,Random Forest,before_calibration,9,0.9,1.0,4,0.9264675349004836,1.0,0.07353246509951639
+saudi,Random Forest,after_calibration,0,0.0,0.1,98,0.003719316066274756,0.01020408163265306,0.0064847655663783045
+saudi,Random Forest,after_calibration,1,0.1,0.2,2,0.14427911069116972,0.0,0.14427911069116972
+saudi,Random Forest,after_calibration,2,0.2,0.30000000000000004,0,,,
+saudi,Random Forest,after_calibration,3,0.30000000000000004,0.4,1,0.344369960952073,1.0,0.655630039047927
+saudi,Random Forest,after_calibration,4,0.4,0.5,0,,,
+saudi,Random Forest,after_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,Random Forest,after_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,Random Forest,after_calibration,7,0.7000000000000001,0.8,1,0.7214006681873164,0.0,0.7214006681873164
+saudi,Random Forest,after_calibration,8,0.8,0.9,1,0.8950731708408254,0.0,0.8950731708408254
+saudi,Random Forest,after_calibration,9,0.9,1.0,76,0.9964912280701754,0.9868421052631579,0.009649122807017574
+saudi,XGBoost,before_calibration,0,0.0,0.1,98,0.008925354236508814,0.01020408163265306,0.0012787273961442462
+saudi,XGBoost,before_calibration,1,0.1,0.2,4,0.13816972076892853,0.0,0.13816972076892853
+saudi,XGBoost,before_calibration,2,0.2,0.30000000000000004,0,,,
+saudi,XGBoost,before_calibration,3,0.30000000000000004,0.4,1,0.3078489899635315,0.0,0.3078489899635315
+saudi,XGBoost,before_calibration,4,0.4,0.5,0,,,
+saudi,XGBoost,before_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,XGBoost,before_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,XGBoost,before_calibration,7,0.7000000000000001,0.8,1,0.7093470096588135,1.0,0.2906529903411865
+saudi,XGBoost,before_calibration,8,0.8,0.9,0,,,
+saudi,XGBoost,before_calibration,9,0.9,1.0,75,0.9947338811556499,1.0,0.005266118844350132
+saudi,XGBoost,after_calibration,0,0.0,0.1,97,0.0027342692245585247,0.010309278350515464,0.007575009125956939
+saudi,XGBoost,after_calibration,1,0.1,0.2,3,0.12960853874683378,0.0,0.12960853874683378
+saudi,XGBoost,after_calibration,2,0.2,0.30000000000000004,3,0.260676712791125,0.0,0.260676712791125
+saudi,XGBoost,after_calibration,3,0.30000000000000004,0.4,0,,,
+saudi,XGBoost,after_calibration,4,0.4,0.5,0,,,
+saudi,XGBoost,after_calibration,5,0.5,0.6000000000000001,0,,,
+saudi,XGBoost,after_calibration,6,0.6000000000000001,0.7000000000000001,0,,,
+saudi,XGBoost,after_calibration,7,0.7000000000000001,0.8,1,0.7021579921245575,1.0,0.29784200787544246
+saudi,XGBoost,after_calibration,8,0.8,0.9,0,,,
+saudi,XGBoost,after_calibration,9,0.9,1.0,75,1.0,1.0,0.0
