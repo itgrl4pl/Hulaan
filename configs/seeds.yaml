@@ -1,0 +1,11 @@
+# Central random-seed configuration for the HULAAN pipeline.
+# Every stochastic component reads its seed from this file via src/config.py.
+# Do not hard-code seeds anywhere else in the codebase.
+primary_seed: 42        # global numpy/random seed set at pipeline start
+split_seed: 42          # stratified train/test split
+cv_seed: 42             # StratifiedKFold (cross-validation + calibration folds)
+smote_seed: 42          # SMOTE oversampling
+bootstrap_seed: 42      # bootstrap confidence intervals + explanation stability
+permutation_seed: 42    # fairness permutation tests
+lime_seed: 42           # LIME tabular explainer
+model_seed: 42          # LogisticRegression / DecisionTree / RandomForest / XGBoost

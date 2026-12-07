@@ -1,0 +1,29 @@
+# HULAAN experiment configuration (manuscript Section 4 protocol).
+# Consumed by src/config.py -> ExperimentConfig.
+random_seed: 42              # deprecated alias; canonical value lives in seeds.yaml
+run_grid_search: false       # false = predefined/fixed hyperparameters (no grid search is run)
+test_size: 0.15              # stratified 85/15 holdout
+cv_folds: 5                  # StratifiedKFold folds (CV, stability, calibration)
+n_bootstrap_ci: 1000         # bootstrap resamples for 95% percentile CIs
+ci_alpha: 0.05
+n_bootstrap_stability: 20    # bootstrap resamples for explanation stability
+stability_top_k: 10          # top-k features for the Jaccard stability metric
+shap_lime_top_k: 5           # top-k features for SHAP-LIME consistency
+shap_lime_instances: 30      # held-out instances evaluated for SHAP-LIME consistency
+lime_num_samples: 5000       # LIME perturbation samples (explicit, not default)
+ece_n_bins: 10               # Expected Calibration Error bins
+ece_binning: equal_width     # bins are equal-width over [0, 1]
+calibration_method: isotonic # isotonic regression calibration
+calibration_cv: 5            # calibration folds (training data only)
+fairness_n_permutations: 1000
+fairness_alpha: 0.05
+
+models:
+  - Logistic Regression
+  - Decision Tree
+  - Random Forest
+  - XGBoost
+
+active_datasets:
+  - ibm
+  - saudi

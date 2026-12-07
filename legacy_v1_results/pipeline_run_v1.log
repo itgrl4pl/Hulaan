@@ -1,0 +1,246 @@
+Working directory: E:\SCOPUS\R4.HULAAN\HULAAN
+RUN_GRID_SEARCH = False
+
+================================================================================
+RUNNING HULAAN PIPELINE ON DATASET: IBM
+================================================================================
+[ibm] [3.2] Loaded 1470 rows, 35 columns from data/ibm_hr_attrition.csv
+[ibm] [3.2] Duplicate rows: 0, missing cells: 0
+[ibm] [3.2] Attrition base rate: 16.1%
+[3.4] Logistic Regression: using manuscript best params = {'clf__C': 0.1, 'clf__penalty': 'l2'}
+[3.4] Decision Tree: using manuscript best params = {'clf__max_depth': 5, 'clf__min_samples_leaf': 2}
+[3.4] Random Forest: using manuscript best params = {'clf__max_depth': 10, 'clf__n_estimators': 200}
+[3.4] XGBoost: using manuscript best params = {'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__n_estimators': 500, 'clf__subsample': 0.8}
+
+[ibm] [4.1] === Predictive Performance (Table 2) ===
+                     Accuracy  Precision  Recall      F1  AUC-ROC   Brier
+Logistic Regression    0.7828     0.4091  0.7500  0.5294   0.8402  0.1474
+Decision Tree          0.8416     0.5263  0.2778  0.3636   0.7101  0.1341
+Random Forest          0.8643     0.7143  0.2778  0.4000   0.8107  0.1068
+XGBoost                0.8643     0.7143  0.2778  0.4000   0.8234  0.1000
+
+[ibm] [4.1 Bootstrap 95% CIs] (1000 resamples)
+    Logistic Regression: Accuracy=0.7826 [0.7285, 0.8371]  AUC-ROC=0.8410 [0.7570, 0.9107]
+    Decision Tree: Accuracy=0.8428 [0.7919, 0.8869]  AUC-ROC=0.7118 [0.6093, 0.8091]
+    Random Forest: Accuracy=0.8651 [0.8145, 0.9095]  AUC-ROC=0.8122 [0.7311, 0.8883]
+    XGBoost: Accuracy=0.8648 [0.8100, 0.9095]  AUC-ROC=0.8247 [0.7408, 0.8965]
+
+[ibm] [3.7/4.2 Expected Calibration Error]
+    Logistic Regression: ECE = 0.1862
+    Decision Tree: ECE = 0.0851
+    Random Forest: ECE = 0.0542
+    XGBoost: ECE = 0.0282
+
+[ibm] [Info] Best model by AUC-ROC: Logistic Regression
+
+[ibm] [3.5/4.3] Top 10 SHAP features (global):
+    EnvironmentSatisfaction: 0.4277
+    TotalWorkingYears: 0.4229
+    OverTime_No: 0.3670
+    OverTime_Yes: 0.3651
+    NumCompaniesWorked: 0.3542
+    JobInvolvement: 0.3420
+    YearsWithCurrManager: 0.2698
+    YearsSinceLastPromotion: 0.2624
+    JobSatisfaction: 0.2597
+    StockOptionLevel: 0.2461
+[ibm] [3.5/3.7] Explanation stability: mean top-10 overlap across 20 bootstrap resamples = 92.00% (std 4.00%)
+
+[ibm] [3.5] LIME explanation for one held-out employee (index 0):
+    TotalWorkingYears > 0.47: -0.1846
+    0.00 < OverTime_No <= 1.00: -0.1498
+    EnvironmentSatisfaction <= -0.66: 0.1438
+    JobRole_Laboratory Technician <= 0.00: -0.1408
+    OverTime_Yes <= 0.00: -0.1292
+    BusinessTravel_Travel_Frequently <= 0.00: -0.1246
+    BusinessTravel_Non-Travel <= 0.00: 0.1162
+    JobInvolvement > 0.37: -0.1145
+    YearsWithCurrManager > 0.78: -0.1121
+    NumCompaniesWorked <= -0.67: -0.1010
+[ibm] [3.7 Fidelity] Surrogate agrees with black-box predictions on 78.28% of test instances.
+[ibm] [3.7 Consistency] Mean SHAP/LIME top-5 feature overlap across 30 test instances: 27.77%
+
+[Post-hoc calibration] Logistic Regression (isotonic):
+    ECE:   0.1862 -> 0.0496
+    Brier: 0.1474 -> 0.0980
+    (Recalibration should not change ranking/AUC-ROC materially — it only rescales predicted probabilities to better match observed frequencies.)
+
+[ibm] [HULAAN Table 1b rubric] Logistic Regression:
+    Predictive Performance (AUC-ROC): Good
+    Calibration (Brier Score): Good
+    Fairness (Demographic Parity Diff.): Excellent
+    Explanation Stability (bootstrap overlap): Excellent
+    Explainability (SHAP/LIME consistency): Poor
+
+[ibm] [4.4] Logistic Regression vs XGBoost (5-fold CV AUC-ROC):
+    Paired t-test: t=0.674, p=0.5374 | Wilcoxon: W=6.000, p=0.8125 | Cohen's d=0.301
+
+[ibm] [4.4 McNemar] Logistic Regression vs XGBoost: statistic=5.352, p=0.0207
+
+[ibm] [Diagnostic] Logistic Regression vs XGBoost disagree on 54/221 test cases (24.4%).
+[ibm] [Diagnostic] Top features distinguishing disagreement cases (numeric, by |mean diff|):
+             feature  mean_disagree  mean_agree      diff
+       MonthlyIncome       4738.278    7231.772 -2493.495
+         MonthlyRate      13945.500   14486.982  -541.482
+           DailyRate        727.093     820.725   -93.632
+   TotalWorkingYears          7.685      12.114    -4.429
+                 Age         33.111      37.353    -4.242
+          HourlyRate         64.389      68.461    -4.072
+      YearsAtCompany          4.111       7.641    -3.530
+  YearsInCurrentRole          2.519       4.772    -2.254
+YearsWithCurrManager          2.204       4.335    -2.132
+    DistanceFromHome         10.241       8.240     2.001
+
+[ibm] [4.4 Friedman] across 4 models, 5 folds: chi2=9.720, p=0.0211
+                     Logistic Regression  Decision Tree  Random Forest  XGBoost
+Logistic Regression               1.0000         0.0355         0.8831   1.0000
+Decision Tree                     0.0355         1.0000         0.2035   0.0355
+Random Forest                     0.8831         0.2035         1.0000   0.8831
+XGBoost                           1.0000         0.0355         0.8831   1.0000
+
+[ibm] [Fairness] Logistic Regression by Gender:
+        selection_rate  accuracy
+Gender                          
+Female          0.2727    0.7955
+Male            0.3158    0.7744
+    DPD: 0.0431  EOD: 0.0228
+
+[ibm] [Fairness significance] Gender: DPD = 0.0431; permutation p = 0.5654
+
+[ibm] [Fairness] Logistic Regression by Age_Group:
+           selection_rate  accuracy
+Age_Group                          
+18-29              0.5000    0.7308
+30-39              0.2766    0.7872
+40-49              0.2037    0.7963
+50+                0.1429    0.8571
+    DPD: 0.3571  EOD: 0.4286
+
+[ibm] [Fairness significance] Age_Group: DPD = 0.3571; permutation p = 0.0030
+
+[ibm] [3.2 Ablation] Logistic Regression — SMOTE effect on minority class:
+               Precision  Recall      F1
+With SMOTE        0.4091  0.7500  0.5294
+Without SMOTE     0.7647  0.3611  0.4906
+
+[ibm] Done. Figures in ./figures/ibm/
+[ibm] Metrics CSVs in ./results/ibm/
+
+================================================================================
+RUNNING HULAAN PIPELINE ON DATASET: SAUDI
+================================================================================
+[saudi] [3.2] Loaded 1191 rows, 35 columns from data/saudi_attrition.xlsx
+[saudi] [3.2] Duplicate rows: 0, missing cells: 0
+[saudi] [3.2] Attrition base rate: 43.2%
+[3.4] Logistic Regression: using manuscript best params = {'clf__C': 0.1, 'clf__penalty': 'l2'}
+[3.4] Decision Tree: using manuscript best params = {'clf__max_depth': 5, 'clf__min_samples_leaf': 2}
+[3.4] Random Forest: using manuscript best params = {'clf__max_depth': 10, 'clf__n_estimators': 200}
+[3.4] XGBoost: using manuscript best params = {'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__n_estimators': 500, 'clf__subsample': 0.8}
+
+[saudi] [4.1] === Predictive Performance (Table 2) ===
+                     Accuracy  Precision  Recall      F1  AUC-ROC   Brier
+Logistic Regression    0.9832     0.9868   0.974  0.9804   0.9982  0.0247
+Decision Tree          0.9944     1.0000   0.987  0.9935   0.9938  0.0055
+Random Forest          0.9665     0.9610   0.961  0.9610   0.9911  0.0464
+XGBoost                0.9944     1.0000   0.987  0.9935   0.9995  0.0060
+
+[saudi] [4.1 Bootstrap 95% CIs] (1000 resamples)
+    Logistic Regression: Accuracy=0.9834 [0.9665, 1.0000]  AUC-ROC=0.9983 [0.9945, 1.0000]
+    Decision Tree: Accuracy=0.9945 [0.9832, 1.0000]  AUC-ROC=0.9939 [0.9795, 1.0000]
+    Random Forest: Accuracy=0.9671 [0.9385, 0.9888]  AUC-ROC=0.9912 [0.9738, 1.0000]
+    XGBoost: Accuracy=0.9944 [0.9832, 1.0000]  AUC-ROC=0.9995 [0.9980, 1.0000]
+
+[saudi] [3.7/4.2 Expected Calibration Error]
+    Logistic Regression: ECE = 0.0922
+    Decision Tree: ECE = 0.0015
+    Random Forest: ECE = 0.1673
+    XGBoost: ECE = 0.0075
+
+[saudi] [Info] Best model by AUC-ROC: XGBoost
+
+[saudi] [3.5/4.3] Top 10 SHAP features (global):
+    Years_Experience_Less than 5 years: 2.1059
+    Years_experience_lastorganization_ Less than 5 years: 1.5103
+    Years_Experience_ From 5 to 10 years: 1.1911
+    Years_Experience_From 5 to 10 years: 1.1660
+    Years_Experience_ Less than 5 years: 0.6543
+    Years_experience_lastorganization_From 5 to 10 years: 0.6114
+    Job_Opportunities_ No: 0.3909
+    ID: 0.2789
+    Rewards&Wages_Satisfaction_ No: 0.2633
+    Years_Experience_ From 11 to 15 years: 0.2613
+[saudi] [3.5/3.7] Explanation stability: mean top-10 overlap across 20 bootstrap resamples = 94.50% (std 4.97%)
+
+[saudi] [3.5] LIME explanation for one held-out employee (index 0):
+    Years_Experience_Less than 5 years <= 0.00: 0.6049
+    Years_Experience_From 5 to 10 years <= 0.00: 0.3638
+    Years_experience_lastorganization_ Less than 5 years <= 0.00: -0.2930
+    Years_Experience_ From 5 to 10 years > 0.00: 0.2697
+    JobTitle_Social worker <= 0.00: -0.1784
+    Years_Experience_ Less than 5 years <= 0.00: -0.1691
+    Years_Experience_ From 11 to 15 years <= 0.00: -0.1466
+    JobTitle_Hr Specialist  <= 0.00: -0.1317
+    JobTitle_Supervisor  <= 0.00: 0.0991
+    JobTitle_After sales service manager  <= 0.00: -0.0955
+[saudi] [3.7 Fidelity] Surrogate agrees with black-box predictions on 84.92% of test instances.
+[saudi] [3.7 Consistency] Mean SHAP/LIME top-5 feature overlap across 30 test instances: 0.00%
+
+[Post-hoc calibration] XGBoost (isotonic):
+    ECE:   0.0075 -> 0.0130
+    Brier: 0.0060 -> 0.0104
+    (Recalibration should not change ranking/AUC-ROC materially — it only rescales predicted probabilities to better match observed frequencies.)
+
+[saudi] [HULAAN Table 1b rubric] XGBoost:
+    Predictive Performance (AUC-ROC): Excellent
+    Calibration (Brier Score): Excellent
+    Fairness (Demographic Parity Diff.): Excellent
+    Explanation Stability (bootstrap overlap): Excellent
+    Explainability (SHAP/LIME consistency): Poor
+
+[saudi] [4.4] XGBoost vs Logistic Regression (5-fold CV AUC-ROC):
+    Paired t-test: t=2.035, p=0.1115 | Wilcoxon: W=0.000, p=0.1250 | Cohen's d=0.910
+
+[saudi] [4.4 McNemar] XGBoost vs Logistic Regression: statistic=0.000, p=0.5000
+
+[saudi] [Diagnostic] XGBoost vs Logistic Regression disagree on 2/179 test cases (1.1%).
+[saudi] [Diagnostic] Top features distinguishing disagreement cases (numeric, by |mean diff|):
+   feature  mean_disagree  mean_agree     diff
+        ID          205.5     584.887 -379.387
+Allowances            0.5       1.220   -0.720
+
+[saudi] [4.4 Friedman] across 4 models, 5 folds: chi2=6.062, p=0.1086
+    Friedman test not significant — report honestly rather than cherry-picking a pairwise comparison.
+
+[saudi] [Fairness] XGBoost by Gender:
+        selection_rate  accuracy
+Gender                          
+ Male           0.4462    1.0000
+Female          0.4123    0.9912
+    DPD: 0.0339  EOD: 0.0208
+
+[saudi] [Fairness significance] Gender: DPD = 0.0339; permutation p = 0.7552
+
+[saudi] [Fairness] XGBoost by Age_Group:
+           selection_rate  accuracy
+Age_Group                          
+21-30              0.5000    1.0000
+31-40              0.3889    1.0000
+41-50              0.0667    0.9333
+51-60              1.0000    1.0000
+    DPD: 0.9333  EOD: 0.5000
+
+[saudi] [Fairness significance] Age_Group: DPD = 0.9333; permutation p = 0.0010
+
+[saudi] [3.2 Ablation] XGBoost — SMOTE effect on minority class:
+               Precision  Recall      F1
+With SMOTE           1.0   0.987  0.9935
+Without SMOTE        1.0   0.987  0.9935
+
+[saudi] Done. Figures in ./figures/saudi/
+[saudi] Metrics CSVs in ./results/saudi/
+
+[Cross-dataset] Comparison charts written to figures/cross_dataset/
+
+=== Cross-dataset summary ===
+  ibm: best model = Logistic Regression, AUC-ROC = 0.8402
+  saudi: best model = XGBoost, AUC-ROC = 0.9995
